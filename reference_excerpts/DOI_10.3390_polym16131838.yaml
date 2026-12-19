@@ -50,6 +50,12 @@ excerpts:
     source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
     validator_version: 0.10.0
     verified_at: '2026-12-19'
+- text: Samples were prepared, post-cured, and sandblasted with alumina (25 µm).
+  verification:
+    method: local_full_text
+    source_sha256: a7ab744b4f6d0deb9f274bd7662c0d7c9fb3a6ffecd57063d43eae8c91c20a18
+    validator_version: 0.10.0
+    verified_at: '2026-12-19'
 - text: The representative surface topography of three materials after sandblasting treatment is shown in Figure 3. The Sa values were 224.73 nm, 481.12 nm, and 336.29 nm, respectively.
   verification:
     method: local_full_text
