@@ -415,11 +415,11 @@ clinical_performance:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Low-quality evidence suggests a high success rate for direct pulp capping in teeth with cariously exposed pulps with better long-term outcomes for MTA and Biodentine compared with calcium hydroxide.
         explanation: The authors' grading of the evidence.
-  - name: Success of direct pulp capping against calcium hydroxide
+  - name: Success of direct pulp capping against calcium hydroxide and tricalcium silicate cements (22-study meta-analysis)
     measure_type: SUCCESS_RATE
-    population: Pooled studies of direct pulp capping (22 studies in one meta-analysis, 13 in another)
-    comparator: Calcium hydroxide cements
-    description: MTA cements had higher success than calcium hydroxide cements in all parameters (OR 2.72). A second meta-analysis also found MTA more successful, with less pulpal inflammation and more predictable dentin bridges.
+    population: Studies of direct pulp capping; 46 in the systematic review, 22 in the meta-analysis
+    comparator: Calcium hydroxide cements; tricalcium silicate cements
+    description: MTA cements had higher success than calcium hydroxide cements in all parameters (OR 2.72, 95% CI 1.90-3.90) and did not differ from tricalcium silicate cements (OR 1.18, 95% CI 0.53-2.65). No pooled success rate is given in the abstract.
     evidence:
       - reference: PMID:30514444
         reference_title: 'Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis.'
@@ -433,18 +433,42 @@ clinical_performance:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: MTA cements showed a significantly higher success rate, in all parameters, compared with calcium hydroxide cements (odds ratio = 2.72; 95% confidence interval [CI] = 1.90-3.90; P = 0.000).
         explanation: Against calcium hydroxide.
+      - reference: PMID:30514444
+        reference_title: 'Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: However, when compared with the tricalcium silicate cements, there were no statistically significant differences (odds ratio = 1.18; 95% CI = 0.53-2.65; P = 0.672).
+        explanation: Against tricalcium silicate cements.
+  - name: Success of direct pulp capping against calcium hydroxide (13-study meta-analysis)
+    measure_type: SUCCESS_RATE
+    population: Human studies of direct pulp capping with MTA or calcium hydroxide; 13 studies
+    comparator: Calcium hydroxide
+    description: MTA had higher success than calcium hydroxide in randomized trials (OR 2.26, 95% CI 1.33-3.85) and in retrospective nonrandomized trials (OR 2.88, 95% CI 1.86-4.44), with less pulpal inflammation and more predictable dentin bridges. No pooled success rate is given in the abstract.
+    evidence:
       - reference: PMID:25990198
         reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Thirteen studies met the inclusion criteria.
-        explanation: Second meta-analysis, studies pooled.
+        explanation: Studies pooled.
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The MTA treatment groups showed a significantly higher success rate compared with CH-capped groups (randomized controlled trials: odds ratio [OR] = 2.26; 95% confidence interval [CI] = 1.33-3.85; P = .003; retrospective nonrandomized trials: OR = 2.88; 95% CI, 1.86-4.44; P < .00001).'
+        explanation: Odds ratios.
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The purpose of this study was to compare the effectiveness of mineral trioxide aggregate (MTA) and calcium hydroxide (CH) as pulp capping materials in humans by means of a meta-analysis.
+        explanation: Population.
       - reference: PMID:25990198
         reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: MTA has a higher success rate and results in less pulpal inflammatory response and more predictable hard dentin bridge formation than CH.
-        explanation: Second meta-analysis, conclusion.
+        explanation: Conclusion.
   - name: Success of MTA pulpotomy in primary teeth
     measure_type: SUCCESS_RATE
     value: '94'
@@ -768,4 +792,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "PMID:20171353, a narrative literature review (Part III), retyped from SYSTEMATIC_REVIEW to OTHER on every evidence item."
+  - timestamp: '2026-12-21T21:37:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Split the pooled pulp-capping row into one row per meta-analysis: PMID:30514444 with OR 2.72 against calcium hydroxide and the quoted no-difference result against tricalcium silicate cements (OR 1.18); PMID:25990198 with its quoted odds ratios (2.26 in randomized, 2.88 in nonrandomized trials) and population."
 updated_date: '2026-12-21'
