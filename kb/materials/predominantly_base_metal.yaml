@@ -150,7 +150,7 @@ composition:
       term:
         id: CHEBI:30501
         label: beryllium atom
-    description: Present in some alloys, such as nickel-chromium-beryllium alloys. It improves castability and porcelain bonding, and it is a known carcinogen in some chemical forms.
+    description: Present in some alloys, such as nickel-chromium-beryllium alloys. In one study of 17 porcelain-fused-to-metal alloys, beryllium was an important factor for castability among base metal alloys, and nickel-chromium-beryllium alloys bonded better to porcelain than nickel-chromium alloys without it. It is a known carcinogen in some chemical forms.
     evidence:
       - reference: PMID:1777669
         reference_title: Noble alloys in dentistry.
@@ -554,4 +554,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Nickel and cobalt hypersensitivity: removed effect_term MONDO:0006525 (allergic contact dermatitis); PMID:10668036 states only a potential to cause allergy, not diagnosed contact dermatitis. Review of #135."
+  - timestamp: '2026-12-21T21:38:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Beryllium composition: the castability and porcelain-bond claims are now attributed to the one study of 17 porcelain-fused-to-metal alloys (PMID:8642521) instead of stated as general effects. Review of #135."
 updated_date: '2026-12-21'
