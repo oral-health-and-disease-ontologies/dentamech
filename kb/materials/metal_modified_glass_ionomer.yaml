@@ -786,7 +786,7 @@ discussions:
     explanation: Less successful than conventional glass ionomer.
 notes: 'Category. CEMENT is kept from the seeded record.
 
-  Products. Ketac Silver, Chelon-Silver, Hi-Dense, Miracle Mix and Riva Silver appear in the sources, but no 510(k) was looked up, so no products are listed.
+  Products. Ketac Silver (with K843566), Chelon Silver and Miracle Mix are listed, from PMID:11641841, each with its openFDA lookup in its description. Hi-Dense and Riva Silver also appear in the sources but are not yet listed, and no 510(k) was looked up for them.
 
   Description. OHD''s definition says the glass is fused with metals such as gold, silver and titanium; the sources read name ceramic-coated silver, amalgam alloy and other metal powders, so the record follows them.'
 parents:
@@ -842,4 +842,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Products: added Ketac Silver (with K843566), Chelon Silver and Miracle Mix (PMID:11641841), named on the acid-base cement record."
+- timestamp: '2026-12-21T18:46:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Review of #134: notes no longer say no products are listed; they name the products now listed and those still to add."
 updated_date: '2026-12-21'
