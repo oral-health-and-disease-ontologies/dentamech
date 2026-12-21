@@ -118,7 +118,7 @@ properties:
         evidence_source: IN_VITRO
         snippet: 'These results highlight a trade-off between improved toughness and hydrothermal degradation in Nb2O5-doped 3Y-TZP ceramics prepared by VPP.'
         explanation: The authors summary.
-notes: 'One study (PMID:41027093, DOI:10.1016/j.jmbbm.2025.107209); only its first page was available, so the values come from the PubMed abstract, and the test methods are not recorded. The undoped 3Y-TZP is the authors own VPP-printed control, so its values are recorded here as comparisons and not on the 3Y-TZP record. The parent is 3Y-TZP zirconia ceramic (OHD:0001035), the base ceramic of every group. Scope rests on the introduction quote: 3Y-TZP is a dental restoration and implant material, and this is an experimental 3Y-TZP.'
+notes: 'One study (PMID:41027093, DOI:10.1016/j.jmbbm.2025.107209); only its first page was available, so the values come from the PubMed abstract, and the test methods are not recorded. The undoped 3Y-TZP is the authors own VPP-printed control, so its values are recorded here as comparisons and not on the 3Y-TZP record. The parent is 3Y-TZP zirconia ceramic (OHD:0001035), the base ceramic of every group. Scope rests on the introduction quote: 3Y-TZP is a dental restoration and implant material, and this is an experimental 3Y-TZP. No CURATION_TODO is opened, because one laboratory''s dopant and printing route is not a grain to propose as a term; OHD has no niobium, yttria or additive-manufacturing term (l~niobium, l~yttria and l~additive find nothing, searched 2026-12-21), and if it adds one for additively manufactured zirconia, this record would sit under it.'
 discussions:
   - discussion_id: nb2o5-doped-3y-tzp-methods-and-dental-use
     kind: KNOWLEDGE_GAP
@@ -142,3 +142,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Curated from one study (PMID:41027093), abstract and first page only: description, composition, three properties, notes and a knowledge gap; DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T16:38:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes say why no CURATION_TODO is opened, with the OHD searches run, following the precedent of the other single-laboratory lithium disilicate record."
