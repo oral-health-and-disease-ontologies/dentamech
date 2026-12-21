@@ -92,7 +92,7 @@ clinical_uses:
     evidence:
       - reference: PMID:25458351
         reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: OTHER
         snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
         explanation: Background statement in a study of a titanium for dental implants (its title); it names the two titanium families and their limitations, not the use itself.
@@ -456,4 +456,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Discussions titanium-standard-unalloyed and titanium-crown-regulation point to the matching open discussions on the commercially pure titanium record (review of #135)."
+  - timestamp: '2026-12-21T21:51:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Implant fixtures: PMID:25458351 background quote set to PARTIAL; it names the materials' limitations, not the use."
 updated_date: '2026-12-21'
