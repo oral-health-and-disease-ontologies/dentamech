@@ -1,0 +1,22 @@
+history_version: 1
+target:
+  kind: record
+  slug: zinc_oxide_eugenol_cement
+  path: kb/materials/zinc_oxide_eugenol_cement.yaml
+session:
+  id: 2026-12-21T213949Z-claude-code-b12cde
+  timestamp: '2026-12-21T21:39:49Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: Description no longer attributes lower bond strength to eugenol uptake; PMID:10666964 dropped
+    from the luting use; base use renamed to the CFR wording and the resin contraindication with PMID:23841789
+    moved to temporary filling; shear test method quoted from PMID:10102752; dentin eugenol uptake data
+    moved from composition to the bond-strength row; strength and film thickness rows say they are for
+    twelve modifications of one temporary cement, with the objectives sentence quoted.

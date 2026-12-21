@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: mineral_trioxide_aggregate_cement
+  path: kb/materials/mineral_trioxide_aggregate_cement.yaml
+session:
+  id: 2026-12-21T213948Z-claude-code-42c1ca
+  timestamp: '2026-12-21T21:39:48Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: Dropped broader synonym calcium silicate cement; bismuth oxide no longer called the cause of
+    discoloration; PMID:20171353 typed OTHER; pulp-capping meta-analyses split into one row each with
+    quoted odds ratios (PMID:30514444, PMID:25990198); PMID:36580161 network meta-analysis given its own
+    row and ZOE dropped from the pulpotomy comparator; vital pulp therapy split into pulp capping and
+    pulpotomy (no OHD pulpotomy term, left unbound); TheraCal LC resin quoted from the signed bundle;
+    K964174 called the earliest openFDA lists under the name MTA; OPEN_QUESTION on Medcem MTA scope; calcium
+    sulfate (CHEBI:31346) and tetracalcium alumino-ferrite added to composition; setting-time values called
+    exotherm peaks.
