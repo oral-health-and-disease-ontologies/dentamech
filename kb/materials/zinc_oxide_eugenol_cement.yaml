@@ -134,6 +134,12 @@ properties:
         reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
         supports: SUPPORT
         evidence_source: IN_VITRO
+        snippet: Bond strength was measured in shear on 1-d-old specimens.
+        explanation: The shear bond strength test named in test_method.
+      - reference: PMID:10102752
+        reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
         snippet: No differences were found in either wall-to-wall contraction or in bond strength between the three groups for either dentin-bonding system.
         explanation: No effect found.
 clinical_uses:
@@ -311,4 +317,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Renamed the base use to the CFR wording (pulp protection; base cement for a temporary filling) and moved the resin contraindication and its PMID:23841789 evidence to the temporary filling use, since that study applied ZOE as a temporary material."
+  - timestamp: '2026-12-21T21:36:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added the PMID:10102752 quote that bond strength was measured in shear, so the shear bond strength in test_method and description rests on a quote."
 updated_date: '2026-12-21'
