@@ -63,7 +63,6 @@ category: CEMENT
 synonyms:
   - MTA
   - mineral trioxide aggregate
-  - calcium silicate cement
 setting_mechanisms:
   - HYDRATION
 composition:
@@ -751,4 +750,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Curated to PROPOSED: description rewritten with description_evidence; composition quoted (PMID:20351970, PMID:19482189, PMID:35633889) with tricalcium aluminate and water added; uses quoted; setting time, setting reaction, pH, compressive strength and antibacterial rows added; clinical performance added (pulp capping PMID:33222178, PMID:30514444, PMID:25990198; primary pulpotomy PMID:38129755, PMID:36580161; apical plug PMID:28822564; perforation repair PMID:26364002); discoloration quoted (PMID:25069940, PMID:24565667); regulatory status set from UNKNOWN to CLEARED under 872.3820, KIF, with CFR and openFDA quotes; products ProRoot MTA, MTA Angelus (K112046) and Medcem MTA added; unchecked ISO 6876 removed with an OPEN_QUESTION; status PROPOSED."
+  - timestamp: '2026-12-21T21:35:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Removed the synonym calcium silicate cement, which names the broader class MTA belongs to, not MTA itself."
 updated_date: '2026-12-21'
