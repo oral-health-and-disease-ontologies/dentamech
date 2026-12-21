@@ -333,7 +333,7 @@ properties:
     property_type: OTHER
     test_method: Tensile, constant amplitude fatigue and hardness tests, against the mechanical specification of DIN EN ISO 5832-3
     conditions: In vitro; Ti6Al4V (titanium grade 23) made by laser powder bed fusion (PBF-LB/M), as built and heat treated, for dental implants
-    description: Both the as-built and the heat-treated alloy met the mechanical specification of DIN EN ISO 5832-3; heat treatment also reduced the high residual stresses from manufacturing. Fatigue strength in the high cycle range did not differ between the two states.
+    description: Both the as-built and the heat-treated alloy met the mechanical specification of DIN EN ISO 5832-3.
     evidence:
       - reference: PMID:40295008
         reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
@@ -345,7 +345,7 @@ properties:
         reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
         supports: SUPPORT
         evidence_source: IN_VITRO
-        snippet: For use in medical implants, both conditions fulfilled the mechanical required specification in DIN EN ISO 5832-3, but heat treatment also reduced the high residual stresses caused by the manufacturing process. In the high cycle fatigue range, no significant difference was found between the two material states.
+        snippet: For use in medical implants, both conditions fulfilled the mechanical required specification in DIN EN ISO 5832-3
         explanation: Result.
   - name: Corrosion behavior, additively manufactured Ti6Al4V
     property_type: CORROSION_RESISTANCE
@@ -608,4 +608,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Replaced the 872.3640 quote on the four root-form types with the sentence that classifies root-form implants as class II, which is what the explanation claimed (review of #135)."
+  - timestamp: '2026-12-21T21:36:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Narrowed the ISO 5832-3 mechanical property to the one result it names: dropped the residual stress and high cycle fatigue sentences from its description and quote (review of #135)."
 updated_date: '2026-12-21'
