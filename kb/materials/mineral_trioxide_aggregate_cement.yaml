@@ -204,7 +204,7 @@ clinical_uses:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: The use of mineral trioxide aggregate appeared to enhance the success rate to 80.9% (confidence interval, 67.1%-89.8%), but the difference was not statistically significant.
         explanation: Nonsurgical repair of root perforations with MTA.
-  - name: Vital pulp therapy (pulp capping, pulpotomy)
+  - name: Pulp capping (vital pulp therapy)
     use_context: PULP_THERAPY
     procedure:
       preferred_term: pulp capping
@@ -229,6 +229,20 @@ clinical_uses:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Mineral trioxide aggregate (MTA) success was 91%, 86%, 84% and 81% at the same time points.
         explanation: Direct pulp capping.
+  - name: Pulpotomy (vital pulp therapy)
+    use_context: PULP_THERAPY
+    anatomical_site:
+      preferred_term: dental pulp
+      term:
+        id: UBERON:0001754
+        label: dental pulp
+    evidence:
+      - reference: PMID:20171353
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+        explanation: Vital pulp therapy.
       - reference: PMID:38129755
         reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
         supports: SUPPORT
@@ -822,4 +836,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Moved the PMID:36580161 network meta-analysis finding out of the primary pulpotomy success row, whose population names only PMID:38129755, into its own ranking row with quoted comparators; dropped zinc oxide eugenol alone (65%) from that row's comparator, as the source does not compare it with MTA."
+  - timestamp: '2026-12-21T21:37:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Split the vital pulp therapy use, which was bound only to pulp capping (OHD:0000286), into a pulp capping row and a pulpotomy row. The pulpotomy row is left without a procedure term: just search-term OHD l~pulpotomy finds only CDT billing codes, no OHD procedure."
 updated_date: '2026-12-21'
