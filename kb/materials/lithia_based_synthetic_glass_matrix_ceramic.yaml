@@ -1051,23 +1051,7 @@ products:
     description: "Lithium disilicate CAD/CAM block supplied fully crystallized; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant. No 510(k) is attached: the closest clearance, K202952, is named Amber Mill Q Series & Amber Mill Direct Series."
   - name: GC Initial LiSi Block
     manufacturer: GC America, Inc.
-    description: "Lithium disilicate CAD/CAM block supplied fully crystallized; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Cleared by 510(k) K153130 under the device name Initial LiSi Block (GC is the manufacturer's brand), product code EIH; manufacturer from that 510(k)'s applicant."
-    submissions:
-      - agency: FDA
-        submission_number: K153130
-        pathway: PREMARKET_NOTIFICATION_510K
-        decision: CLEARED
-        decision_date: '2016-09-13'
-        product_code: EIH
-        regulation_number: '872.6660'
-        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K153130
-        evidence:
-          - reference: FDA_PMN:K153130
-            reference_title: 'Initial LiSi Block'
-            supports: SUPPORT
-            evidence_source: REGULATORY_DOCUMENT
-            snippet: '510(k) number: K153130 Device name: Initial LiSi Block Applicant: GC America, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 2016-09-13 Decision: Substantially Equivalent'
-            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+    description: "Lithium disilicate CAD/CAM block supplied fully crystallized; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. openFDA lists it as Initial LiSi Block (K153130), not an exact name match, so none is attached. Manufacturer from that 510(k)'s applicant."
   - name: CEREC Tessera
     manufacturer: Dentsply Sirona
     description: "CAD/CAM block its source describes as a partially crystallized lithium di/alumino silicate ceramic, crystallized after milling; a broad fit here (see notes). Its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant of the CEREC Tessera abutment block 510(k)s (K221402, K252248), which are for abutments and are not attached."
@@ -1818,6 +1802,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:37:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Detached 510(k) K153130 from GC Initial LiSi Block: its device name, Initial LiSi Block, is not an exact name match; the description now names it as the nearest clearance."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
