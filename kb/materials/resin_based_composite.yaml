@@ -68,6 +68,12 @@ description_evidence:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: 'increased risk of secondary caries (RR 2.14, 95% CI 1.67 to 2.74, P value < 0.001 (low-quality evidence))'
     explanation: 'Secondary caries against amalgam.'
+  - reference: PMID:24683067
+    reference_title: 'Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'resin restorations had a significantly higher risk of failure than amalgam restorations (risk ratio (RR) 1.89, 95% confidence interval (CI) 1.52 to 2.35'
+    explanation: 'Risk of failure against amalgam.'
 record_term:
   id: OHD:0000036
   label: resin-based composite dental restoration material
@@ -1890,4 +1896,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description and properties[0]: shrinkage is no longer called the main materials problem; PMID:21093034 says only that recent development has addressed it and that its stress may harm the bond."
+  - timestamp: '2026-12-21T21:38:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "description_evidence: added the PMID:24683067 quote on risk of failure against amalgam, so the description's last sentence is quoted in full."
 updated_date: '2026-12-21'
