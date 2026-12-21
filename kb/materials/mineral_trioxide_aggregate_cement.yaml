@@ -673,7 +673,7 @@ regulatory_status:
       - name: Filling the root canal during endodontic therapy
         use_context: ENDODONTIC
     source_url: https://www.ecfr.gov/current/title-21/section-872.3820
-    notes: MTA is not a resin, but openFDA lists MTA 510(k)s under product code KIF of this regulation, among them the first, MINERAL TRIOXIDE AGGREGATE (MTA) (K964174, Tulsa Dental Products, 1997), MTA ANGELUS (K112046, 2012) and PROROOT MTA WHITE, PROROOT MTA GRAY (K142178, 2015). The regulation is class II when no chloroform is an ingredient and class III otherwise; MTA contains none, so class II is recorded.
+    notes: MTA is not a resin, but openFDA lists MTA 510(k)s under product code KIF of this regulation, among them the earliest openFDA lists under the name MTA, MINERAL TRIOXIDE AGGREGATE (MTA) (K964174, Tulsa Dental Products, 1997), MTA ANGELUS (K112046, 2012) and PROROOT MTA WHITE, PROROOT MTA GRAY (K142178, 2015). The regulation is class II when no chloroform is an ingredient and class III otherwise; MTA contains none, so class II is recorded.
     evidence:
       - reference: CFR:872.3820
         reference_title: 21 CFR 872.3820 Root canal filling resin
@@ -698,7 +698,7 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Device name: MINERAL TRIOXIDE AGGREGATE (MTA) Applicant: Tulsa Dental Products, Ltd. Product code: KIF Regulation number: 872.3820 Decision date: 1997-02-10 Decision: Substantially Equivalent'
-        explanation: The first MTA 510(k), cleared under KIF.
+        explanation: The earliest 510(k) openFDA lists under the name MTA, cleared under KIF.
 products:
   - name: ProRoot MTA
     manufacturer: Dentsply
@@ -854,4 +854,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Kept resin-containing for TheraCal LC in the leachables description and added the signed Table 1 quote from DOI:10.1016/j.dental.2026.07.021 that it contains resin (Bis-GMA, PEGDMA)."
+  - timestamp: '2026-12-21T21:38:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "K964174 is now called the earliest 510(k) openFDA lists under the name MTA, not the first MTA 510(k), in the regulatory notes and its evidence explanation."
 updated_date: '2026-12-21'
