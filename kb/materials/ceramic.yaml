@@ -464,7 +464,7 @@ properties:
     value: "124.89 (Performance Plus); 152.22 (Cergo); 163.95 (Esthetic Empress)"
     unit: MPa
     test_method: Biaxial flexure
-    conditions: Three commercial pressable leucite-based core ceramics, as-fired
+    conditions: Three commercial pressable leucite-based core ceramics, unetched
     description: "Three commercial pressable leucite-based core ceramics. After 9% hydrofluoric acid etching their strength fell to 98.37 MPa (Performance Plus), 117.42 MPa (Cergo) and 143.74 MPa (Esthetic Empress)."
     evidence:
       - reference: PMID:25489158
@@ -1495,4 +1495,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Corrigendum explanation: refers to the zirconia figure in the per-material value, not a lower bound."
+  - timestamp: '2026-12-21T21:53:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Leucite biaxial strength conditions: unetched, matching the source's untreated group and the leucite record."
 updated_date: '2026-12-21'
