@@ -80,3 +80,21 @@ excerpts:
     source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
     validator_version: 0.10.0
     verified_at: '2026-12-21'
+- text: Alternative dental restorative materials include resin-based composite (RBC) and glass-ionomer cement (GIC), but both have uncertain environmental impacts.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: This showed that levels of total suspended solids derived from RBC and GIC materials were higher than permissible limits according to the Protection of the Environment Act (2003) and EU Directive 91/271/EEC. The highest levels related to GIC material.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: there were no data available relating to the materials themselves
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
