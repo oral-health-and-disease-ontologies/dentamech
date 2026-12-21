@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_composite
+  path: kb/materials/resin_based_composite.yaml
+session:
+  id: 2026-12-21T214043Z-claude-code-f68111
+  timestamp: '2026-12-21T21:40:43Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: 'Shrinkage no longer called the main materials problem (description, properties[0]); PMID:24683067
+    risk-of-failure quote added to description_evidence; photoinitiator row says the review assumes camphorquinone-amine
+    for one product, quote set PARTIAL in two places; environmental row: zebrafish ranking (experimental
+    composite most toxic), carbon footprint about 1.7 times glass ionomer, monomer clause separates clinic
+    wastewater from laboratory leaching; PMID:21093034 retyped OTHER in three places; class V contraindication
+    explanation reworded; German S3 guideline quote added to inlays/onlays.'
