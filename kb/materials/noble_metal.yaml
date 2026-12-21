@@ -311,11 +311,11 @@ standards:
     organization: ISO
 products:
   - name: NobleCrown NF
-    description: Cobalt-palladium-chromium (CoPdCr) casting alloy, one of the palladium-alloyed base metal alloys that 25% palladium raises to the noble class; its corrosion was compared with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no 510(k) under this name.
+    description: Cobalt-palladium-chromium (CoPdCr) casting alloy of the palladium-alloyed base metal subclass (PMID:21194586), whose corrosion was compared there with CoCr and NiCr alloys. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
   - name: Callisto CP+
     description: Cobalt-palladium-chromium (CoPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
   - name: Noble Crown
-    description: Nickel-palladium-chromium (NiPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no 510(k) under this name.
+    description: Nickel-palladium-chromium (NiPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
 notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402, cited on the silver-palladium record, applies its corrosion test to a Pd-Ag alloy. PMID:1777669, PMID:8642521 and CFR:872.3060 use ''noble'' in a broad sense that includes high-noble alloys.'
 parents:
   - OHD:0000048
@@ -424,4 +424,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Pd-Cu against Pd-Co porcelain bond row: added that PMID:8642521 does not state the alloys' noble-metal content. Review of #135."
+  - timestamp: '2026-12-21T21:37:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: NobleCrown NF described as of the palladium-alloyed base metal subclass (PMID:21194586) without asserting its own palladium content; all three products now say openFDA lists no dental 510(k) under the name. Review of #135."
 updated_date: '2026-12-21'
