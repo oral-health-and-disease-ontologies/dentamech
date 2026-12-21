@@ -300,6 +300,30 @@ properties:
     evidence_source: IN_VITRO
     snippet: 'Sound human molars (N=60, n=10 per group) were randomly divided into 6 groups: Group C: Control, no preparation or restoration; Group LI: Endocrown made of Li2Si2O5 (IPS e.max CAD) and Group LA: Endocrown made of multiphase resin composite material (Lava Ultimate). ... their cementation surfaces were silica coated (CoJet System) and silanized (ESPE-Sil). Endocrowns were then adhesively cemented (Variolink II). All specimens were thermocycled (×10,000 cycles). While half of the specimens in each group were subjected to axial (C(A), LI(A), LA(A)), the other half was subjected to lateral static (C(L), LI(L), LA(L)) loading (1mm/min). ... Under axial loading, mean fracture strength (N) did not show significant difference between groups: LAA (2675±588)(a), LIA (2428±566)(a), CA (2151±672)(a) (p>0.05) and under lateral loading, LAL (838±169)(A) presented significantly lower mean values than those of other groups: CL (1499±418)(B), LIL (1118±173)(B) (p<0.05).'
     explanation: Group definitions, cementation/thermocycling/loading protocol, and axial and lateral endocrown fracture loads for Lava Ultimate (LA) vs IPS e.max CAD (LI) and intact molars (C).
+- name: Biaxial flexural strength bonded to a dentin analog (Lava Ultimate, against four CAD/CAM materials)
+  property_type: FLEXURAL_STRENGTH
+  test_method: Biaxial flexural test on discs (n = 20, 12 mm diameter, 1 mm thick), alone and bonded to a dentin analog (NEMA G10)
+  conditions: In vitro; Lava Ultimate, called a 3D-milled resin-based composite, against Emax CAD, Empress CAD, Vita Enamic and the 3D-printed Crown X
+  description: Bonded to the dentin analog, Lava Ultimate ranked fourth of the five, above only the printed composite. The abstract gives no value for it.
+  evidence:
+    - reference: PMID:40972242
+      reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Disk-shaped specimens (n = 20, d = 12 mm, t = 1 mm) were fabricated. BFS and BFM were measured using biaxial flexural testing. Additional specimens were bonded to dentin analog (NEMA G10) and tested for BFS.
+      explanation: Specimens and test.
+    - reference: PMID:40972242
+      reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: 'When bonded to dentin analog, BFS ranking changed: Emax CAD > Empress CAD > Enamic > Lava Ultimate > Crown X.'
+      explanation: Ranking when bonded.
+    - reference: PMID:40972242
+      reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: polymer-infiltrated ceramic (Vita Enamic), 3D-milled resin-based composite (Lava Ultimate), and 3D-printed resin-based composite (Crown X)
+      explanation: How the paper classes Lava Ultimate.
 clinical_performance:
 - name: CAD/CAM inlays and onlays, 18-month survival
   measure_type: SURVIVAL_RATE
@@ -564,4 +588,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T16:26:27+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "JMBBM batch: added the bonded biaxial flexural strength ranking of Lava Ultimate (PMID:40972242), from the abstract."
+updated_date: '2026-12-21'

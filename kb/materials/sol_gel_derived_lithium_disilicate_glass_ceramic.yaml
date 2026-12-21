@@ -1,0 +1,173 @@
+id: dentamech:bb7385a6-1768-441a-b6dc-5b8acce184ed
+name: Sol-gel derived lithium disilicate glass-ceramic
+status: PROPOSED
+category: CERAMIC
+experimental: true
+purpose: RESTORATIVE
+restorative_class: CERAMIC
+description: An experimental lithium disilicate glass-ceramic made from sol-gel derived powder by pressureless sintering. In the one study curated, the stirring speed during sol-gel synthesis changed the microstructure, the phases and the density of the sintered ceramic; 400 rpm gave the best result, with a flexural strength of 182.72 MPa, a hardness of 3.84 GPa and a fracture toughness of 3.07 MPa·m½ at 94% relative density. Lithium disilicate glass-ceramics are restorative dental materials; no dental use of this sol-gel ceramic was tested.
+description_evidence:
+  - reference: PMID:41043217
+    reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Lithium disilicate (LD) glass-ceramics were fabricated through conventional sol-gel and pressureless sintering methods, with the influence of stirring speeds (200, 400, 600 and 1000 rpm) on their microstructural evolution, phase formation, and mechanical properties being systematically investigated.'
+    explanation: Material and processing.
+  - reference: PMID:41043217
+    reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Optimal performance was obtained at the stirring speed of 400 rpm, yielding glass-ceramics with exceptional properties: highest relative density (94.01 ± 0.16 %), flexural strength (182.72 ± 1.5 MPa), hardness (3.84 ± 0.20 GPa), and fracture toughness (3.07 ± 0.17 MPa·m1/2).'
+    explanation: Best properties reached.
+  - reference: DOI:10.1016/j.jmbbm.2025.107218
+    reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'glass-ceramics have gained widespread adoption in restorative dentistry since their commercial debut in 1998'
+    explanation: Scope basis. The abstract does not mention dentistry; the introduction places lithium disilicate glass-ceramics in restorative dentistry.
+synonyms:
+  - sol-gel lithium disilicate glass-ceramic
+parents:
+  - OHD:0001054
+setting_mechanisms:
+  - SINTERING
+composition:
+  - name: Lithium disilicate crystals
+    role: CRYSTALLINE_PHASE
+    chemical:
+      preferred_term: lithium disilicate (Li2Si2O5)
+    description: The crystal phase precipitated in the sintered glass-ceramic; the abstract does not give the precursors or the full phase composition. ChEBI returned no lithium disilicate term (searched by name), so it is unbound.
+    evidence:
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Lithium disilicate (LD) glass-ceramics were fabricated through conventional sol-gel and pressureless sintering methods, with the influence of stirring speeds (200, 400, 600 and 1000 rpm) on their microstructural evolution, phase formation, and mechanical properties being systematically investigated.'
+        explanation: The material.
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'the mechanical property variations were also linked with the differing aspect ratios of the precipitated LD crystals within the microstructures'
+        explanation: Lithium disilicate crystals in the microstructure.
+properties:
+  - name: Flexural strength (400 rpm stirring)
+    property_type: FLEXURAL_STRENGTH
+    value: 182.72 ± 1.5
+    unit: MPa
+    test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
+    description: The best of four stirring speeds (200, 400, 600 and 1000 rpm). At 400 rpm the ceramic also had the highest relative density (94.01%). The authors link the differences between speeds to the aspect ratio of the lithium disilicate crystals.
+    evidence:
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Lithium disilicate (LD) glass-ceramics were fabricated through conventional sol-gel and pressureless sintering methods, with the influence of stirring speeds (200, 400, 600 and 1000 rpm) on their microstructural evolution, phase formation, and mechanical properties being systematically investigated.'
+        explanation: Material, processing and the speeds compared.
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Optimal performance was obtained at the stirring speed of 400 rpm, yielding glass-ceramics with exceptional properties: highest relative density (94.01 ± 0.16 %), flexural strength (182.72 ± 1.5 MPa), hardness (3.84 ± 0.20 GPa), and fracture toughness (3.07 ± 0.17 MPa·m1/2).'
+        explanation: Values at the best speed.
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'the mechanical property variations were also linked with the differing aspect ratios of the precipitated LD crystals within the microstructures'
+        explanation: What the authors link the differences to.
+  - name: Hardness (400 rpm stirring)
+    property_type: HARDNESS
+    value: 3.84 ± 0.20
+    unit: GPa
+    test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
+    description: Hardness at the best of four stirring speeds (200, 400, 600 and 1000 rpm).
+    evidence:
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Lithium disilicate (LD) glass-ceramics were fabricated through conventional sol-gel and pressureless sintering methods, with the influence of stirring speeds (200, 400, 600 and 1000 rpm) on their microstructural evolution, phase formation, and mechanical properties being systematically investigated.'
+        explanation: Material, processing and the speeds compared.
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Optimal performance was obtained at the stirring speed of 400 rpm, yielding glass-ceramics with exceptional properties: highest relative density (94.01 ± 0.16 %), flexural strength (182.72 ± 1.5 MPa), hardness (3.84 ± 0.20 GPa), and fracture toughness (3.07 ± 0.17 MPa·m1/2).'
+        explanation: Values at the best speed.
+  - name: Fracture toughness (400 rpm stirring)
+    property_type: FRACTURE_TOUGHNESS
+    value: 3.07 ± 0.17
+    unit: MPa·m½
+    test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
+    description: Fracture toughness at the best of four stirring speeds (200, 400, 600 and 1000 rpm).
+    evidence:
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Lithium disilicate (LD) glass-ceramics were fabricated through conventional sol-gel and pressureless sintering methods, with the influence of stirring speeds (200, 400, 600 and 1000 rpm) on their microstructural evolution, phase formation, and mechanical properties being systematically investigated.'
+        explanation: Material, processing and the speeds compared.
+      - reference: PMID:41043217
+        reference_title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Optimal performance was obtained at the stirring speed of 400 rpm, yielding glass-ceramics with exceptional properties: highest relative density (94.01 ± 0.16 %), flexural strength (182.72 ± 1.5 MPa), hardness (3.84 ± 0.20 GPa), and fracture toughness (3.07 ± 0.17 MPa·m1/2).'
+        explanation: Values at the best speed.
+notes: 'One study (PMID:41043217, DOI:10.1016/j.jmbbm.2025.107218); only its first page was available, so the values come from the PubMed abstract and the test methods and precursors are not recorded. The parent is lithia based synthetic glass matrix ceramic (OHD:0001054), whose definition names a lithium disilicate system. Scope rests on the introduction quote and on lithium disilicate glass-ceramics being restorative dental materials; the paper itself tests no dental use. No CURATION_TODO is opened, because one laboratory''s synthesis route is not a grain to propose as a term; OHD''s lithium disilicate class is the parent itself, defined by its lithium disilicate system, so there is no class gap to propose; OHD has no term for a processing route such as sol-gel (l~disilicate and l~sol-gel find nothing, since the parent''s label says lithia; searched 2026-12-21).'
+discussions:
+  - discussion_id: sol-gel-lithium-disilicate-methods
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    attaches_to:
+      - properties
+    prompt: Which tests gave the strength, hardness and toughness, and what were the sol-gel precursors and sintering schedule? The full text was not available. How does the 182.72 MPa strength compare with commercial lithium disilicate measured the same way?
+    rationale: The record rests on one abstract.
+creation_date: '2026-12-21'
+updated_date: '2026-12-21'
+curation_history:
+  - timestamp: '2026-12-21T16:24:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-21T16:26:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated from one study (PMID:41043217), abstract and first page only: description, composition, one property row, notes and a knowledge gap; DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T16:38:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes say why no CURATION_TODO is opened, with the OHD searches run, following the precedent of the other single-laboratory lithium disilicate record."
+  - timestamp: '2026-12-21T16:52:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: the description names microstructure, phases and density, the effects the quoted abstract states, instead of the powder."
+  - timestamp: '2026-12-21T17:34:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: notes say OHD:0001054 is the lithium disilicate class, so there is no class gap to propose, rather than that OHD lacks a lithium disilicate term."
+  - timestamp: '2026-12-21T17:42:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: split the combined row into flexural strength, hardness and fracture toughness rows, each with its own value and unit."
+  - timestamp: '2026-12-21T17:55:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: conditions say the sol-gel synthesis was stirred at 400 rpm, not a powder."

@@ -275,6 +275,68 @@ properties:
         evidence_source: OTHER
         snippet: with lower values indicating improved wetting behaviour
         explanation: How to read a contact angle; background.
+  - name: Biaxial flexural strength bonded to a dentin analog (VITA Enamic, against four CAD/CAM materials)
+    property_type: FLEXURAL_STRENGTH
+    test_method: Biaxial flexural test on discs (n = 20, 12 mm diameter, 1 mm thick), alone and bonded to a dentin analog (NEMA G10); Weibull analysis
+    conditions: In vitro; Vita Enamic against Emax CAD, Empress CAD, Lava Ultimate and the 3D-printed Crown X
+    description: Bonded to the dentin analog, Enamic ranked third of the five, but had the highest Weibull modulus, so the least variable strength. The abstract gives no strength value for it.
+    evidence:
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped specimens (n = 20, d = 12 mm, t = 1 mm) were fabricated. BFS and BFM were measured using biaxial flexural testing. Additional specimens were bonded to dentin analog (NEMA G10) and tested for BFS.
+        explanation: Specimens and test.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'When bonded to dentin analog, BFS ranking changed: Emax CAD > Empress CAD > Enamic > Lava Ultimate > Crown X.'
+        explanation: Ranking when bonded.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull analysis showed Vita Enamic had highest Weibull modulus when bonded, indicating lowest variability, while Emax CAD showed lowest despite superior strength.
+        explanation: Reliability when bonded.
+  - name: Fatigue failure load of occlusal veneers under bruxism-simulating loading (VITA Enamic)
+    property_type: OTHER
+    value: 274.1 ± 50.3
+    unit: N
+    test_method: Chewing simulation (50 N, 4 Hz, 300,000 cycles), then lateral cyclic loading at 2 Hz rising from 50 N to 500 N over 8 h until failure; Weibull analysis
+    conditions: In vitro; CAD/CAM occlusal veneers on natural lower molars (n = 10 per material), against IPS e.max CAD and Bruxzir
+    description: Between lithium disilicate and zirconia in failure load, significantly below zirconia, with the highest Weibull modulus (1.77). The authors suggest hybrid ceramic for occlusal veneers under normal loads, for its reliability, and zirconia under bruxing.
+    evidence:
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Thirty occlusal veneers were fabricated for natural lower molars using 3 different CAD/CAM materials (n = 10 per material): lithium disilicate (IPS e.max CAD), hybrid ceramic (Vita Enamic) and translucent zirconia (Bruxzir).'
+        explanation: Materials and specimens; "hybrid ceramic" is Vita Enamic.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were then cyclically fatigued to failure by lateral loading at a frequency of 2 Hz to simulate bruxing using a custom-made device attached to a universal testing machine. A linear increase of the lateral load from 50 N to 500 N over a period of 8 h was applied to accelerate the fatigue.
+        explanation: The fatigue test.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The load at failure was 250.7 ± 46.1 N, 274.1 ± 50.3 N and 335.3 ± 55.0 N for lithium disilicate, hybrid ceramic and zirconia, respectively. The zirconia group had a significantly higher failure load than the other two groups (p < 0.05).
+        explanation: Failure loads; only zirconia differed significantly.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hybrid ceramic samples, on the other hand, showed the highest Weibull modulus for fatigue (1.77), followed by IPS e.max CAD (1.21) and Bruxzir (1.14).
+        explanation: Weibull moduli.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Under normal cyclic occlusal loads, using hybrid ceramics for occlusal veneers might be advantageous because of their higher reliability for fatigue. However, under heavy occlusal loads such as bruxing, zirconia veneers will provide a better fatigue performance.
+        explanation: The authors' conclusion.
 clinical_performance:
   - name: Survival of implant-supported single crowns at 12 months (VITA Enamic)
     measure_type: SURVIVAL_RATE
@@ -903,7 +965,19 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Second review of #105: the linear wear quote now starts with what it measures, and the scanning method is quoted.'
-updated_date: '2026-12-04'
+  - timestamp: '2026-12-21T16:26:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "JMBBM batch: added the bonded biaxial flexural strength ranking and Weibull modulus of VITA Enamic (PMID:40972242) and the fatigue failure load of Enamic occlusal veneers (PMID:41151461), from abstracts."
+  - timestamp: '2026-12-21T16:39:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Fatigue row: dropped a comparison with lithium disilicate that the abstract does not state."
+updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5
     reference_title: Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses

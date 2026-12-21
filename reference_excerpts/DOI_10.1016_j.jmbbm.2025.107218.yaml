@@ -1,0 +1,10 @@
+reference_id: DOI:10.1016/j.jmbbm.2025.107218
+title: Preparation and characterization of lithium disilicate glass-ceramics derived from sol-gel route with varied agitation speeds
+source_char_count: 3999
+excerpts:
+- text: glass-ceramics have gained widespread adoption in restorative dentistry since their commercial debut in 1998
+  verification:
+    method: local_full_text
+    source_sha256: d8b62f4251f83474d816942c4f32019b3ce3cf4bf79dd5313ea85802d991314a
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'

@@ -203,6 +203,66 @@ properties:
     evidence_source: IN_VITRO
     snippet: While the microhardness and surface quality of some resin luting cements hardly changed, others showed significantly reduced values in microhardness and changes in their surface quality (p < 0.001).
     explanation: Variation among products.
+- name: Interface fracture toughness of VITA Enamic bonded with NX3 Nexus, under mixed-mode bending
+  property_type: FRACTURE_TOUGHNESS
+  test_method: Miniature mixed-mode bending of notched, bonded beams at three mode mixities, with in situ microscopy and digital image correlation; interface toughness by the area method, with a full uncertainty analysis
+  conditions: In vitro; VITA Enamic beams etched with 5% hydrofluoric acid, treated with Optibond eXtra Universal primer and adhesive, and bonded with NX3 Nexus Third Generation cement in a 200 μm layer
+  description: The paper reports interface toughness as a critical energy release rate, not as a stress intensity in MPa·m½. Nine tests gave 21 values of it, which differed between specimens and cycles far more than the measurement uncertainty, so no single value is recorded. The effect of mode mixity was negligible next to this spread, which the authors attribute to the interface itself (surface roughness and chemical variation) and expect to be larger under clinical conditions.
+  evidence:
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: The beams were bonded with NX3 Nexus™ Third Generation dental cement (Kerr Corporation, USA). This dental cement is composed of dimethacrylate monomers reinforced with ceramic fillers.
+      explanation: The cement and its composition.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: of Vita Enamic® polymer-infiltrated ceramic network (VITA Zahnfabrik, Germany), from here called ceramic.
+      explanation: The bonded substrate.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Optibond™ eXtra Universal primer and adhesive (Kerr Corporation, USA) were applied on the bonded surfaces during, respectively,
+      explanation: The primer and adhesive.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: In addition, the adhesive layer thickness was defined to be at 200 μm, ... First, a chemical etching is performed on the ceramic bonded surface with a 5% hydrofluoric acid for 1 min.
+      explanation: Layer thickness and etching.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Nine tests were carried out for three different mode mixities, from which 21 values of the interface toughness were estimated using the area method.
+      explanation: Number of tests and values.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: i.e. the Critical Energy Release Rate (CERR). The method consists of measuring the work performed during a cycle as the area under the force-displacement curve.
+      explanation: The quantity measured is a critical energy release rate, from the work of each cycle.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: These results show that the variation between cycles and samples is larger than the estimated uncertainty for most measured CERR values.
+      explanation: The spread exceeds measurement uncertainty.
+    - reference: PMID:41100909
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: the actual interface has a spread in toughness which is likely due to surface roughness and chemical variations along the adhesion surface, instead of due to mode mixity
+      explanation: The authors' explanation of the spread.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Moreover, it is expected that this variability will be much larger under clinical conditions.
+      explanation: The authors' expectation for clinical use.
 clinical_uses:
 - name: Luting of indirect single-tooth restorations
   use_context: LUTING
@@ -616,6 +676,10 @@ discussions:
   - composition
   prompt: 'No source read gives the composition of a commercial resin cement: the base monomers, fillers, initiator system or proportions. The methacrylate matrix and the acidic functional monomers are recorded from laboratory studies of self-adhesive cements.'
   rationale: A materials-science review or manufacturers' safety data sheets would supply it.
+products:
+  - name: NX3 Nexus Third Generation
+    manufacturer: Kerr Corporation
+    description: Resin cement of dimethacrylate monomers and ceramic fillers, used to bond VITA Enamic beams in a mixed-mode interface toughness study (DOI:10.1016/j.jmbbm.2025.107227). Kerr's 510(k) K062519 is named NEXUS 3; nothing in that record ties it to this product name, so it is not attached.
 notes: '10-MDP. Not recorded as a component: the source read says it is effective for bonding to zirconia, not that it is in the cement. The zirconia use records it.
 
   Scope. One record covers conventional (used with an adhesive) and self-adhesive resin cements; OHD has a single term for both. Self-adhesive-specific findings are named as such.
@@ -680,4 +744,22 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T16:26:27+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "JMBBM batch: added the interface fracture toughness of VITA Enamic bonded with NX3 Nexus under mixed-mode bending (DOI:10.1016/j.jmbbm.2025.107227, CC BY full text, signed; PMID:41100909)."
+- timestamp: '2026-12-21T17:03:25+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added NX3 Nexus Third Generation (Kerr Corporation, DOI:10.1016/j.jmbbm.2025.107227); K062519 (NEXUS 3) not attached, as nothing ties it to this name."
+- timestamp: '2026-12-21T17:33:47+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Review of #133: interface toughness row retyped from BOND_STRENGTH to FRACTURE_TOUGHNESS, as universal_adhesive records interfacial toughness; description and a new quote say the paper reports a critical energy release rate."
+updated_date: '2026-12-21'

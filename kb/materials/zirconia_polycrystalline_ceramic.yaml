@@ -241,6 +241,86 @@ properties:
         evidence_source: IN_VITRO
         snippet: Sintering adopted a gradient temperature profile from room temperature to 1450°C
         explanation: 'Methods: the sintering profile.'
+  - name: Surface tetragonal-to-monoclinic transformation with bacteria and steam aging, by surface treatment (implant zirconia)
+    property_type: OTHER
+    test_method: Raman microscopy of surface monoclinic content after exposure to mammalian cells or bacteria, and after autoclave steam aging up to 20 h
+    conditions: In vitro; partially yttria- or magnesia-stabilized zirconia for dental implants, polished, acid-etched or sandblasted
+    description: Early-colonizing oral bacteria raised the monoclinic content of acid-etched yttria-stabilized zirconia about fivefold over control. Under steam aging, acid-etched surfaces transformed fast (54.6% monoclinic after 4 h, 77.0% after 20 h), while polished or sandblasted surfaces had about 4% after 4 h and reached about 40% by 20 h. The authors conclude that acid-etching or an acidic environment makes zirconia more prone to surface degradation.
+    evidence:
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Partially yttria- or magnesia-stabilized zirconia specimens were polished, acid-etched, or sandblasted. Zirconia disks were exposed to mammalian cells or bacteria. Surface degradation via tetragonal-to-monoclinic phase transformation was assessed by Raman microscopy. Zirconia bars were subjected to accelerated aging by exposure to autoclave steam.
+        explanation: Materials, surface treatments and exposures.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Early-colonizing oral bacteria significantly increased monoclinic content ∼5-fold on acid-etched yttria-stabilized zirconia versus control (p < 0.05). Surface monoclinic content on acid-etched zirconia increased rapidly (54.6 ± 9.3 %) after 4 h of aging before plateauing (77.0 ± 5.7 %) after 20 h. In contrast, polished or sandblasted zirconia exhibited minimal monoclinic content (∼4 %) after 4 h that gradually increased to ∼40 % by 20 h.
+        explanation: Transformation by exposure and surface treatment.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Acid-etching and/or exposure to acidic environment increase zirconia susceptibility to surface degradation, impacting its surface and mechanical properties.
+        explanation: The authors' conclusion.
+  - name: Four-point flexural strength by surface treatment and after steam aging (implant zirconia)
+    property_type: FLEXURAL_STRENGTH
+    test_method: Four-point bending of bars to failure, before and after autoclave steam aging
+    conditions: In vitro; partially yttria- or magnesia-stabilized zirconia, machined, acid-etched or sandblasted; the abstract does not say which stabilizer each value belongs to
+    description: Acid-etching lowered strength to 585 MPa, while sandblasted bars (922 MPa) matched the machined control (921 MPa). Aging lowered the strength of machined and sandblasted zirconia, significantly only for machined bars (782 MPa).
+    evidence:
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Partially yttria- or magnesia-stabilized zirconia specimens were polished, acid-etched, or sandblasted. Zirconia disks were exposed to mammalian cells or bacteria. Surface degradation via tetragonal-to-monoclinic phase transformation was assessed by Raman microscopy. Zirconia bars were subjected to accelerated aging by exposure to autoclave steam.
+        explanation: Materials, surface treatments and exposures.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Surface morphology was examined by scanning electron microscopy, and mechanical strength was measured using four-point bend test loading until failure.
+        explanation: The strength test.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Acid-etching treatment significantly reduced the flexural strength of zirconia (585 ± 34 MPa) while sandblasting variants were statistically similar (922 ± 52 MPa) to machined control (921 ± 74 MPa). Aging reduced the flexural strength of machined or sandblasted zirconia, which was significant (p < 0.05) for machined zirconia (782 ± 178 MPa).
+        explanation: Strength by treatment and after aging.
+  - name: Fatigue failure load of occlusal veneers under bruxism-simulating loading (Bruxzir translucent zirconia)
+    property_type: OTHER
+    value: 335.3 ± 55.0
+    unit: N
+    test_method: Chewing simulation (50 N, 4 Hz, 300,000 cycles), then lateral cyclic loading at 2 Hz rising from 50 N to 500 N over 8 h until failure; Weibull analysis
+    conditions: In vitro; CAD/CAM occlusal veneers on natural lower molars (n = 10 per material), against IPS e.max CAD and Vita Enamic
+    description: The highest failure load of the three, significantly above the other two, but the lowest Weibull modulus (1.14). Veneers that fractured failed at higher loads than those that debonded. The abstract calls Bruxzir translucent zirconia without giving its yttria content, so it is recorded on this class.
+    evidence:
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Thirty occlusal veneers were fabricated for natural lower molars using 3 different CAD/CAM materials (n = 10 per material): lithium disilicate (IPS e.max CAD), hybrid ceramic (Vita Enamic) and translucent zirconia (Bruxzir).'
+        explanation: Materials and specimens.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were then cyclically fatigued to failure by lateral loading at a frequency of 2 Hz to simulate bruxing using a custom-made device attached to a universal testing machine. A linear increase of the lateral load from 50 N to 500 N over a period of 8 h was applied to accelerate the fatigue.
+        explanation: The fatigue test.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The load at failure was 250.7 ± 46.1 N, 274.1 ± 50.3 N and 335.3 ± 55.0 N for lithium disilicate, hybrid ceramic and zirconia, respectively. The zirconia group had a significantly higher failure load than the other two groups (p < 0.05).
+        explanation: Failure loads.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hybrid ceramic samples, on the other hand, showed the highest Weibull modulus for fatigue (1.77), followed by IPS e.max CAD (1.21) and Bruxzir (1.14). For the zirconia samples, those fractured had a significantly higher mean load at failure than those debonded.
+        explanation: Weibull moduli and failure modes.
 adverse_effects:
   - name: Fracture origins in clinically failed zirconia-based prostheses
     effect_category: MECHANICAL_FAILURE
@@ -411,6 +491,10 @@ standards:
   - identifier: ISO 13356
     title: Implants for surgery - Ceramic materials based on yttria-stabilized tetragonal zirconia (Y-TZP)
     organization: ISO
+products:
+  - name: BruxZir
+    manufacturer: Prismatik Dentalcraft, Inc.
+    description: Translucent zirconia milled into CAD/CAM occlusal veneers in a bruxism-simulating fatigue study (PMID:41151461). The abstract names neither the BruxZir variant nor its yttria content, so no 510(k) is attached; the manufacturer is the applicant on every BruxZir 510(k) in openFDA (for example K213425, BruxZir Esthetic).
 notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record. The adverse effects from DOI:10.1016/j.dental.2026.07.008 (a scoping review of fractographic studies) and DOI:10.1016/j.dental.2026.05.021 (a modelled life cycle assessment) are recorded here because neither source states the zirconia''s yttria content, except the review''s remark on early 3Y-TZP restorations.'
 parents:
   - OHD:0001033
@@ -717,4 +801,22 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: the life cycle assessment entry now quotes Results 4.2 and the Table 3 caption for the scenario behind Table 3 (laboratory digital workflow with several appointments, patient travel and laboratory transport included), and the local-transport row's explanation says its bare values are read by the quoted column order."
-updated_date: '2026-12-18'
+  - timestamp: '2026-12-21T16:26:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "JMBBM batch: added surface transformation and four-point flexural strength of implant zirconia by surface treatment, bacteria and steam aging (PMID:41046619), and the fatigue failure load of Bruxzir occlusal veneers (PMID:41151461), from abstracts."
+  - timestamp: '2026-12-21T16:52:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: the steam-aging row gives about 4% monoclinic after 4 h, as the abstract does, not at the start."
+  - timestamp: '2026-12-21T17:03:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added BruxZir (PMID:41151461), manufacturer from openFDA applicant; no 510(k) attached, as the variant is not named."
+updated_date: '2026-12-21'
