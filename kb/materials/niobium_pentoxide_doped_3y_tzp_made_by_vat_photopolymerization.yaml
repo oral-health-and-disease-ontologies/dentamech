@@ -68,13 +68,51 @@ composition:
         snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
         explanation: Dopant and levels.
 properties:
-  - name: Fracture toughness, flexural strength and hardness by Nb2O5 level
+  - name: Fracture toughness at 0.3 wt% Nb2O5
     property_type: FRACTURE_TOUGHNESS
-    value: 4.36 to 7.52
+    value: '7.52'
     unit: MPa·m½
     test_method: Mechanical testing of VPP-printed, sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; 3Y-TZP with 0.3 wt% Nb2O5, printed by vat photopolymerization and sintered at 1500 °C
+    description: Low doping (0.3 wt%) raised toughness significantly, from 4.36 MPa·m½ in the undoped VPP-printed control to 7.52 MPa·m½. The abstract gives no toughness for 0.6 or 1.2 wt%.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+        explanation: Specimens.
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Mechanical testing revealed that low Nb2O5 doping (0.3 wt%) significantly improved fracture toughness (from 4.36 to 7.52 MPa m1/2), while higher doping levels led to a decline in flexural strength (from 999.68 to 380.23 MPa) and hardness (from 12.71 to 9.51 GPa).'
+        explanation: Measured values.
+  - name: Flexural strength by Nb2O5 level
+    property_type: FLEXURAL_STRENGTH
+    unit: MPa
+    test_method: Mechanical testing of VPP-printed, sintered specimens; the abstract does not name the test methods
     conditions: In vitro; 3Y-TZP with 0 to 1.2 wt% Nb2O5, printed by vat photopolymerization and sintered at 1500 °C
-    description: Toughness rose from 4.36 (undoped) to 7.52 MPa·m½ at 0.3 wt% Nb2O5. Higher doping lowered flexural strength from 999.68 to 380.23 MPa and hardness from 12.71 to 9.51 GPa; the abstract does not say at which doping level the lowest values were reached.
+    description: Higher doping lowered flexural strength, from 999.68 to 380.23 MPa. The abstract does not say which doping level gave either value, so no value is recorded.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+        explanation: Specimens.
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Mechanical testing revealed that low Nb2O5 doping (0.3 wt%) significantly improved fracture toughness (from 4.36 to 7.52 MPa m1/2), while higher doping levels led to a decline in flexural strength (from 999.68 to 380.23 MPa) and hardness (from 12.71 to 9.51 GPa).'
+        explanation: Measured values.
+  - name: Hardness by Nb2O5 level
+    property_type: HARDNESS
+    unit: GPa
+    test_method: Mechanical testing of VPP-printed, sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; 3Y-TZP with 0 to 1.2 wt% Nb2O5, printed by vat photopolymerization and sintered at 1500 °C
+    description: Higher doping lowered hardness, from 12.71 to 9.51 GPa. The abstract does not say which doping level gave either value, so no value is recorded.
     evidence:
       - reference: PMID:41027093
         reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
@@ -148,3 +186,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Notes say why no CURATION_TODO is opened, with the OHD searches run, following the precedent of the other single-laboratory lithium disilicate record."
+  - timestamp: '2026-12-21T17:33:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: split the combined row into fracture toughness (value 7.52 MPa\u00b7m\u00bd at 0.3 wt%, the undoped 4.36 kept as a comparison), flexural strength and hardness; the last two carry no value, as the abstract does not tie their endpoints to doping levels."
