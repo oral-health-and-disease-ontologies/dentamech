@@ -1,6 +1,6 @@
 id: OHD:0001087
 name: Titanium alloy
-description: A titanium alloy, most often Ti6Al4V (Ti-6Al-4V, titanium grade 5 or grade 23); titanium-zirconium alloys are also used for dental implants, and a titanium-niobium-silver alloy, Ti-35Nb-4Ag, has been studied in vitro for them. Titanium alloys were developed for dental implants as alternatives to commercially pure titanium. A review found several in vitro studies showing their mechanical superiority, but no evidence that supports replacing commercially pure titanium in vivo. A systematic review found titanium-zirconium narrow diameter implants similar to commercially pure titanium ones in 1-year survival and bone loss. A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V. In vitro, Ti-6Al-4V cast crowns and fixed partial dentures fit more closely than commercially pure titanium ones. FDA's endosseous dental implant regulation names titanium alloy as an example material.
+description: A titanium alloy, most often Ti6Al4V (Ti-6Al-4V, titanium grade 5 or grade 23); titanium-zirconium alloys are also used for dental implants, and a titanium-niobium-silver alloy, Ti-35Nb-4Ag, has been studied in vitro for them. Titanium alloys were developed for dental implants as alternatives to commercially pure titanium. A review found several in vitro studies showing their mechanical superiority, but no evidence that supports replacing commercially pure titanium in vivo. A systematic review found titanium-zirconium narrow diameter implants similar to commercially pure titanium ones in 1-year survival and bone loss. A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V. In vitro, Ti-6Al-4V cast crowns and fixed partial dentures had a smaller marginal gap than commercially pure titanium ones. FDA's endosseous dental implant regulation names titanium alloy as an example material.
 description_evidence:
   - reference: PMID:26952502
     reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
@@ -637,4 +637,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Ti-35Nb-4Ag: description names the one titanium-niobium alloy studied, in vitro, with a signed full-text quote that it was evaluated as a dental implant; notes say why its silver is not a composition row here (review of #135)."
+  - timestamp: '2026-12-21T21:37:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: 'fit more closely' reworded to 'had a smaller marginal gap', which is what the quoted PMID:17211501 result states (review of #135)."
 updated_date: '2026-12-21'
