@@ -1,0 +1,18 @@
+history_version: 1
+target:
+  kind: record
+  slug: acid_base_cement
+  path: kb/materials/acid_base_cement.yaml
+session:
+  id: 2026-12-21T182532Z-claude-code-7419cd
+  timestamp: '2026-12-21T18:25:32Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Audited and moved to PROPOSED.
+  details: 'Read every row against its quotes. Added descriptions to the diametral tensile strength row (a range across seven tested cements, not a requirement) and the film thickness row (an FDA maximum, not a measurement). No new sources. Pre-push audit: net setting time (1.5-8 min) and acid erosion (<=0.17-0.40 mm) carried values built by spanning the families; those values are removed and the per-family limits put in the descriptions. Products named in its rows are added to the child records.'

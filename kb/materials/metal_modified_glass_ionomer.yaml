@@ -729,6 +729,25 @@ standards:
   title: Dentistry - Water-based cements - Part 1 - Acid-base cements
   organization: ISO
   url: https://www.iso.org/standard/76037.html
+products:
+- name: Ketac Silver
+  manufacturer: ESPE
+  description: 'Cermet cement, a glass ionomer reinforced with sintered glass-silver particles, the strongest of seven cements tested (PMID:11641841). Cleared under K843566 (1984).'
+  submissions:
+  - agency: FDA
+    submission_number: K843566
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '1984-12-06'
+    product_code: EMA
+    regulation_number: '872.3275'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K843566
+- name: Chelon Silver
+  manufacturer: ESPE
+  description: 'Cermet cement tested for compressive, flexural and diametral tensile strength (PMID:11641841). No 510(k) is attached: openFDA lists ESPE Chelon-Silver (K865028) under product code EBF, and the match was not confirmed.'
+- name: Miracle Mix
+  manufacturer: GC Dental Industrial Corp
+  description: 'Metal-reinforced glass ionomer cement tested for compressive, flexural and diametral tensile strength (PMID:11641841). No 510(k) is attached: openFDA lists only the powder/liquid (K984505) and capsule (K981370) forms, and the paper does not say which was used.'
 discussions:
 - discussion_id: scope-metal-modified-glass-ionomer
   kind: OPEN_QUESTION
@@ -767,7 +786,7 @@ discussions:
     explanation: Less successful than conventional glass ionomer.
 notes: 'Category. CEMENT is kept from the seeded record.
 
-  Products. Ketac Silver, Chelon-Silver, Hi-Dense, Miracle Mix and Riva Silver appear in the sources, but no 510(k) was looked up, so no products are listed.
+  Products. Ketac Silver (with K843566), Chelon Silver and Miracle Mix are listed, from PMID:11641841, each with its openFDA lookup in its description. Hi-Dense and Riva Silver also appear in the sources but are not yet listed, and no 510(k) was looked up for them.
 
   Description. OHD''s definition says the glass is fused with metals such as gold, silver and titanium; the sources read name ceramic-coated silver, amalgam alloy and other metal powders, so the record follows them.'
 parents:
@@ -817,4 +836,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T18:34:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added Ketac Silver (with K843566), Chelon Silver and Miracle Mix (PMID:11641841), named on the acid-base cement record."
+- timestamp: '2026-12-21T18:46:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Review of #134: notes no longer say no products are listed; they name the products now listed and those still to add."
+updated_date: '2026-12-21'

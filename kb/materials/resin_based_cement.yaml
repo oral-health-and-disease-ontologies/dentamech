@@ -680,13 +680,16 @@ products:
   - name: NX3 Nexus Third Generation
     manufacturer: Kerr Corporation
     description: Resin cement of dimethacrylate monomers and ceramic fillers, used to bond VITA Enamic beams in a mixed-mode interface toughness study (DOI:10.1016/j.jmbbm.2025.107227). Kerr's 510(k) K062519 is named NEXUS 3; nothing in that record ties it to this product name, so it is not attached.
+  - name: RelyX Unicem Aplicap
+    manufacturer: 3M ESPE
+    description: 'Self-adhesive resin cement, the comparator in a randomized trial of zinc phosphate luting of metal-based fixed partial dentures (PMID:19100611). No 510(k) is attached: openFDA lists the product as Unicem (for example K020256), not under this name.'
 notes: '10-MDP. Not recorded as a component: the source read says it is effective for bonding to zirconia, not that it is in the cement. The zirconia use records it.
 
   Scope. One record covers conventional (used with an adhesive) and self-adhesive resin cements; OHD has a single term for both. Self-adhesive-specific findings are named as such.
 
   Standards. ISO 4049 is not recorded: the sources read use its depth-of-cure test (PMID:31574540) but do not say whether resin luting cements fall within its scope.
 
-  Products. RelyX Unicem and Unicem 2, RelyX U200, RelyX Ultimate, Maxcem, Multilink Sprint, Panavia F2.0, Panavia V5, Variolink N, Variolink Esthetic DC, iCEM, Calibra Ceram and others appear in the sources, but no 510(k) was looked up, so no products are listed.
+  Products. NX3 Nexus Third Generation and RelyX Unicem Aplicap are listed, each with its openFDA lookup in its description. RelyX Unicem 2, RelyX U200, RelyX Ultimate, Maxcem, Multilink Sprint, Panavia F2.0, Panavia V5, Variolink N, Variolink Esthetic DC, iCEM, Calibra Ceram and others also appear in the sources but are not yet listed, and no 510(k) was looked up for them.
 
   Parent. The seeded parent is the root, OHD:0000000, and is kept.
 
@@ -762,4 +765,16 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Review of #133: interface toughness row retyped from BOND_STRENGTH to FRACTURE_TOUGHNESS, as universal_adhesive records interfacial toughness; description and a new quote say the paper reports a critical energy release rate."
+- timestamp: '2026-12-21T18:34:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added RelyX Unicem Aplicap (PMID:19100611), the comparator named on the acid-base cement record; no 510(k) attached, as openFDA lists it as Unicem."
+- timestamp: '2026-12-21T18:46:50+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Review of #134: notes no longer say no products are listed; they name the products now listed and those still to add."
 updated_date: '2026-12-21'

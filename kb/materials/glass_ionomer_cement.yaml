@@ -132,6 +132,13 @@ standards:
   - identifier: ISO 9917-1
     title: Dentistry - Water-based cements - Part 1 - Powder/liquid acid-base cements
     organization: ISO
+products:
+  - name: Ketac Cem
+    manufacturer: ESPE
+    description: 'Conventional glass ionomer cement tested for compressive, flexural and diametral tensile strength (PMID:11641841); its tartrate is studied for its effect on the pulp microcirculation (PMID:2269210). No 510(k) is attached: openFDA lists only variant names (for example K897188, Ketac-Cem Maxicap).'
+  - name: Ketac Bond
+    manufacturer: ESPE
+    description: 'Conventional glass ionomer cement tested for compressive, flexural and diametral tensile strength (PMID:11641841). No 510(k) is attached: openFDA lists only variant names (K844845, ESPE Ketac-Bond; K874788, Ketac-Bond Aplicap).'
 discussions:
   - discussion_id: environmental-impact-glass-ionomer-cement
     kind: KNOWLEDGE_GAP
@@ -202,4 +209,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T18:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added Ketac Cem and Ketac Bond (PMID:11641841, PMID:2269210), named on the acid-base cement record; no 510(k) attached, as openFDA lists only variant names."
+updated_date: '2026-12-21'
