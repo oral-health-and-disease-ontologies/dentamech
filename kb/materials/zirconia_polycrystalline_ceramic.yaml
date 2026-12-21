@@ -1,6 +1,6 @@
 id: OHD:0001034
 name: Zirconia polycrystalline ceramic
-description: "A polycrystalline ceramic dental restoration material of zirconium dioxide, partially stabilized and usually in the tetragonal phase; as a polycrystalline ceramic it has no glass-matrix phase. The grades described here are stabilized with yttria: 3Y-TZP, with 3 mol% yttria, is almost completely tetragonal; the more translucent 4Y-, 5Y- and higher partially stabilized grades, made by raising the yttria and lowering the alumina content, may be more than half cubic phase and have lower mechanical properties. It is used with CAD/CAM techniques for crowns and fixed partial dentures, machined either soft or hard, and also for implant abutments; one study ink-jet printed orthodontic brackets from a zirconia slurry. In one meta-analysis, five-year survival of tooth-supported single crowns was 96.8% for monolithic and 97.3% for veneered zirconia; in another, zirconia implant-supported single crowns survived at 97.6% against 98.3% for metal-ceramic, with more failures from material fracture."
+description: "A polycrystalline ceramic dental restoration material of zirconium dioxide, partially stabilized; as a polycrystalline ceramic it has no glass-matrix phase. Most grades described here are stabilized with yttria; one implant study also tested magnesia-stabilized zirconia. 3Y-TZP, with 3 mol% yttria, is almost completely tetragonal; the more translucent 4Y-, 5Y- and higher partially stabilized grades, made by raising the yttria and lowering the alumina content, may be more than half cubic phase and have lower mechanical properties. It is used with CAD/CAM techniques for crowns and fixed partial dentures, machined either soft or hard, and also for implant abutments; one study ink-jet printed orthodontic brackets from a zirconia slurry. In one meta-analysis, five-year survival of tooth-supported single crowns was 96.8% for monolithic and 97.3% for veneered zirconia; in another, zirconia implant-supported single crowns survived at 97.6% against 98.3% for metal-ceramic, with more failures from material fracture."
 description_evidence:
   - reference: PMID:25965634
     reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
@@ -20,6 +20,12 @@ description_evidence:
     evidence_source: IN_VITRO
     snippet: "Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic."
     explanation: "3 mol% yttria in 3Y-TZP."
+  - reference: PMID:41046619
+    reference_title: "Simulated oral environment affects zirconia aging and mechanical strength."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Partially yttria- or magnesia-stabilized zirconia specimens were polished, acid-etched, or sandblasted."
+    explanation: "The implant study that also tested magnesia-stabilized zirconia."
   - reference: PMID:38521694
     reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
     supports: SUPPORT
@@ -1132,4 +1138,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description: replaced the unquoted 'usual stabilizer' claim with a statement scoped to the grades described."
+  - timestamp: '2026-12-21T21:39:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: dropped the unquoted 'usually in the tetragonal phase' (the 3Y-TZP phase clause already follows) and 'The grades described here are stabilized with yttria', untrue of the PMID:41046619 rows; now most grades are yttria-stabilized and one implant study also tested magnesia-stabilized zirconia, quoted in description_evidence."
 updated_date: '2026-12-21'
