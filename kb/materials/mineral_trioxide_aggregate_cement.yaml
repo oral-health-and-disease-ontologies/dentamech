@@ -335,7 +335,6 @@ properties:
         explanation: Conditions that disturb setting.
   - name: pH
     property_type: OTHER
-    value: high
     description: 'High pH, as a literature review states without a value. OTHER: PropertyTypeEnum has no pH type.'
     evidence:
       - reference: PMID:20003930
@@ -346,7 +345,6 @@ properties:
         explanation: Literature review of 1993 to 2009, Part I.
   - name: Compressive strength
     property_type: COMPRESSIVE_STRENGTH
-    value: low
     description: Low, as a literature review states without a value.
     evidence:
       - reference: PMID:20003930
@@ -917,4 +915,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description: pulp-capping comparison with calcium hydroxide now names the time points (1 year, 2 to 3 years) at which the pooled difference was significant."
+  - timestamp: '2026-12-21T21:53:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "pH and compressive strength: removed the word values high and low; the descriptions carry them."
 updated_date: '2026-12-21'
