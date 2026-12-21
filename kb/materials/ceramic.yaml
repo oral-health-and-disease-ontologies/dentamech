@@ -1,6 +1,6 @@
 id: OHD:0000135
 name: Ceramic
-description: "A dental restoration material that OHD defines as having a nonmetallic inorganic structure, consisting primarily of compounds of oxygen with one or more metallic or semi-metallic elements, processed at high temperatures, pressed, and polished or milled. Ceramic restorative materials fall into three families by the phases they contain: glass-matrix ceramics, which have a glass phase; polycrystalline ceramics, which have none; and resin-matrix ceramics, with an organic matrix highly filled with ceramic particles. FDA classifies the material as porcelain powder for clinical use (21 CFR 872.6660, class II), a mixture of kaolin, felspar, quartz or other substances heated to a high temperature to produce a hard prosthesis with a glass-like finish, for artificial teeth, jacket crowns, facings and veneers. In one study fracture toughness was under 2 MPa m1/2 for micaceous glass-ceramics and feldspathic porcelains, 2.8 for a lithium disilicate glass-ceramic, 3.1 for a glass-infused alumina and 4.9 for zirconia. Ceramics are used for inlays, onlays, crowns, laminate veneers, fixed partial dentures and implant restorations. In one meta-analysis five-year survival of tooth-supported single crowns was 90.4% for feldspathic or silica-based ceramic and 98.5% for monolithic lithium disilicate, against 97.1% for metal-ceramic; in inlays and onlays fracture or chipping was the most frequent cause of failure."
+description: "A dental restoration material that OHD defines as having a nonmetallic inorganic structure, consisting primarily of compounds of oxygen with one or more metallic or semi-metallic elements, processed at high temperatures, pressed, and polished or milled. Ceramic restorative materials fall into three families by the phases they contain: glass-matrix ceramics, which have a glass phase; polycrystalline ceramics, which have none; and resin-matrix ceramics, with an organic matrix highly filled with ceramic particles. FDA's material-level device type is porcelain powder for clinical use (21 CFR 872.6660, class II), a mixture of kaolin, felspar, quartz or other substances heated to a high temperature to produce a hard prosthesis with a glass-like finish, for artificial teeth, jacket crowns, facings and veneers. In one study fracture toughness was under 2 MPa m1/2 for micaceous glass-ceramics and feldspathic porcelains, 2.8 for a lithium disilicate glass-ceramic, 3.1 for a glass-infused alumina and 4.9 for zirconia. Ceramics are used for inlays, onlays, crowns, laminate veneers, fixed partial dentures and implant restorations. In one meta-analysis five-year survival of tooth-supported single crowns was 90.4% for feldspathic or silica-based ceramic and 98.5% for monolithic lithium disilicate, against 97.1% for metal-ceramic; in inlays and onlays fracture or chipping was the most frequent cause of failure."
 description_evidence:
   - reference: CFR:872.6660
     reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -1423,4 +1423,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Earlier-round crown survival row: quoted PMID:41489982 for the 2026 review's finding that lithium disilicate and zirconia crowns are comparable to metal-ceramic (review of #135)."
+  - timestamp: '2026-12-21T21:36:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: said porcelain powder for clinical use is FDA's material-level device type, rather than that FDA classifies the whole material as porcelain powder (review of #135)."
 updated_date: '2026-12-21'
