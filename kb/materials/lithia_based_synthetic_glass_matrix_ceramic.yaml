@@ -1060,23 +1060,7 @@ products:
     description: "Pressable lithium disilicate; named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. openFDA lists IPS E.MAX PRESS MULTI (K120134) and abutment solutions, but no clearance under this exact name, so none is attached."
   - name: Empress 2
     manufacturer: Ivoclar AG
-    description: "Early lithium disilicate formulation, named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. Cleared by 510(k) K982616 under the device name IPS EMPRESS 2 (IPS is the manufacturer's line name), product code EIH."
-    submissions:
-      - agency: FDA
-        submission_number: K982616
-        pathway: PREMARKET_NOTIFICATION_510K
-        decision: CLEARED
-        decision_date: '1998-09-08'
-        product_code: EIH
-        regulation_number: '872.6660'
-        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K982616
-        evidence:
-          - reference: FDA_PMN:K982616
-            reference_title: 'IPS EMPRESS 2'
-            supports: SUPPORT
-            evidence_source: REGULATORY_DOCUMENT
-            snippet: '510(k) number: K982616 Device name: IPS EMPRESS 2 Applicant: Ivoclar North America, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 1998-09-08 Decision: Substantially Equivalent'
-            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+    description: "Early lithium disilicate formulation, named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. openFDA lists it as IPS EMPRESS 2 (K982616), not an exact name match, so none is attached."
 notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. All five are listed under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
 discussions:
   - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate
@@ -1808,6 +1792,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Detached 510(k) K153130 from GC Initial LiSi Block: its device name, Initial LiSi Block, is not an exact name match; the description now names it as the nearest clearance."
+  - timestamp: '2026-12-21T21:37:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Detached 510(k) K982616 from Empress 2: its device name, IPS EMPRESS 2, is not an exact name match; the description now names it as the nearest clearance."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
