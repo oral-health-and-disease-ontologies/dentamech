@@ -390,6 +390,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Each specimen (1 disc per vial) was incubated in 1 mL of either methanol...Incubation was carried out at 37°C in the dark for 3 d.
         explanation: 'Methods 2.1.2: extraction.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC® (TC)...Resin-modified Calcium Silicate- based cement...Portland cement type III and resin containing Bis-GMA, PEGDMA
+        explanation: 'Table 1, TheraCal LC row: it contains resin, as the description says.'
 clinical_performance:
   - name: Success of direct pulp capping of cariously exposed pulps in mature permanent teeth
     measure_type: SUCCESS_RATE
@@ -842,4 +848,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Split the vital pulp therapy use, which was bound only to pulp capping (OHD:0000286), into a pulp capping row and a pulpotomy row. The pulpotomy row is left without a procedure term: just search-term OHD l~pulpotomy finds only CDT billing codes, no OHD procedure."
+  - timestamp: '2026-12-21T21:38:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Kept resin-containing for TheraCal LC in the leachables description and added the signed Table 1 quote from DOI:10.1016/j.dental.2026.07.021 that it contains resin (Bis-GMA, PEGDMA)."
 updated_date: '2026-12-21'
