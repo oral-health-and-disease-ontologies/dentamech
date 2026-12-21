@@ -56,6 +56,12 @@ description_evidence:
     evidence_source: REGULATORY_DOCUMENT
     snippet: 'Product code: KIF Device name: Resin, Root Canal Filling Device class: 2 Regulation number: 872.3820 Submission type: 1'
     explanation: The product code under which openFDA lists MTA 510(k)s (see regulatory_status).
+  - reference: FDA_PMN:K964174
+    reference_title: MINERAL TRIOXIDE AGGREGATE (MTA)
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Device name: MINERAL TRIOXIDE AGGREGATE (MTA) Applicant: Tulsa Dental Products, Ltd. Product code: KIF Regulation number: 872.3820 Decision date: 1997-02-10 Decision: Substantially Equivalent'
+    explanation: An MTA 510(k) cleared under KIF and 872.3820, which ties the product code to MTA.
 record_term:
   id: OHD:00001025
   label: mineral trioxide aggregate cement dental restoration material
@@ -921,4 +927,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "pH and compressive strength: removed the word values high and low; the descriptions carry them."
+  - timestamp: '2026-12-21T21:53:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "description_evidence: added the K964174 quote, which names MTA under KIF and 872.3820."
 updated_date: '2026-12-21'
