@@ -255,6 +255,7 @@ regulatory_status:
       - PREMARKET_NOTIFICATION_510K
     special_controls:
       - 'Class II Special Controls Guidance Document: Root-Form Endosseous Dental Implants and Endosseous Dental Implant Abutments'
+      - Blade-form endosseous dental implants (NRQ) have the special controls listed in 21 CFR 872.3640(b)(2)(i)-(ix)
     identification: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
     approved_uses:
       - name: Surgical placement in the bone of the upper or lower jaw to support prosthetic devices
@@ -286,6 +287,12 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'The root-form endosseous dental implant is characterized by four geometrically distinct types: Basket, screw, solid cylinder, and hollow cylinder.'
         explanation: Root-form implants are class II with special controls.
+      - reference: CFR:872.3640
+        reference_title: 21 CFR 872.3640 Endosseous dental implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II (special controls). The device is classified as class II if it is a blade-form endosseous dental implant.
+        explanation: Blade-form implants (NRQ) are class II; their special controls are listed in paragraph (b)(2)(i)-(ix).
       - reference: FDA_PRODUCT_CODE:DZE
         reference_title: Implant, Endosseous, Root-Form
         supports: SUPPORT
@@ -413,4 +420,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:35:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added the blade-form special controls of 21 CFR 872.3640(b)(2) to the 872.3640 entry, with a quote that blade-form implants are class II, since product code NRQ (blade-form) is listed (review of #135)."
 updated_date: '2026-12-21'
