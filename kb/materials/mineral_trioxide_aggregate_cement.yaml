@@ -654,6 +654,13 @@ products:
         product_code: KIF
         regulation_number: '872.3820'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K112046
+        evidence:
+          - reference: FDA_PMN:K112046
+            reference_title: 'MTA ANGELUS'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K112046 Device name: MTA ANGELUS Applicant: Angelus Industria DE Productos Odontologicos Product code: KIF Regulation number: 872.3820 Decision date: 2012-01-06 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: Medcem MTA
     description: Hydraulic silicate cement of Portland cement and zirconium oxide, studied for its released substances (DOI:10.1016/j.dental.2026.07.021). No manufacturer is recorded here, and openFDA has no 510(k) under this name.
 discussions:

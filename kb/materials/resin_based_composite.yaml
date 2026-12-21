@@ -1147,6 +1147,13 @@ products:
         product_code: EBF
         regulation_number: '872.3690'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201668
+        evidence:
+          - reference: FDA_PMN:K201668
+            reference_title: 'VarseoSmile Crown plus'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K201668 Device name: VarseoSmile Crown plus Applicant: Bego Bremer Goldschlägerei Wilh. Herbst GmbH & Co. KG Product code: EBF Regulation number: 872.3690 Decision date: 2020-06-23 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: Crowntec
     manufacturer: Saremco Dental AG
     description: 3D-printed (DLP) resin composite for definitive crowns, in the bleaching and solvent-storage entries. openFDA lists Saremco Print CROWNTEC (K213343, EBF), not an exact name match, so no submission is attached; the manufacturer is that 510(k)'s applicant.
@@ -1168,6 +1175,13 @@ products:
         product_code: EBF
         regulation_number: '872.3690'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K171200
+        evidence:
+          - reference: FDA_PMN:K171200
+            reference_title: 'Grandio blocs'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K171200 Device name: Grandio blocs Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2017-08-10 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
 notes: OHD has no term for 3D-printed (additively manufactured) resin-based composite, so the 3D-printed entries in clinical_uses, properties and clinical_performance sit on this broader record; each names 3D printing in its name and conditions or population.
 parents:
   - OHD:0000000

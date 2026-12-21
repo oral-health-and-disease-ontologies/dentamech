@@ -1017,6 +1017,13 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K132070
+        evidence:
+          - reference: FDA_PMN:K132070
+            reference_title: 'VITA SUPRINITY(R)'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K132070 Device name: VITA SUPRINITY(R) Applicant: Vita Zahnfabrik H.Rauter GmbH & Co. Product code: EIH Regulation number: 872.6660 Decision date: 2014-01-31 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: IPS e.max CAD
     manufacturer: Ivoclar Vivadent
     description: Lithium disilicate CAD/CAM block, crystallized after milling; its untreated water contact angle is from DOI:10.1186/s40729-026-00685-3. Its wear, hardness, flexural strength and fatigue entries are from DOI:10.1016/j.dental.2026.06.005, PMID:40972242 and PMID:41151461. Cleared together with IPS e.max ZirCAD by 510(k) K051705 (device name IPS E.MAX CAD/IPS E.MAX ZIRCAD), product code EIH.
@@ -1029,6 +1036,13 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051705
+        evidence:
+          - reference: FDA_PMN:K051705
+            reference_title: 'IPS E.MAX CAD/IPS E.MAX ZIRCAD'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K051705 Device name: IPS E.MAX CAD/IPS E.MAX ZIRCAD Applicant: Ivoclar Vivadent, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 2005-10-14 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: Amber Mill
     manufacturer: Hass Corp.
     description: "Lithium disilicate CAD/CAM block, crystallized after milling; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant. No 510(k) is attached: the closest clearance, K160102, is named Amber Mill Series and Amber Press Series, not this block alone."
@@ -1047,6 +1061,13 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K153130
+        evidence:
+          - reference: FDA_PMN:K153130
+            reference_title: 'Initial LiSi Block'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K153130 Device name: Initial LiSi Block Applicant: GC America, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 2016-09-13 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: CEREC Tessera
     manufacturer: Dentsply Sirona
     description: "CAD/CAM block its source describes as a partially crystallized lithium di/alumino silicate ceramic, crystallized after milling; a broad fit here (see notes). Its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant of the CEREC Tessera abutment block 510(k)s (K221402, K252248), which are for abutments and are not attached."
@@ -1065,6 +1086,13 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K982616
+        evidence:
+          - reference: FDA_PMN:K982616
+            reference_title: 'IPS EMPRESS 2'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K982616 Device name: IPS EMPRESS 2 Applicant: Ivoclar North America, Inc. Product code: EIH Regulation number: 872.6660 Decision date: 1998-09-08 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
 notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. All five are listed under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
 discussions:
   - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate

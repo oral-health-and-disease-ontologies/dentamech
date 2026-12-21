@@ -465,6 +465,13 @@ products:
         product_code: EBF
         regulation_number: '872.3690'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K030915
+        evidence:
+          - reference: FDA_PMN:K030915
+            reference_title: 'GRANDIO'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K030915 Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2003-05-30 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
       - agency: FDA
         submission_number: K051867
         pathway: PREMARKET_NOTIFICATION_510K
@@ -473,6 +480,13 @@ products:
         product_code: EBF
         regulation_number: '872.3690'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051867
+        evidence:
+          - reference: FDA_PMN:K051867
+            reference_title: 'GRANDIO'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K051867 Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2005-07-27 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: Ceram X duo
     description: Nanohybrid composite whose 5-year class IV success is from PMID:29533716. The closest 510(k) name is CERAM X UNIVERSAL MANO-CERAMIC RESTORATIVE (K052097), not an exact match, so none is attached. Its source does not name the manufacturer, so none is given.
   - name: Filtek Z550

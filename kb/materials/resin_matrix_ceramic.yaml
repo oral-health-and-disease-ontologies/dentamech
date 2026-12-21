@@ -1,6 +1,6 @@
 id: OHD:0001047
 name: Resin matrix ceramic
-description: "A ceramic dental restoration material that consists of a ceramic network infiltrated with a polymer resin. A three-family classification of ceramic restorative materials defines resin-matrix ceramics as materials with an organic matrix highly filled with ceramic particles. In one product, VITA Enamic, a fine-structure feldspar ceramic network makes up 86 wt% and a urethane dimethacrylate and triethylene glycol dimethacrylate polymer 14 wt%; it is supplied as CAD/CAM blocks and milled. A consensus review reported short-term survival of 89.3% for resin-matrix ceramic partial coverage restorations, against 93.7% for lithium disilicate. In a 12-month randomized trial of implant-supported single crowns, two VITA Enamic crowns fractured, for a survival of 84%."
+description: "A ceramic dental restoration material that OHD defines as consisting of a ceramic network infiltrated with a polymer resin. A three-family classification of ceramic restorative materials defines resin-matrix ceramics as materials with an organic matrix highly filled with ceramic particles. In one product, VITA Enamic, a fine-structure feldspar ceramic network makes up 86 wt% and a urethane dimethacrylate and triethylene glycol dimethacrylate polymer 14 wt%; it is supplied as CAD/CAM blocks and milled. A consensus review reported short-term survival of 89.3% for resin-matrix ceramic partial coverage restorations, against 93.7% for lithium disilicate. In a 12-month randomized trial of implant-supported single crowns, two VITA Enamic crowns fractured, for a survival of 84%."
 description_evidence:
   - reference: PMID:25965634
     reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
@@ -608,6 +608,13 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K122269
+        evidence:
+          - reference: FDA_PMN:K122269
+            reference_title: 'ENAMIC'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K122269 Device name: ENAMIC Applicant: Vita Zahnfabrik H.Rauter GmbH & Co. Product code: EIH Regulation number: 872.6660 Decision date: 2012-12-13 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: BRILLIANT Crios
     manufacturer: Coltène
     description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. Cleared by 510(k) K181500 under product code EBF, the tooth shade resin device type, not the porcelain powder type under which ENAMIC was cleared.
@@ -620,6 +627,13 @@ products:
         product_code: EBF
         regulation_number: '872.3690'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K181500
+        evidence:
+          - reference: FDA_PMN:K181500
+            reference_title: 'BRILLIANT Crios'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K181500 Device name: BRILLIANT Crios Applicant: Coltene/Whaledent AG Product code: EBF Regulation number: 872.3690 Decision date: 2018-08-15 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
 notes: "BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly. No regulatory_status is recorded, because the two products here were cleared under different device types (ENAMIC under 872.6660, EIH; BRILLIANT Crios under 872.3690, EBF), so neither is the class's own."
 parents:
   - OHD:0000135
@@ -1088,6 +1102,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:09:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: attributed the opening definition to OHD."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5

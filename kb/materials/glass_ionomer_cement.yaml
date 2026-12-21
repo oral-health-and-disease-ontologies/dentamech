@@ -325,7 +325,7 @@ regulatory_status:
       - name: Application to a tooth to protect the pulp
         use_context: LINER_OR_BASE
     source_url: https://www.ecfr.gov/current/title-21/section-872.3275
-    notes: The regulation does not name glass ionomer. Counting openFDA 510(k)s whose device name contains glass ionomer by product code gave EMA 33, DYH 5, EJK 2, EJJ 1 and EKJ 1, and none under EBF (read 2026-12-21), so EMA is recorded; a particular product's code should be read from its own 510(k).
+    notes: The regulation does not name glass ionomer. EMA is recorded because a glass ionomer luting cement, KETAC-CEM MAXICAP (K897188), was cleared under it; glass ionomer 510(k)s also appear under other codes (ESPE KETAC-BOND, K844845, under EBD, 872.3310), so a particular product's code should be read from its own 510(k).
     evidence:
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
@@ -345,6 +345,18 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EMA Device name: Cement, Dental Device class: 2 Regulation number: 872.3275 Submission type: 1'
         explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). A search by regulation number returns EMA, EMB, MZW and NEA only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PMN:K897188
+        reference_title: KETAC-CEM MAXICAP
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K897188 Device name: KETAC-CEM MAXICAP Applicant: Espe GmbH (Us) Product code: EMA Regulation number: 872.3275 Decision date: 1990-03-27 Decision: Substantially Equivalent'
+        explanation: A glass ionomer luting cement cleared under EMA. Read 2026-12-21 through openFDA.
+      - reference: FDA_PMN:K844845
+        reference_title: ESPE KETAC-BOND
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K844845 Device name: ESPE KETAC-BOND Applicant: Espe GmbH (Us) Product code: EBD Regulation number: 872.3310 Decision date: 1985-08-19 Decision: Substantially Equivalent'
+        explanation: A glass ionomer cleared under EBD (872.3310), not EMA. Read 2026-12-21 through openFDA.
 adverse_effects:
   - name: Environmental impact
     effect_category: ENVIRONMENTAL
@@ -468,4 +480,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Curated to PROPOSED: description rewritten with description_evidence (PMID:38351604, PMID:27367737, PMID:35221127, PMID:21274581); composition, uses and fluoride release quoted; orthodontic bands, low-stress and caries-protective claims dropped as unsourced; Ketac Cem diametral tensile strength added (PMID:11641841); clinical performance added (posterior survival PMID:35221127, ART PMID:21274581, Class V after radiotherapy PMID:33715834, primary molars PMID:28206891); the unsupported note on EBF clearance replaced by an openFDA product-code count; identification quoted in full; standard set to ISO 9917-1:2025 as on sibling records; status PROPOSED."
+  - timestamp: '2026-12-21T21:08:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory notes: replaced live openFDA counts with two cited 510(k)s (K897188 under EMA, K844845 under EBD)."
 updated_date: '2026-12-21'

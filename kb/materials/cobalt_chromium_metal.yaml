@@ -1023,7 +1023,7 @@ standards:
 products:
 - name: Magnum H60
   manufacturer: MESA ITALIA
-  description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. No 510(k) record was looked up.
+  description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. openFDA has no dental 510(k) under this name or from MESA as applicant (searched 2026-12-21).
 - name: Wirobond 280
   description: Co-Cr alloy whose ion release was tested against ISO 22674 (PMID:32490402). The abstract names no manufacturer, and openFDA has no 510(k) under this name.
 - name: d.Sign 30
@@ -1310,4 +1310,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Products: added Wirobond 280, d.Sign 30 (510(k) K010381) from PMID:32490402 and Argeloy N.P. Special from PMID:21194586."
+- timestamp: '2026-12-21T21:09:40+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Magnum H60: replaced 'No 510(k) record was looked up' with the result of an openFDA search."
 updated_date: '2026-12-21'
