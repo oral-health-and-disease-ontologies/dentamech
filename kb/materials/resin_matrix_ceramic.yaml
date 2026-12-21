@@ -1,6 +1,6 @@
 id: OHD:0001047
 name: Resin matrix ceramic
-description: "A ceramic dental restoration material that OHD defines as consisting of a ceramic network infiltrated with a polymer resin. A three-family classification of ceramic restorative materials defines resin-matrix ceramics as materials with an organic matrix highly filled with ceramic particles. In one product, VITA Enamic, a fine-structure feldspar ceramic network makes up 86 wt% and a urethane dimethacrylate and triethylene glycol dimethacrylate polymer 14 wt%; it is supplied as CAD/CAM blocks and milled. A consensus review reported short-term survival of 89.3% for resin-matrix ceramic partial coverage restorations, against 93.7% for lithium disilicate. In a 12-month randomized trial of implant-supported single crowns, two VITA Enamic crowns fractured, for a survival of 84%."
+description: "A ceramic dental restoration material that OHD defines as consisting of a ceramic network infiltrated with a polymer resin. A three-family classification of ceramic restorative materials defines resin-matrix ceramics as materials with an organic matrix highly filled with ceramic particles. In one product, VITA Enamic, a fine-structure feldspar ceramic network makes up 86 wt% and a urethane dimethacrylate and triethylene glycol dimethacrylate polymer 14 wt%; it is supplied as CAD/CAM blocks and milled. A consensus review reported short-term survival of 89.3% for resin-matrix ceramic partial coverage restorations, against 93.7% for lithium disilicate. In a 12-month randomized trial of implant-supported single crowns, the PICN (VITA Enamic) group had a 12-month survival of 84%, with two catastrophic crown fractures."
 description_evidence:
   - reference: PMID:25965634
     reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
@@ -1098,6 +1098,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Detached 510(k) K122269 from VITA Enamic: its device name, ENAMIC, is not an exact name match; the description, the BRILLIANT Crios description and notes now call it the nearest clearance."
+  - timestamp: '2026-12-21T21:39:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: the trial sentence now states the PICN (VITA Enamic) group's 12-month survival of 84% with two catastrophic crown fractures, as the source does, rather than implying the 84% follows from the two fractures."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5
