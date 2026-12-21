@@ -1169,7 +1169,7 @@ notes: |-
 
   Synonyms. "dental porcelain" is imprecise as a class synonym, since porcelain proper is the feldspathic subtype. It is kept because it is FDA's own term for the device type in both regulations recorded above, so a reader arriving from the regulatory side needs it to find this entry.
 
-  Gaps. No EU MDR, Health Canada, TGA or other non-FDA status is recorded, because none was verified. No hypersensitivity or allergy adverse effect is recorded: no source in this entry's reference set documents one for ceramic, and the absence of evidence is not evidence of absence. Hardness, elastic modulus, radiopacity and wear resistance are not populated, since no cached source gave class-level values for them. NCIT has no dental-ceramic material concept, so its mapping is the broad NCIT:C42634 Dental Material. The MeSH mapping is CLOSE_MATCH, not EXACT_MATCH, because MeSH indexes dental ceramics under "Dental Porcelain", whose name is narrower than this class; the descriptor id was confirmed from the NLM MeSH lookup service.
+  Gaps. No EU MDR, Health Canada, TGA or other non-FDA status is recorded, because none was verified. No hypersensitivity or allergy adverse effect is recorded: no source in this entry's reference set documents one for ceramic, and the absence of evidence is not evidence of absence. Hardness, elastic modulus, radiopacity and wear resistance are not populated, since no cached source gave class-level values for them. NCIT has no dental-ceramic material concept, so its mapping is the broad NCIT:C42634 Dental Material. The MeSH mapping to "Dental Porcelain" is skos:narrowMatch, because its scope note limits it to feldspathic porcelain, narrower than this class; the descriptor id was confirmed from the NLM MeSH lookup service.
 
   Status. PROPOSED. Only abstracts and the FDA, eCFR and standards pages were read, apart from the fractography review's full text; no non-US regulator was verified.
 parents:
@@ -1405,4 +1405,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Chipping of veneered zirconia frameworks: replaced the unquoted causal reading with the two quoted rates, and quoted the Kaplan-Meier method, the veneering and the 20 prostheses from PMID:29520468 (review of #135)."
+  - timestamp: '2026-12-21T21:36:22+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes, Gaps: the MeSH mapping is described as skos:narrowMatch, as the mapping itself says, not CLOSE_MATCH (review of #135)."
 updated_date: '2026-12-21'
