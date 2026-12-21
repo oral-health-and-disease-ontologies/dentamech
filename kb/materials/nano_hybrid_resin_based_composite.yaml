@@ -260,6 +260,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: The findings showed that the values of Wsl and Wsp of both materials are comparable and revealed no statistically significant difference (P > 0.05).
         explanation: Wsp comparable to Omnichroma.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Five disks were prepared of each material with dimensions of 15 ± 1 mm in diameter and 1 ± 0.1 mm in thickness, as per ISO 4049:2019.
+        explanation: Five disks of each material.
   - name: Water solubility, Filtek Z250 XT
     property_type: SOLUBILITY
     test_method: ISO 4049:2019
@@ -278,6 +284,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: The findings showed that the values of Wsl and Wsp of both materials are comparable and revealed no statistically significant difference (P > 0.05).
         explanation: Wsl comparable to Omnichroma.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Five disks were prepared of each material with dimensions of 15 ± 1 mm in diameter and 1 ± 0.1 mm in thickness, as per ISO 4049:2019.
+        explanation: Five disks of each material.
 clinical_performance:
   - name: Success of proximal restorations at 12 months (Filtek Z250XT)
     measure_type: SUCCESS_RATE
@@ -645,4 +657,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Color stability row: quoted the staining protocol, the three curing modes and the measurement method from PMID:37232686."
+  - timestamp: '2026-12-21T21:36:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Water sorption and solubility rows: quoted the specimen count (five disks of each material) from PMID:39192908."
 updated_date: '2026-12-21'
