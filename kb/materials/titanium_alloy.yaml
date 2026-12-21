@@ -1,6 +1,6 @@
 id: OHD:0001087
 name: Titanium alloy
-description: A titanium alloy, most often Ti6Al4V (Ti-6Al-4V, titanium grade 5 or grade 23); titanium-zirconium alloys are also used for dental implants, and titanium-niobium alloys are studied for them. Titanium alloys were developed for dental implants as alternatives to commercially pure titanium. A review found several in vitro studies showing their mechanical superiority, but no evidence that supports replacing commercially pure titanium in vivo. A systematic review found titanium-zirconium narrow diameter implants similar to commercially pure titanium ones in 1-year survival and bone loss. A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V. In vitro, Ti-6Al-4V cast crowns and fixed partial dentures fit more closely than commercially pure titanium ones. FDA's endosseous dental implant regulation names titanium alloy as an example material.
+description: A titanium alloy, most often Ti6Al4V (Ti-6Al-4V, titanium grade 5 or grade 23); titanium-zirconium alloys are also used for dental implants, and a titanium-niobium-silver alloy, Ti-35Nb-4Ag, has been studied in vitro for them. Titanium alloys were developed for dental implants as alternatives to commercially pure titanium. A review found several in vitro studies showing their mechanical superiority, but no evidence that supports replacing commercially pure titanium in vivo. A systematic review found titanium-zirconium narrow diameter implants similar to commercially pure titanium ones in 1-year survival and bone loss. A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V. In vitro, Ti-6Al-4V cast crowns and fixed partial dentures fit more closely than commercially pure titanium ones. FDA's endosseous dental implant regulation names titanium alloy as an example material.
 description_evidence:
   - reference: PMID:26952502
     reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
@@ -43,7 +43,13 @@ description_evidence:
     supports: SUPPORT
     evidence_source: IN_VITRO
     snippet: Ti-35Nb-4Ag, with commercially pure titanium grade 4 (cp-Ti) used as control.
-    explanation: A titanium-niobium alloy studied for dental implants (the title says so); it has its own record.
+    explanation: The titanium-niobium-silver alloy's designation; it has its own record.
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+    explanation: Studied in vitro as a dental implant material.
   - reference: PMID:17211501
     reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
     supports: SUPPORT
@@ -478,7 +484,7 @@ standards:
     title: Implants for surgery - Metallic materials - Part 3 - Wrought titanium 6-aluminium 4-vanadium alloy
     organization: ISO
 notes: |-
-  Composition lists only the alloying elements the sources read name for dental titanium alloys: aluminium and vanadium (Ti6Al4V), zirconium (TiZr) and niobium (Ti-35Nb-4Ag). OHD's definition also names cobalt, copper, nickel and molybdenum as stabilizers; no source read names them in a dental titanium alloy, so they are not listed. Copper was tested as a candidate alloying element by PMID:41585983 and gave 0% cell viability; it is not recorded as a component.
+  Composition lists only the alloying elements the sources read name for dental titanium alloys: aluminium and vanadium (Ti6Al4V), zirconium (TiZr) and niobium (Ti-35Nb-4Ag). Silver, the other alloying element of Ti-35Nb-4Ag, is recorded on that alloy's own record and not here, since no other source read names silver in a dental titanium alloy. OHD's definition also names cobalt, copper, nickel and molybdenum as stabilizers; no source read names them in a dental titanium alloy, so they are not listed. Copper was tested as a candidate alloying element by PMID:41585983 and gave 0% cell viability; it is not recorded as a component.
   ISO 5832-3 was moved here from the titanium record: it covers wrought Ti-6Al-4V, and PMID:40295008 tested additively manufactured Ti6Al4V for dental implants against it (see the properties). Its title is from the converted source; the standard was not read.
   Alloy subtypes are named, not described in full. Ti-35Nb-4Ag has its own record. Titanium-zirconium and Ti6Al4V have no records yet.
   No products are listed. The sources name no brand: PMID:41585983 says only a commercially available Ti-6Al-4V implant alloy, and PMID:28853215 says TiZr narrow diameter implants.
@@ -625,4 +631,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "The PMID:40295008 background sentence (grade 23 as the material of choice for dental implants) is typed OTHER, not IN_VITRO, in description_evidence and the implant use (review of #135)."
+  - timestamp: '2026-12-21T21:37:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ti-35Nb-4Ag: description names the one titanium-niobium alloy studied, in vitro, with a signed full-text quote that it was evaluated as a dental implant; notes say why its silver is not a composition row here (review of #135)."
 updated_date: '2026-12-21'
