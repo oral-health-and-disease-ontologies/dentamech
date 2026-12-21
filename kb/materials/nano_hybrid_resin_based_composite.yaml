@@ -542,7 +542,7 @@ products:
     description: Universal nanohybrid introduced in 2012, the representative material of the narrative review DOI:10.3390/jfb17100513. openFDA lists no 510(k) under this name.
   - name: Spectra ST-HV
     manufacturer: Dentsply Sirona
-    description: Nanohybrid composite whose color stability against a nanofilled composite is from PMID:37232686. openFDA lists TPH Spectra ST Flowable (K182288) and TPH Spectra+ (K162107), neither an exact match, so none is attached.
+    description: Nanohybrid composite whose color stability against a nanofilled composite is from PMID:37232686. openFDA lists TPH Spectra ST Flowable Composite Restorative (K182288) and TPH Spectra+ Universal Composite Restorative (K162107), neither an exact match, so none is attached.
 notes: Most comparisons here are of single products, named in each entry, and the two systematic reviews pool nanohybrid with nanofilled composites. OHD's definition (0.4 to 5 µm particles with added nanofillers) matches the size range quoted from DOI:10.1038/s41598-020-72599-y. LIGHT_CURED rests on PMID:37232686, which calls its nanohybrid (Spectra ST-HV) photo-polymerized; no source cited here states light curing for the class or for the other products.
 parents:
   - OHD:0000036
@@ -675,4 +675,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Ceram X duo product: marked MANO-CERAMIC as FDA's own spelling (K052097)."
+  - timestamp: '2026-12-21T21:37:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Spectra ST-HV product: full FDA device names for K182288 and K162107, read from openFDA."
 updated_date: '2026-12-21'
