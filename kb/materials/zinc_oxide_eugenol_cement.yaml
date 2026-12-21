@@ -1,6 +1,6 @@
 id: OHD:0001007
 name: Zinc oxide eugenol cement
-description: A zinc oxide-eugenol cement, which FDA identifies as a device of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement, to affix crowns or bridges, or to protect the pulp; FDA classes it as class I and exempt from 510(k). Eugenol taken up by dentin from a ZOE cement lowered the later bond strength of resin composite in one study, whose authors advise avoiding ZOE in cavities to be restored with resin-based materials; another study found no effect on two dentin-bonding systems. As the sole agent in pulpotomy of primary teeth, zinc oxide eugenol had low success (65%) in a meta-analysis.
+description: A zinc oxide-eugenol cement, which FDA identifies as a device of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement, to affix crowns or bridges, or to protect the pulp; FDA classes it as class I and exempt from 510(k). Exposing dentin to a ZOE cement lowered the later microtensile bond strength of resin composite in one study, whose authors advise avoiding ZOE in cavities to be restored with resin-based materials; another study found no effect on two dentin-bonding systems. As the sole agent in pulpotomy of primary teeth, zinc oxide eugenol had low success (65%) in a meta-analysis.
 description_evidence:
   - reference: CFR:872.3275
     reference_title: 21 CFR 872.3275 Dental cement
@@ -299,4 +299,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Curated to PROPOSED: description rewritten from CFR:872.3275, PMID:23841789, PMID:10102752 and PMID:38129755, with description_evidence; composition and clinical uses quoted (roles dropped as unquoted); unsourced eugenol chelation, pulp-sedation and polymerization-inhibition claims removed; the resin contraindication now rests on PMID:23841789 and the conflicting PMID:10102752 is recorded in a bond-strength row; clinical performance added (ZOE pulpotomy, 65%); identification quoted in full; product IRM added; ISO 3107 kept with an OPEN_QUESTION on its edition; status PROPOSED."
+  - timestamp: '2026-12-21T21:35:20+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description no longer says eugenol taken up by dentin caused the lower bond strength; the source measured both but only hypothesizes the cause. It now says exposure to ZOE lowered microtensile bond strength in one study."
 updated_date: '2026-12-21'
