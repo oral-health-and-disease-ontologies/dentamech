@@ -612,6 +612,12 @@ properties:
         reference_title: Evaluation of reproducibility of the chemical solubility of dental ceramics using ISO 6872:2015.
         supports: SUPPORT
         evidence_source: IN_VITRO
+        snippet: 'The current chemical solubility method in the International Standards Organization (ISO) 6872 (2015) specifies only the total surface area of specimens for testing (≥30 cm2) but does not describe the morphology or geometry.'
+        explanation: Source of the statement that the method fixes surface area but not geometry.
+      - reference: PMID:31759562
+        reference_title: Evaluation of reproducibility of the chemical solubility of dental ceramics using ISO 6872:2015.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
         snippet: The results of the current chemical solubility standard method can be manipulated while still complying with the ISO 6872:2015 standard.
         explanation: The authors' conclusion, which is why no single value is recorded here.
   - name: Coefficient of thermal expansion
@@ -1441,4 +1447,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Products Cerestore, Procera Alumina and In-Ceram ALUMINA: dropped the unquoted 'crown system' and 'glass-infiltrated' labels; each is described only as named among the review's alumina-based products (review of #135)."
+  - timestamp: '2026-12-21T21:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Chemical solubility row: quoted PMID:31759562 for the ISO 6872:2015 method fixing total surface area but not geometry (review of #135)."
 updated_date: '2026-12-21'
