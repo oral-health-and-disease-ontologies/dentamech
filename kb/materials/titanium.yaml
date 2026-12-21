@@ -1,6 +1,6 @@
 id: OHD:0000136
 name: Titanium
-description: Titanium, commercially pure or alloyed (typically Ti6Al4V), used for dental implants, implant abutments, cast crowns and fixed partial dentures, and removable partial denture frameworks. A review states that commercially pure titanium and titanium alloys display excellent corrosion resistance and biocompatibility, with Ti6Al4V used predominantly in orthopaedics and commercially pure titanium in dentistry; a corrosion study calls titanium the most common material for dental implants. FDA's endosseous dental implant regulation names titanium or titanium alloy as its example material. Frameworks are cast, milled or made by selective laser melting. A systematic review judged titanium hypersensitivity around implants rare but clinically relevant.
+description: Titanium, commercially pure or alloyed (typically Ti6Al4V), used for dental implants, implant abutments, cast crowns and fixed partial dentures, and removable partial denture frameworks. A review states that commercially pure titanium and titanium alloys display excellent corrosion resistance and biocompatibility, with Ti6Al4V used predominantly in orthopaedics and commercially pure titanium in dentistry; a corrosion study calls titanium the most common material for dental implants. FDA's endosseous dental implant regulation names titanium or titanium alloy as its example material. In vitro, commercially pure titanium removable partial denture frameworks have been cast, milled directly, or made by selective laser melting. A systematic review judged titanium hypersensitivity around implants rare but clinically relevant.
 description_evidence:
   - reference: PMID:26952502
     reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
@@ -432,4 +432,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Replaced the 872.3640 quote on the four root-form types with the sentence that classifies root-form implants as class II, which is what the explanation claimed (review of #135)."
+  - timestamp: '2026-12-21T21:36:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: the framework fabrication sentence now says it is in vitro and about commercially pure titanium removable partial denture frameworks, as PMID:41850866 is (review of #135)."
 updated_date: '2026-12-21'
