@@ -583,7 +583,7 @@ properties:
         explanation: Source of the study count.
   - name: Translucency stability under hydrothermal aging
     property_type: TRANSLUCENCY
-    description: Aging changes translucency, but in most studies by less than the clinical acceptability threshold over the expected service life.
+    description: Monolithic zirconia only. Aging changes translucency, but in most studies by less than the clinical acceptability threshold over the expected service life.
     evidence:
       - reference: PMID:32275345
         reference_title: 'Translucency of Monolithic Zirconia after Hydrothermal Aging: A Review of In Vitro Studies.'
@@ -1453,4 +1453,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Chemical solubility row: quoted PMID:31759562 for the ISO 6872:2015 method fixing total surface area but not geometry (review of #135)."
+  - timestamp: '2026-12-21T21:37:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Translucency stability row: said the source covers monolithic zirconia only (review of #135)."
 updated_date: '2026-12-21'
