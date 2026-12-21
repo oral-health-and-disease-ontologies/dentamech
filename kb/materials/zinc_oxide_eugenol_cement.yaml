@@ -74,7 +74,7 @@ properties:
     property_type: COMPRESSIVE_STRENGTH
     value: below 35
     unit: MPa
-    conditions: 24 h; twelve modifications of a temporary ZOE cement
+    conditions: 24 h; twelve modifications (base/accelerator ratio, petroleum jelly or fluoride varnish) of one temporary ZOE cement, not the unmodified cement
     evidence:
       - reference: PMID:10666964
         reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
@@ -88,11 +88,17 @@ properties:
         evidence_source: IN_VITRO
         snippet: Twelve modifications of a temporary cement were evaluated in terms of retentive strength, compressive strength at 24 h, film thickness and by scanning electron microscopy.
         explanation: Conditions.
+      - reference: PMID:10666964
+        reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This investigation sought to improve the handling and physical properties of a commonly used temporary zinc oxide-eugenol cement by changing the base/accelerator (B/A) ratio or combining it with a petroleum jelly or fluoride varnish.
+        explanation: The modifications; the values are for modified forms, not the unmodified cement.
   - name: Film thickness, modified temporary cement
     property_type: FILM_THICKNESS
     value: less than 25
     unit: µm
-    conditions: Twelve modifications of a temporary ZOE cement
+    conditions: Twelve modifications (base/accelerator ratio, petroleum jelly or fluoride varnish) of one temporary ZOE cement, not the unmodified cement
     evidence:
       - reference: PMID:10666964
         reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
@@ -100,6 +106,18 @@ properties:
         evidence_source: IN_VITRO
         snippet: All modified forms of the cement had a film thickness less than 25 microns and a compressive strength below 35 MPa.
         explanation: Same source as above.
+      - reference: PMID:10666964
+        reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Twelve modifications of a temporary cement were evaluated in terms of retentive strength, compressive strength at 24 h, film thickness and by scanning electron microscopy.
+        explanation: Conditions.
+      - reference: PMID:10666964
+        reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This investigation sought to improve the handling and physical properties of a commonly used temporary zinc oxide-eugenol cement by changing the base/accelerator (B/A) ratio or combining it with a petroleum jelly or fluoride varnish.
+        explanation: The modifications; the values are for modified forms, not the unmodified cement.
   - name: Effect of prior ZOE exposure on resin composite bond strength to dentin
     property_type: BOND_STRENGTH
     test_method: Microtensile bond strength; shear bond strength
@@ -329,4 +347,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Moved the dentin eugenol uptake values and their two PMID:23841789 quotes from the eugenol composition row, where they are not composition, to the bond-strength property row; the eugenol row now says only that it is one of the device's two named components."
+  - timestamp: '2026-12-21T21:38:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Compressive strength and film thickness conditions now say the values are for twelve modifications of one temporary ZOE cement, not the unmodified cement, with the PMID:10666964 objectives sentence quoted on both rows and the methods sentence added to the film thickness row."
 updated_date: '2026-12-21'
