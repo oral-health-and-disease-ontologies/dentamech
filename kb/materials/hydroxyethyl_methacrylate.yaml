@@ -942,9 +942,10 @@ standards:
 products:
   - name: Scotchbond Universal
     manufacturer: 3M
-    description: Universal adhesive that a bond-strength study classes as HEMA-containing. That study is quoted under the dentin-moisture bond strength property. openFDA lists no 510(k) under this name (searched by name and by 3M bonding-agent submissions); the manufacturer is the openFDA applicant (3M Company) of the earlier SCOTCHBOND adhesive 510(k)s, such as SCOTCHBOND DENTAL ADHESIVE (K813180).
+    description: Universal adhesive that a bond-strength study classes as HEMA-containing. That study is quoted under the dentin-moisture bond strength property. openFDA lists no 510(k) under this name (searched by name and by 3M bonding-agent submissions); the manufacturer is the openFDA applicant (3M Company) of the earlier SCOTCHBOND adhesive 510(k)s, such as SCOTCHBOND DENTAL ADHESIVE (K813180), and a clinical trial in primary molars (PMID:31093618) names it Scotchbond Universal (3M Oral Care).
     see_also:
       - https://pubmed.ncbi.nlm.nih.gov/34269543/
+      - https://pubmed.ncbi.nlm.nih.gov/31093618/
   - name: Gluma Desensitizer
     manufacturer: Heraeus Kulzer
     description: Dentin desensitizer of 5% glutaraldehyde and 35% HEMA. openFDA has no 510(k) under this exact name; the nearest are GLUMA DESENSITIZER/GLUMA 3 PRIMER (K962812) and GLUMA DESENSITIZER POWER GEL (K093575), so none is attached. The manufacturer is the applicant (Heraeus Kulzer) of those 510(k)s.
@@ -1071,4 +1072,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Scotchbond Universal: named the SCOTCHBOND 510(k) (K813180) whose applicant gives the manufacturer."
+  - timestamp: '2026-12-21T21:40:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Scotchbond Universal product: added PMID:31093618, whose abstract names it Scotchbond Universal (3M Oral Care), as direct support for the manufacturer."
 updated_date: '2026-12-21'
