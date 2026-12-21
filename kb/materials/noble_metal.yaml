@@ -210,24 +210,6 @@ properties:
         evidence_source: IN_VITRO
         snippet: Cylindrical (4.8-mm diameter) as-cast and oxidized specimens were assessed electrochemically in phosphate-buffered saline at 24°C (n=8 and n=6, respectively).
         explanation: Conditions.
-  - name: Ion release of a palladium-silver alloy under the ISO 22674 corrosion test
-    property_type: CORROSION_RESISTANCE
-    test_method: Static immersion test of ISO 22674:2016 and an experimental dynamic test, in lactic acid solution at pH 2.3
-    conditions: In vitro; one Pd-Ag alloy (Aurolite 2B), tested with two Co-Cr alloys
-    description: Released elements were low against the ISO 22674 threshold in both tests, and dynamic loading did not increase release.
-    evidence:
-      - reference: PMID:32490402
-        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: One Pd-Ag alloy (Aurolite 2B) and two Co-Cr alloys (Wirobond 280 and d.Sign 30) were investigated.
-        explanation: The alloys tested.
-      - reference: PMID:32490402
-        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: According to the threshold defined in ISO 22674, only low concentrations of released elements were observed for both corrosion tests. No increase in metal ion release from the dynamic test compared with the static test was observed.
-        explanation: Results, for all three alloys together.
 adverse_effects:
   - name: Element release through corrosion
     effect_category: TOXICITY
@@ -334,7 +316,7 @@ products:
     description: Cobalt-palladium-chromium (CoPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
   - name: Noble Crown
     description: Nickel-palladium-chromium (NiPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no 510(k) under this name.
-notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B named in a property here) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402 applies its corrosion test to a Pd-Ag alloy.'
+notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402, cited on the silver-palladium record, applies its corrosion test to a Pd-Ag alloy.'
 parents:
   - OHD:0000048
 creation_date: '2026-09-04'
@@ -418,4 +400,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Dropped MILLING from setting_mechanisms (no source); added notes; status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:36:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Moved the ISO 22674 ion release row of the Pd-Ag alloy Aurolite 2B (PMID:32490402) between Noble metal and Silver-palladium alloy metal: it describes one Pd-Ag alloy. On Silver-palladium, added the test-method quote, ISO 22674 to standards, and corrected the Standards note. Review of #135."
 updated_date: '2026-12-21'
