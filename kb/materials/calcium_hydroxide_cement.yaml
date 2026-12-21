@@ -32,13 +32,19 @@ setting_mechanisms:
   - LIGHT_CURED
 composition:
   - name: Calcium hydroxide
-    role: POWDER
     chemical:
       preferred_term: calcium hydroxide
       term:
         id: CHEBI:31341
         label: calcium dihydroxide
-    description: Chief ingredient; its high pH drives both the reparative dentin response and the cytotoxicity.
+    description: In the two-paste Dycal, calcium hydroxide is in the catalyst paste; the base paste carries 1,3-butylene glycol disalicylate.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: "Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells"
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Dycal® (DY)...Calcium hydroxide...Base paste: 1,3-butylene glycol disalicylate...Catalyst paste: calcium hydroxide"
+        explanation: "Table 1, Dycal row: its class and its two pastes."
 properties:
   - name: Organic substances released into methanol
     property_type: OTHER
@@ -104,7 +110,14 @@ clinical_uses:
       term:
         id: UBERON:0001751
         label: dentine
-  - name: Direct and indirect pulp capping
+    evidence:
+      - reference: CFR:872.3250
+        reference_title: "21 CFR 872.3250 Calcium hydroxide cavity liner"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "(a) Identification. A calcium hydroxide cavity liner is a device material intended to be applied to the interior of a prepared cavity before insertion of restorative material, such as amalgam, to protect the pulp of a tooth."
+        explanation: "The liner use, as FDA identifies the device."
+  - name: Direct pulp capping
     use_context: PULP_THERAPY
     procedure:
       preferred_term: pulp capping
@@ -116,6 +129,13 @@ clinical_uses:
       term:
         id: UBERON:0001754
         label: dental pulp
+    evidence:
+      - reference: PMID:30514444
+        reference_title: "Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "The meta-analysis was performed on mineral trioxide aggregate (MTA) cement vs calcium hydroxide cement, tricalcium silicate cement vs MTA cement, and adhesive systems vs CaOH cement and evaluated the success rate, inflammatory response, and dentin bridge formation."
+        explanation: "Calcium hydroxide cement as a direct pulp capping material."
 clinical_performance:
   - name: Success of direct pulp capping of cariously exposed pulps in mature permanent teeth
     measure_type: SUCCESS_RATE
@@ -157,7 +177,7 @@ clinical_performance:
         explanation: "The authors' grading of the evidence."
   - name: Success of direct pulp capping against MTA and against adhesive systems
     measure_type: SUCCESS_RATE
-    population: Pooled human studies of direct pulp capping (22 studies in the meta-analysis)
+    population: Pooled studies of direct pulp capping (22 studies in the meta-analysis)
     comparator: MTA cements; adhesive systems
     description: Calcium hydroxide cements had lower success than MTA cements (OR 2.72 in favor of MTA) but higher success than adhesive systems (OR 0.062 for adhesives against calcium hydroxide). A second meta-analysis of 13 studies also found MTA more successful, with less pulpal inflammation and more predictable dentin bridges.
     evidence:
@@ -246,15 +266,20 @@ standards:
   - identifier: ISO 9917-2
     title: Dentistry - Water-based cements - Part 2 - Resin-modified cements
     organization: ISO
+products:
+  - name: Dycal
+    manufacturer: Dentsply
+    description: Two-paste calcium hydroxide liner, studied for its released substances (DOI:10.1016/j.dental.2026.07.021). The paper does not name the maker; Dentsply is the applicant on the Dycal 510(k)s in openFDA (for example K820215, Improved Dycal). No 510(k) is attached, as none is named plain Dycal.
 discussions:
   - discussion_id: calcium-hydroxide-cement-standard
     kind: OPEN_QUESTION
     status: OPEN
     attaches_to:
       - standards
-    prompt: The standard listed, ISO 9917-2 (water-based cements, resin-modified cements), came from the converted source and has not been checked against the standard. Its scope may cover light-cured calcium hydroxide liners but not the two-paste self-cured ones. Check its scope clause, or replace it with the standard that covers calcium hydroxide liners.
+    prompt: The standard listed, ISO 9917-2 (water-based cements, resin-modified cements), came from the converted source and has not been checked against the standard. Check its scope clause, or replace it with the standard that covers calcium hydroxide liners.
 parents:
   - OHD:0000000
+notes: The clinical performance rows are pooled from meta-analyses whose abstracts say calcium hydroxide or CH; only PMID:30514444 says calcium hydroxide cements, so the pooled figures may include calcium hydroxide preparations other than hard-setting cements. All clinical values are from PubMed abstracts.
 creation_date: '2026-09-04'
 status: PROPOSED
 curation_history:
@@ -336,4 +361,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Curated to PROPOSED: description rewritten from quoted sources (CFR:872.3250, PMID:33222178, PMID:25990198) with description_evidence; clinical_performance from three meta-analyses (PMID:33222178, PMID:30514444, PMID:25990198); product code EJK; an open question on the ISO 9917-2 standard; DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T18:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Pre-push audit: composition claim without a quote replaced by the Dycal pastes, with evidence, and its POWDER role removed; both clinical uses quoted, pulp capping narrowed to direct; population wording; notes on what the pooled figures cover; Dycal added to products; the standard question no longer guesses the scope."
 updated_date: '2026-12-21'

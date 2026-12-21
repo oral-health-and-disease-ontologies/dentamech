@@ -143,11 +143,10 @@ composition:
 properties:
   - name: Net setting time
     property_type: SETTING_TIME
-    value: 1.5-8
     unit: min
     test_method: ISO 9917-1 or ISO 9917-2
     conditions: FDA performance criteria for the Safety and Performance Based Pathway, covering all four families Table 2 lists, for luting and for base/lining applications. Net setting time is the one criterion in that guidance carrying no "as applicable" restriction, and its methodology cites both parts of ISO 9917, so it reaches the resin-modified members and not only the powder/liquid ones. It does not reach every member of the class, because the guidance's own scope section places the zinc oxide-eugenol member outside the whole document, so the absence of a per-item restriction extends these limits across Table 2's four families only.
-    description: Luting applications allow up to 8 min; base/lining applications up to 6 min. These upper bounds hold for the four families Table 2 names, which include the resin-modified members but not the zinc oxide-eugenol member of the class. The lower bound applies only to the powder/liquid families, 2.5 min for zinc phosphate and zinc polycarboxylate luting cements and 1.5 min for glass polyalkenoate; the resin-modified members, which sit inside this class, carry an upper bound alone and no lower bound. The recorded range is therefore the envelope of the stated numeric limits, and its lower end is not a minimum for the four families either.
+    description: 'Luting applications allow up to 8 min; base/lining applications up to 6 min. These upper bounds hold for the four families Table 2 names, which include the resin-modified members but not the zinc oxide-eugenol member of the class. The lower bound applies only to the powder/liquid families, 2.5 min for zinc phosphate and zinc polycarboxylate luting cements and 1.5 min for glass polyalkenoate; the resin-modified members, which sit inside this class, carry an upper bound alone and no lower bound. No single value is recorded, because the limits differ by family and application: luting 2.5 to 8 min for zinc phosphate and zinc polycarboxylate and 1.5 to 8 min for glass polyalkenoate; base/lining 2 to 6 min and 1.5 to 6 min respectively.'
     evidence:
       - reference: url:https://www.fda.gov/media/182280/download
         reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
@@ -187,7 +186,7 @@ properties:
     unit: MPa
     test_method: Diametral compression
     conditions: Commercial glass ionomer, cermet and zinc phosphate cements, 15 min to 24 h after mixing.
-    description: The range across the cements and times tested, from Ketac Cem (lowest) to Chelon Silver (highest); it is not a requirement.
+    description: The range across the cements tested, from Ketac Cem (4.4 MPa) to Chelon Silver (11.5 MPa); it is not a requirement.
     evidence:
       - reference: PMID:11641841
         reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
@@ -203,11 +202,10 @@ properties:
         explanation: Methods sentence giving the times after mixing that the conditions field reports.
   - name: Acid erosion
     property_type: SOLUBILITY
-    value: <=0.17-0.40
     unit: mm
     test_method: ISO 9917-1
     conditions: FDA performance criteria for powder/liquid acid-base cements.
-    description: The permitted eroded depth differs by family, glass polyalkenoate being the most resistant and zinc polycarboxylate the least.
+    description: 'The permitted eroded depth differs by family, so no single value is recorded: at most 0.30 mm for zinc phosphate, 0.40 mm for zinc polycarboxylate and 0.17 mm for glass polyalkenoate. Glass polyalkenoate is the most resistant and zinc polycarboxylate the least.'
     evidence:
       - reference: url:https://www.fda.gov/media/182280/download
         reference_title: Dental Cements - Performance Criteria for Safety and Performance Based Pathway - Guidance for Industry and Food and Drug Administration Staff
@@ -526,4 +524,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Audited every row against its quotes; added descriptions to the diametral tensile strength and film thickness rows; DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T18:34:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Pre-push audit: net setting time and acid erosion no longer carry a value built by spanning the families; the per-family limits are in their descriptions."
 updated_date: '2026-12-21'

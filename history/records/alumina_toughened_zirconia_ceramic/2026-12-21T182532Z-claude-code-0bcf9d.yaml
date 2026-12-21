@@ -15,10 +15,4 @@ events:
 - type: EDIT
   outcome: changed
   summary: 'Curated to PROPOSED: mechanical, aging and clinical survival rows; quoted description.'
-  details: 'From PubMed abstracts: biaxial flexural strength and translucency of an experimental ATZ against
-    3Y-TZP before and after 134 C aging (PMID:33314536); suppression of hydrothermal degradation (PMID:21597215);
-    fracture resistance of zirconia oral implants, ATZ above Y-TZP (PMID:31991565, meta-analysis); 94.3%
-    10-year survival of one-piece ATZ implants (PMID:42309976); over 95% 5-year survival of ATZ abutments
-    (PMID:22276635). Description rewritten with description_evidence; both clinical uses gain primary
-    evidence; the knowledge gap is narrowed to regulatory status, standards and the secondhand abutment
-    figure. Yttria stays unbound: ChEBI has no yttrium oxide term (l~yttrium searched 2026-12-21).'
+  details: 'From PubMed abstracts: biaxial flexural strength and translucency of an experimental ATZ against 3Y-TZP before and after 134 C aging (PMID:33314536); suppression of hydrothermal degradation (PMID:21597215); fracture resistance of zirconia oral implants, ATZ above Y-TZP (PMID:31991565, meta-analysis); 94.3% 10-year survival of one-piece ATZ implants (PMID:42309976); over 95% 5-year survival of ATZ abutments (PMID:22276635). Description rewritten with description_evidence; both clinical uses gain primary evidence; the knowledge gap is narrowed to regulatory status, standards and the secondhand abutment figure. Yttria stays unbound: ChEBI has no yttrium oxide term (l~yttrium searched 2026-12-21). Pre-push audit: PMID:30883621, the 2019 report of the abutment cohort first reported in PMID:22276635, gives 97.3/96.8/94.1% survival at 5/7/10 years and matches the narrative review''s secondhand 97%; the review row and the 2013 row are merged into one row from it, so the cohort is counted once. The description now says the two aging studies disagree.'

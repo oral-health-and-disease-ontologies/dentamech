@@ -16,10 +16,4 @@ events:
   outcome: changed
   summary: 'Curated to PROPOSED: quoted description, clinical performance from three meta-analyses, product
     code EJK.'
-  details: 'Description rewritten from quoted sources (it was OHD''s definition with no evidence): CFR:872.3250
-    identification, PMID:33222178 pooled success, PMID:25990198 conclusion. Two clinical_performance rows:
-    pooled direct pulp capping success by follow-up with MTA as comparator (PMID:33222178), and success
-    against MTA and adhesive systems (PMID:30514444, PMID:25990198). Regulatory row gains product code
-    EJK, the only code under 872.3250 in openFDA, with its quote and the identification quote. An OPEN_QUESTION
-    asks whether ISO 9917-2 (resin-modified water-based cements), carried over from the converted source,
-    is the right standard. All values from PubMed abstracts.'
+  details: 'Description rewritten from quoted sources (it was OHD''s definition with no evidence): CFR:872.3250 identification, PMID:33222178 pooled success, PMID:25990198 conclusion. Two clinical_performance rows: pooled direct pulp capping success by follow-up with MTA as comparator (PMID:33222178), and success against MTA and adhesive systems (PMID:30514444, PMID:25990198). Regulatory row gains product code EJK, the only code under 872.3250 in openFDA, with its quote and the identification quote. An OPEN_QUESTION asks whether ISO 9917-2 (resin-modified water-based cements), carried over from the converted source, is the right standard. All values from PubMed abstracts. Pre-push audit: the composition claim about pH had no quote and is replaced by Dycal''s two pastes, with evidence; the POWDER role is removed; both clinical uses are quoted and pulp capping narrowed to direct; notes say the pooled figures may include preparations other than hard-setting cements; Dycal (Dentsply, the openFDA applicant) added to products.'

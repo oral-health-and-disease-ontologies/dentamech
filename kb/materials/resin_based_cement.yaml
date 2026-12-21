@@ -680,6 +680,9 @@ products:
   - name: NX3 Nexus Third Generation
     manufacturer: Kerr Corporation
     description: Resin cement of dimethacrylate monomers and ceramic fillers, used to bond VITA Enamic beams in a mixed-mode interface toughness study (DOI:10.1016/j.jmbbm.2025.107227). Kerr's 510(k) K062519 is named NEXUS 3; nothing in that record ties it to this product name, so it is not attached.
+  - name: RelyX Unicem Aplicap
+    manufacturer: 3M ESPE
+    description: 'Self-adhesive resin cement, the comparator in a randomized trial of zinc phosphate luting of metal-based fixed partial dentures (PMID:19100611). No 510(k) is attached: openFDA lists the product as Unicem (for example K020256), not under this name.'
 notes: '10-MDP. Not recorded as a component: the source read says it is effective for bonding to zirconia, not that it is in the cement. The zirconia use records it.
 
   Scope. One record covers conventional (used with an adhesive) and self-adhesive resin cements; OHD has a single term for both. Self-adhesive-specific findings are named as such.
@@ -762,4 +765,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Review of #133: interface toughness row retyped from BOND_STRENGTH to FRACTURE_TOUGHNESS, as universal_adhesive records interfacial toughness; description and a new quote say the paper reports a critical energy release rate."
+- timestamp: '2026-12-21T18:34:13+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added RelyX Unicem Aplicap (PMID:19100611), the comparator named on the acid-base cement record; no 510(k) attached, as openFDA lists it as Unicem."
 updated_date: '2026-12-21'
