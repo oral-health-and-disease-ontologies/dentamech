@@ -1,0 +1,100 @@
+reference_id: DOI:10.1038/s41405-026-00399-z
+title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+source_char_count: 40890
+excerpts:
+- text: Furthermore, none of the studies had a low risk of bias.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Levels of BPA and Triethylene Glycol Dimethacrylate (TEGDMA) were statistically significant both during tests immediately after placement and after seven days.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Levels of MMA were the highest, followed by HEMA, TEGDMA and EGDMA, but all were reported to be within recommended guidance levels.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Per procedure, glass-ionomer restorations had just over half the carbon footprint of dental amalgam or RBC (8.58 vs 14.76 vs 14.75 kgCO2e respectively).
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: TEGDMA was the most commonly detected monomer
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The highest toxicity to zebrafish was caused by experimental composite, followed by dental amalgam, commercial RBC, GIC and alkasite.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The study was rated as high risk of bias.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: This showed that levels of total suspended solids derived from RBC and GIC materials were higher than permissible limits according to the Protection of the Environment Act (2003) and EU Directive 91/271/EEC.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Twenty-one studies ( n = 22 study reports) were included.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: most of the data for calculating carbon footprint of procedures was based on time and energy use, and that there were no data available relating to the materials themselves
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: the clinics in this study did use amalgam separators, and the study highlights how toxic discharge from mercury free restoration materials are not filtered effectively by separators
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Materials included dental amalgam, RBC and GIC. Studies were highly heterogenous which limited the scope for synthesis of findings. All materials were associated with environmental impact.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Alternative dental restorative materials include resin-based composite (RBC) and glass-ionomer cement (GIC), but both have uncertain environmental impacts.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: This showed that levels of total suspended solids derived from RBC and GIC materials were higher than permissible limits according to the Protection of the Environment Act (2003) and EU Directive 91/271/EEC. The highest levels related to GIC material.
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: there were no data available relating to the materials themselves
+  verification:
+    method: local_full_text
+    source_sha256: f4b654fb54206b5db7019e2a27a602ef8d65a036bb0608cd65b2e0b3007dcdf6
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'

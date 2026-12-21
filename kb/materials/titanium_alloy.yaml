@@ -1,10 +1,198 @@
 id: OHD:0001087
 name: Titanium alloy
-description: A titanium dental restoration material that contains titanium with incorporation of alpha or beta microstructural stabilizers. Common microstructural stabilizers include aluminum, vanadium, niobium, cobalt, copper, nickel, or molybdenum.
+description: A titanium alloy, most often Ti6Al4V (Ti-6Al-4V, titanium grade 5 or grade 23); titanium-zirconium alloys are also used for dental implants, and a titanium-niobium-silver alloy, Ti-35Nb-4Ag, has been studied in vitro for them. Titanium alloys were developed for dental implants as alternatives to commercially pure titanium. A review found several in vitro studies showing their mechanical superiority, but no evidence that supports replacing commercially pure titanium in vivo. A systematic review found titanium-zirconium narrow diameter implants similar to commercially pure titanium ones in 1-year survival and bone loss. A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V. In vitro, Ti-6Al-4V cast crowns and fixed partial dentures had a smaller marginal gap than commercially pure titanium ones. FDA's endosseous dental implant regulation names titanium alloy as an example material.
+description_evidence:
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+    explanation: Ti6Al4V as the typical alloy.
+  - reference: PMID:25458351
+    reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
+    explanation: Ti-6Al-4V as grade 5, and its limitation, ion release.
+  - reference: PMID:40295008
+    reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Due to its excellent mechanical properties and biocompatibility, the titanium grade 23 alloy is the material of choice for dental implants.
+    explanation: Grade 23, which the study manufactures as Ti6Al4V, for dental implants.
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The development of Ti alloys to manufacture dental implants has emerged in recent years due to the increased failure of commercially pure titanium (cpTi) implants.
+    explanation: Why the alloys were developed.
+  - reference: PMID:27987677
+    reference_title: Is there scientific evidence favoring the substitution of commercially pure titanium with titanium alloys for the manufacture of dental implants?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Although several in vitro studies have established the superiority of Ti alloys over cpTi, mainly in terms of their mechanical properties, there is no scientific evidence that supports the total replacement of this material in vivo.
+    explanation: In vitro superiority, no in vivo evidence.
+  - reference: PMID:28853215
+    reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: It can be concluded that TiZr NDIs present similar success rates and peri-implant bone resorption to cpTi NDIs.
+    explanation: Titanium-zirconium narrow implants.
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Ti-35Nb-4Ag, with commercially pure titanium grade 4 (cp-Ti) used as control.
+    explanation: The titanium-niobium-silver alloy's designation; it has its own record.
+  - reference: DOI:10.1016/j.dental.2026.07.023
+    reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: low-modulus Ti-based alloys containing 4 wt% Ag were fabricated by powder metallurgy to evaluate in vitro their potential as dental implants with beneficial bactericidal and load transfer properties.
+    explanation: Studied in vitro as a dental implant material.
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The Ti-6Al-4V alloy demonstrated a significantly smaller marginal gap than CPTi (P<0.0001).
+    explanation: Cast crowns and fixed partial dentures.
+  - reference: CFR:872.3640
+    reference_title: 21 CFR 872.3640 Endosseous dental implant
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+    explanation: Names titanium alloy.
 record_term:
   id: OHD:0001087
   label: titanium alloy dental restoration material
 category: METAL
+synonyms:
+  - Ti alloy
+setting_mechanisms:
+  - CASTING
+  - ADDITIVE_MANUFACTURING
+composition:
+  - name: Titanium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: titanium
+      term:
+        id: CHEBI:33341
+        label: titanium atom
+    description: The base element.
+    evidence:
+      - reference: PMID:26952502
+        reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+        explanation: Titanium alloys.
+  - name: Aluminium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: aluminium
+      term:
+        id: CHEBI:28984
+        label: aluminium atom
+    description: Alloying element of Ti6Al4V, the typical titanium alloy. Not present in every titanium alloy.
+    evidence:
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+        explanation: Titanium-aluminum-vanadium alloy.
+      - reference: PMID:26952502
+        reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+        explanation: Ti6Al4V is typical.
+  - name: Vanadium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: vanadium
+      term:
+        id: CHEBI:27698
+        label: vanadium atom
+    description: Alloying element of Ti6Al4V, the typical titanium alloy. Not present in every titanium alloy.
+    evidence:
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+        explanation: Titanium-aluminum-vanadium alloy.
+  - name: Zirconium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: zirconium
+      term:
+        id: CHEBI:33342
+        label: zirconium atom
+    description: Alloying element of titanium-zirconium (TiZr) narrow diameter implants.
+    evidence:
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The aim of this review was to systematically assess SR, as well as MBL of TiZr NDIs compared to commercially pure titanium narrow diameter implants (cpTi NDIs).
+        explanation: TiZr implants.
+  - name: Niobium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: niobium
+      term:
+        id: CHEBI:33344
+        label: niobium atom
+    description: Alloying element of Ti-35Nb-4Ag, an alloy studied for dental implants, which has its own record.
+    evidence:
+      - reference: DOI:10.1016/j.dental.2026.07.023
+        reference_title: Biological and microbiological properties of low-modulus Ti-35Nb-4Ag alloy obtained by powder metallurgy for dental implant applications
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Ti-35Nb-4Ag, with commercially pure titanium grade 4 (cp-Ti) used as control.
+        explanation: The alloy's designation.
+clinical_uses:
+  - name: Endosseous dental implant fixtures
+    use_context: IMPLANT
+    procedure:
+      preferred_term: dental implant procedure
+      term:
+        id: OHD:0000248
+        label: dental implant procedure
+    anatomical_site:
+      preferred_term: jaw bone
+      term:
+        id: UBERON:0001708
+        label: jaw skeleton
+    evidence:
+      - reference: PMID:40295008
+        reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Due to its excellent mechanical properties and biocompatibility, the titanium grade 23 alloy is the material of choice for dental implants.
+        explanation: Grade 23 (Ti6Al4V) implants; the study's background statement.
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: It can be concluded that TiZr NDIs present similar success rates and peri-implant bone resorption to cpTi NDIs.
+        explanation: TiZr narrow diameter implants in clinical use.
+  - name: Cast crowns and fixed partial dentures
+    use_context: INDIRECT_RESTORATION
+    procedure:
+      preferred_term: titanium crown
+      term:
+        id: OHD:0000140
+        label: titanium crown restoration procedure
+    evidence:
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+        explanation: Ti-6Al-4V cast crowns and three-unit fixed partial dentures; in vitro.
 properties:
   - name: Water contact angle, polished and untreated (Ti6Al4V)
     property_type: OTHER
@@ -97,10 +285,214 @@ properties:
         evidence_source: IN_VITRO
         snippet: In the present study, common materials for single implant crowns were selected.
         explanation: Why the materials were chosen.
+  - name: Marginal fit of cast crowns and fixed partial dentures (Ti-6Al-4V)
+    property_type: OTHER
+    test_method: Marginal gap and internal fit measured with a traveling microscope
+    conditions: In vitro; twelve single crowns and twelve three-unit fixed partial dentures cast in Ti-6Al-4V and in commercially pure titanium
+    description: Ti-6Al-4V gave a significantly smaller marginal gap than commercially pure titanium (P<0.0001). Marginal discrepancies of both metals were within the clinically accepted range (<100 µm).
+    evidence:
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: CPTi and Ti-6Al-4V alloy were used to cast twelve single crowns and twelve three-unit FPDs. A traveling microscope was used to measure marginal gap and discrepancies in internal fit.
+        explanation: Specimens and method.
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The Ti-6Al-4V alloy demonstrated a significantly smaller marginal gap than CPTi (P<0.0001). The recorded marginal discrepancies for both metals were within a clinically accepted range (<100 microm).
+        explanation: Result.
+  - name: Cell viability, commercially available Ti-6Al-4V implant alloy
+    property_type: BIOCOMPATIBILITY
+    value: 88.46 ± 7.9
+    unit: '%'
+    test_method: MTT tetrazolium reduction assay of cell viability
+    conditions: In vitro; a commercially available Ti-6Al-4V implant alloy compared with commercially pure grade II titanium and the alloying elements aluminium, copper and zirconium
+    description: Cell viability with Ti-6Al-4V was significantly lower than with the study's control group (p ≤ 0.001).
+    evidence:
+      - reference: PMID:41585983
+        reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose of the in-vitro study was to compare and evaluate the cytotoxicity of commercially pure grade II titanium (CP-Ti) with commercially available titanium alloys and alloying elements (Aluminum, Copper, Zirconium).
+        explanation: Design.
+      - reference: PMID:41585983
+        reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cell Viability test to Determine cytotoxicity using MTT (3-(4,5-dimethylthiazol-2-yl)-2,5-diphenyltetrazolium bromide) tetrazolium reduction assay was done
+        explanation: Method.
+      - reference: PMID:41585983
+        reference_title: 'Assessment of the cytotoxicity of commercially available titanium alloy with pure grade titanium (CP-Ti) and other alloying elements for dental implants: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The cell viabilities for Commercially available implant alloy (Ti-6Al-4V), Aluminum (Al), and Copper (Cu) were 88.46 ± 7.9%, 86.79 ± 2.7%, and 0% respectively, which were significantly lower than that for the corresponding control group (p ≤ 0.001) and Zirconium (109.38 ± 5.6%).
+        explanation: The Ti-6Al-4V value.
+  - name: Mechanical requirements of ISO 5832-3, additively manufactured Ti6Al4V
+    property_type: OTHER
+    test_method: Tensile, constant amplitude fatigue and hardness tests, against the mechanical specification of DIN EN ISO 5832-3
+    conditions: In vitro; Ti6Al4V (titanium grade 23) made by laser powder bed fusion (PBF-LB/M), as built and heat treated, for dental implants
+    description: Both the as-built and the heat-treated alloy met the mechanical specification of DIN EN ISO 5832-3.
+    evidence:
+      - reference: PMID:40295008
+        reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The mechanical behavior of the laser powder bed fusion (PBF-LB/M) manufactured alloy Ti6Al4V in the as-built and heat-treated state was characterized in tensile and constant amplitude tests, as well as hardness and microstructure analysis.
+        explanation: Material and tests.
+      - reference: PMID:40295008
+        reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: For use in medical implants, both conditions fulfilled the mechanical required specification in DIN EN ISO 5832-3
+        explanation: Result.
+  - name: Corrosion behavior, additively manufactured Ti6Al4V
+    property_type: CORROSION_RESISTANCE
+    test_method: Electrochemical impedance spectroscopy and potentiodynamic polarization
+    conditions: In vitro; Ti6Al4V made by laser powder bed fusion, as built and heat treated
+    description: The study reports high corrosion resistance, with no remarkable difference between the as-built and heat-treated states.
+    evidence:
+      - reference: PMID:40295008
+        reference_title: Microstructural, Electrochemical, and Mechanical Assessment of Additive Manufactured Titanium Grade 23 for Dental Implants Application.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In electrochemical corrosion investigations, no remarkable differences between the two material states were detected by electrochemical impedance spectroscopy or potentiodynamic polarization measurements, but the high corrosion resistance of PBF-LB/M Ti6Al4V was demonstrated.
+        explanation: Result.
+clinical_performance:
+  - name: Difference in 1-year survival, titanium-zirconium against commercially pure titanium narrow diameter implants
+    measure_type: OTHER
+    value: -0.01 (95% CI, -0.05-0.03)
+    follow_up_years: 1
+    population: Six clinical studies (cohort studies and randomized trials) of narrow diameter implants
+    comparator: Commercially pure titanium narrow diameter implants
+    description: The value is the pooled difference in 1-year survival rate between titanium-zirconium and commercially pure titanium narrow diameter implants, not a survival rate. The difference was not statistically significant (P = .5), nor was the difference in marginal bone loss (-0.01 mm, 95% CI -0.14 to 0.12). The review concluded that TiZr narrow implants have similar success and bone resorption to commercially pure titanium ones. The abstract does not state the direction of the difference.
+    evidence:
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Six clinical studies from the 3453 articles initially identified met the inclusion criteria.
+        explanation: Studies.
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Cohort studies and randomized trials were included.
+        explanation: Designs.
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'There were no statistically significant differences in SR when TiZr NDIs and cpTi NDIs were compared in the 1-year follow up (P = .5), or when comparing TiZr NDIs placed in posterior and anterior regions. There was no difference between groups regarding 1-year SR: -0.01 (95% CI, -0.05-0.03) and MLB: -0.01 mm (95% CI: -0.14-0.12).'
+        explanation: Result.
+      - reference: PMID:28853215
+        reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: It can be concluded that TiZr NDIs present similar success rates and peri-implant bone resorption to cpTi NDIs.
+        explanation: Conclusion.
+adverse_effects:
+  - name: Possible ion release from Ti-6Al-4V
+    effect_category: TOXICITY
+    description: A study of a modified commercially pure titanium names the possibility of ion release as the limitation of Ti-6Al-4V for biomedical use, and presents its modified grade 4 as a replacement that does not release toxic ions. The study did not measure ion release from Ti-6Al-4V; this is the authors' stated rationale.
+    evidence:
+      - reference: PMID:25458351
+        reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
+        explanation: Background statement; PARTIAL because it is a possibility, not a measured effect.
+      - reference: PMID:25458351
+        reference_title: Mechanical properties, surface morphology and stability of a modified commercially pure high strength titanium alloy for dental implants.
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: The improvement of the mechanical properties of modified Ti G4 means that Ti G5 can be safely replaced by Ti G4 Hard without compromising the fracture resistance, with the advantage of not releasing toxic ions.
+        explanation: The authors' significance statement.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3640'
+    regulation_title: Endosseous dental implant
+    device_class: CLASS_II
+    product_codes:
+      - DZE
+      - NRQ
+      - OAT
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    special_controls:
+      - 'Class II Special Controls Guidance Document: Root-Form Endosseous Dental Implants and Endosseous Dental Implant Abutments'
+      - Blade-form endosseous dental implants (NRQ) have the special controls listed in 21 CFR 872.3640(b)(2)(i)-(ix)
+    identification: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+    approved_uses:
+      - name: Surgical placement in the bone of the upper or lower jaw to support prosthetic devices
+        use_context: IMPLANT
+        procedure:
+          preferred_term: dental implant procedure
+          term:
+            id: OHD:0000248
+            label: dental implant procedure
+        anatomical_site:
+          preferred_term: jaw bone
+          term:
+            id: UBERON:0001708
+            label: jaw skeleton
+    restrictions:
+      - Prescription device
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3640
+    notes: This regulation governs the implant as a device; its identification names titanium alloy as an example material. Product codes are DZE (root-form), NRQ (blade-form), and OAT (orthodontic endosseous implant). The regulation for titanium alloy crowns and fixed partial dentures is not recorded; see the titanium record's discussions.
+    evidence:
+      - reference: CFR:872.3640
+        reference_title: 21 CFR 872.3640 Endosseous dental implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+        explanation: Identification; names titanium or titanium alloy and the prescription restriction.
+      - reference: CFR:872.3640
+        reference_title: 21 CFR 872.3640 Endosseous dental implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: The device is classified as class II if it is a root-form endosseous dental implant.
+        explanation: Root-form implants (DZE) are class II; the root-form guidance document is their special control.
+      - reference: CFR:872.3640
+        reference_title: 21 CFR 872.3640 Endosseous dental implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II (special controls). The device is classified as class II if it is a blade-form endosseous dental implant.
+        explanation: Blade-form implants (NRQ) are class II; their special controls are listed in paragraph (b)(2)(i)-(ix).
+      - reference: FDA_PRODUCT_CODE:DZE
+        reference_title: Implant, Endosseous, Root-Form
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: DZE Device name: Implant, Endosseous, Root-Form Device class: 2 Regulation number: 872.3640 Submission type: 1'
+        explanation: Device name, class and regulation of product code DZE. Submission type 1 is 510(k). A search by regulation number returns DZE, NRQ and OAT only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:NRQ
+        reference_title: Blade-Form Endosseous Dental Implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: NRQ Device name: Blade-Form Endosseous Dental Implant Device class: 2 Regulation number: 872.3640 Submission type: 1'
+        explanation: Device name, class and regulation of product code NRQ. Submission type 1 is 510(k). A search by regulation number returns DZE, NRQ and OAT only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:OAT
+        reference_title: Implant, Endosseous, Orthodontic
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: OAT Device name: Implant, Endosseous, Orthodontic Device class: 2 Regulation number: 872.3640 Submission type: 1'
+        explanation: Device name, class and regulation of product code OAT. Submission type 1 is 510(k). A search by regulation number returns DZE, NRQ and OAT only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+standards:
+  - identifier: ISO 5832-3
+    title: Implants for surgery - Metallic materials - Part 3 - Wrought titanium 6-aluminium 4-vanadium alloy
+    organization: ISO
+notes: |-
+  Composition lists only the alloying elements the sources read name for dental titanium alloys: aluminium and vanadium (Ti6Al4V), zirconium (TiZr) and niobium (Ti-35Nb-4Ag). Silver, the other alloying element of Ti-35Nb-4Ag, is recorded on that alloy's own record and not here, since no other source read names silver in a dental titanium alloy. OHD's definition also names cobalt, copper, nickel and molybdenum as stabilizers; no source read names them in a dental titanium alloy, so they are not listed. Copper was tested as a candidate alloying element by PMID:41585983 and gave 0% cell viability; it is not recorded as a component.
+  ISO 5832-3 was moved here from the titanium record: it covers wrought Ti-6Al-4V, and PMID:40295008 tested additively manufactured Ti6Al4V for dental implants against it (see the properties). Its title is from the converted source; the standard was not read.
+  PMID:40295008 calls its alloy titanium grade 23 in the title and background and Ti6Al4V elsewhere in the abstract, but titanium grade 21 in its conclusion. The abstract does not explain the difference; grade 23 is recorded here because the title and the rest of the abstract use it.
+  Alloy subtypes are named, not described in full. Ti-35Nb-4Ag has its own record. Titanium-zirconium and Ti6Al4V have no records yet.
+  No products are listed. The sources name no brand: PMID:41585983 says only a commercially available Ti-6Al-4V implant alloy, and PMID:28853215 says TiZr narrow diameter implants.
 parents:
   - OHD:0000136
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -192,4 +584,70 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added the untreated water contact angle of polished Ti6Al4V (68 degrees) from the in vitro DOI:10.1186/s40729-026-00685-3; plasma-treated values not recorded. Quoted from full text through signed excerpts.'
-updated_date: '2026-12-01'
+  - timestamp: '2026-12-21T20:34:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten from sources with description_evidence; composition (Ti, Al, V, Zr, Nb), setting mechanisms, implant and cast-crown uses, marginal fit (PMID:17211501), cell viability (PMID:41585983), ISO 5832-3 mechanical and corrosion results for additively manufactured Ti6Al4V (PMID:40295008), TiZr narrow implant survival (PMID:28853215), possible ion release (PMID:25458351), 872.3640 regulatory status and ISO 5832-3 (moved from titanium) added."
+  - timestamp: '2026-12-21T20:34:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:35:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added the blade-form special controls of 21 CFR 872.3640(b)(2) to the 872.3640 entry, with a quote that blade-form implants are class II, since product code NRQ (blade-form) is listed (review of #135)."
+  - timestamp: '2026-12-21T21:35:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Replaced the 872.3640 quote on the four root-form types with the sentence that classifies root-form implants as class II, which is what the explanation claimed (review of #135)."
+  - timestamp: '2026-12-21T21:36:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Narrowed the ISO 5832-3 mechanical property to the one result it names: dropped the residual stress and high cycle fatigue sentences from its description and quote (review of #135)."
+  - timestamp: '2026-12-21T21:36:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "TiZr narrow implant entry renamed as a difference in 1-year survival, measure_type SURVIVAL_RATE to OTHER, prose unit removed, and the description states the value is a pooled difference, not a survival rate (review of #135)."
+  - timestamp: '2026-12-21T21:36:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Cell viability property: dropped the authors' conclusion on aluminium, zirconium and commercially pure titanium and its quote, which are not about Ti-6Al-4V (review of #135)."
+  - timestamp: '2026-12-21T21:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "The PMID:40295008 background sentence (grade 23 as the material of choice for dental implants) is typed OTHER, not IN_VITRO, in description_evidence and the implant use (review of #135)."
+  - timestamp: '2026-12-21T21:37:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ti-35Nb-4Ag: description names the one titanium-niobium alloy studied, in vitro, with a signed full-text quote that it was evaluated as a dental implant; notes say why its silver is not a composition row here (review of #135)."
+  - timestamp: '2026-12-21T21:37:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: 'fit more closely' reworded to 'had a smaller marginal gap', which is what the quoted PMID:17211501 result states (review of #135)."
+  - timestamp: '2026-12-21T21:37:54+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes: recorded that PMID:40295008's conclusion says titanium grade 21 while its title and background say grade 23 (review of #135)."
+updated_date: '2026-12-21'

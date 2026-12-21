@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: noble_metal
+  path: kb/materials/noble_metal.yaml
+session:
+  id: 2026-12-21T203724Z-claude-code-b0aa6c
+  timestamp: '2026-12-21T20:37:24Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated noble metal to PROPOSED
+  details: 'Description rewritten from PMID:1777669 (Gettleman 1991 review), CFR:872.3060, PMID:21194586
+    (25 wt% Pd raises CoCr/NiCr to noble), PMID:7710632 and PMID:8642521, with description_evidence. Every
+    composition and use row quoted; palladium and platinum bound to ChEBI; unsourced palladium claim replaced.
+    Four properties added (castability, Pd-Cu vs Pd-Co porcelain bond, corrosion of CoPdCr/NiPdCr, Pd-Ag
+    ion release under ISO 22674 from PMID:32490402). Adverse effects: corrosion row reworded, cytotoxicity
+    (PMID:7710632) and palladium sensitization (PMID:8462294) added. CFR identification and special-control
+    quotes added. Products NobleCrown NF, Callisto CP+, Noble Crown from PMID:21194586, no 510(k) (exempt
+    device type). MILLING dropped as unsourced. ISO 22674 kept: it covers dental metallic materials generally
+    and PMID:32490402 applies it to a Pd-Ag alloy. Status PROPOSED.'

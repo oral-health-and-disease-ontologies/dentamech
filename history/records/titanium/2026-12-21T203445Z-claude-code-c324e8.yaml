@@ -1,0 +1,36 @@
+history_version: 1
+target:
+  kind: record
+  slug: titanium
+  path: kb/materials/titanium.yaml
+session:
+  id: 2026-12-21T203445Z-claude-code-c324e8
+  timestamp: '2026-12-21T20:34:45Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - composition
+  - clinical_uses
+  - properties
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - standards
+  - discussions
+  summary: Titanium curated from DRAFT to PROPOSED
+  details: 'Rewrote the description from sources with description_evidence (PMIDs 26952502, 22103963,
+    27148982, 17211501, 41850866, 41581901, CFR:872.3640). Quoted every composition row and clinical use;
+    dropped the unsourced 85% proportion (OHD''s definition, not citable). Added removable partial denture
+    frameworks (PMIDs 20140045, 41850866), a corrosion property, pooled 5-year success of titanium abutments
+    (PMID:27148982, new), titanium hypersensitivity (PMID:41581901), the 872.3640 identification quote,
+    and 872.3630 abutments (NHA; PNP noted as software). Removed ISO 5832-2 (unverified, no dental source)
+    and moved ISO 5832-3 to titanium_alloy; opened OPEN_QUESTIONs on the unalloyed titanium standard and
+    on the regulation for titanium crowns and frameworks. No products: sources name only Tritan, which
+    is commercially pure titanium and belongs on that record.'

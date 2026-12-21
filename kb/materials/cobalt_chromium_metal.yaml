@@ -1020,10 +1020,36 @@ regulatory_status:
 standards:
 - identifier: ISO 9693
   organization: ISO
+- identifier: ISO 22674
+  title: Dentistry - Metallic materials for fixed and removable restorations and appliances
+  organization: ISO
 products:
 - name: Magnum H60
   manufacturer: MESA ITALIA
-  description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. No 510(k) record was looked up.
+  description: Cobalt-chromium alloy milling block used for the CoCr frameworks in DOI:10.1186/s40729-026-00690-6, which does not give its composition. openFDA has no dental 510(k) under this name or from MESA as applicant (searched 2026-12-21).
+- name: Wirobond 280
+  description: Co-Cr alloy whose ion release was tested against ISO 22674 (PMID:32490402). The abstract names no manufacturer, and openFDA has no 510(k) under this name.
+- name: d.Sign 30
+  manufacturer: Ivoclar North America, Inc.
+  description: Co-Cr alloy whose ion release was tested against ISO 22674 (PMID:32490402). Manufacturer from the applicant of its 510(k), cleared as D.SIGN 30.
+  submissions:
+  - agency: FDA
+    submission_number: K010381
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '2001-03-06'
+    product_code: EJH
+    regulation_number: '872.3710'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K010381
+    evidence:
+    - reference: FDA_PMN:K010381
+      reference_title: D.SIGN 30
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: '510(k) number: K010381 Device name: D.SIGN 30 Applicant: Ivoclar North America, Inc. Product code: EJH Regulation number: 872.3710 Decision date: 2001-03-06 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+- name: Argeloy N.P. Special
+  description: Co-Cr casting alloy whose corrosion was compared with palladium-containing Co-Cr and Ni-Cr alloys (PMID:21194586). The abstract names no manufacturer, and openFDA has no 510(k) under this exact name.
 discussions:
 - discussion_id: composition-cobalt-chromium
   kind: KNOWLEDGE_GAP
@@ -1091,9 +1117,9 @@ notes: 'Term. The OHD label is quoted exactly, including its misspelling (resotr
 
   Fabrication routes. Casting, milling and laser melting (selective laser melting and direct metal laser sintering) are each tied to the source that reports them: PMID:37355405, PMID:42072200, PMID:39185809, PMID:39117493, PMID:29242813 and, for milled overdenture frameworks, the pilot trial DOI:10.1186/s40729-026-00690-6.
 
-  Products. Magnum H60 (MESA ITALIA) is kept from the stub. Wirobond 280, Wirobond C, Cara SLM and Cara Milled are named as commonly used alloys in the Swedish survey (PMID:29242813), but no 510(k) was looked up, so they are not listed as products.
+  Products. Magnum H60 (MESA ITALIA) is kept from the stub. Wirobond 280 and d.Sign 30 (PMID:32490402) and Argeloy N.P. Special (PMID:21194586) are listed; openFDA was searched for each. Wirobond C, Cara SLM and Cara Milled are also named as commonly used alloys in the Swedish survey (PMID:29242813), but no 510(k) was looked up for them, so they are not listed as products.
 
-  Standards. ISO 9693 is recorded because PMID:39185809 tested bond strength to it; no year is given because the source gives none. ISO 22674, recorded on the parent, is not repeated: no source read names it for Co-Cr.
+  Standards. ISO 9693 is recorded because PMID:39185809 tested bond strength to it; no year is given because the source gives none. ISO 22674 is recorded because PMID:32490402 applies its corrosion test to two Co-Cr alloys (Wirobond 280 and d.Sign 30), as on the silver-palladium record; that study is quoted on predominantly base metal.
 
   Regulatory. The 872.3710 entry follows Predominantly base metal: class II and 510(k)-exempt subject to 872.9, recorded as EXEMPT. The product code evidence is inherited from that record.'
 parents:
@@ -1281,4 +1307,34 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T20:47:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added Wirobond 280, d.Sign 30 (510(k) K010381) from PMID:32490402 and Argeloy N.P. Special from PMID:21194586."
+- timestamp: '2026-12-21T21:09:40+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Magnum H60: replaced 'No 510(k) record was looked up' with the result of an openFDA search."
+- timestamp: '2026-12-21T21:35:34+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Notes, Products: now name Wirobond 280, d.Sign 30 (PMID:32490402) and Argeloy N.P. Special (PMID:21194586) as listed; the paragraph had said Wirobond 280 was not listed. Review of #135."
+- timestamp: '2026-12-21T21:39:15+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Standards note: PMID:32490402 applies ISO 22674 to two Co-Cr alloys; the standard stays on the parent."
+- timestamp: '2026-12-21T21:54:02+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Standards: added ISO 22674, which PMID:32490402 applies to two Co-Cr alloys; note updated."
+updated_date: '2026-12-21'

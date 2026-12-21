@@ -262,6 +262,30 @@ properties:
     evidence_source: IN_VITRO
     snippet: As the result, the shear bond strength test indicated that 10-methacryloyloxydecyl dihydrogen phosphate (MDP) contained primer worked with the abraded alloy surface, whereas it did not work with the non-abraded alloy surface.
     explanation: Requirement for alumina air-abrasion for MDP primer bonding to Ag-Pd-Cu-Au.
+- name: Ion release under the ISO 22674 corrosion test
+  property_type: CORROSION_RESISTANCE
+  test_method: Static immersion test of ISO 22674:2016 and an experimental dynamic test, in lactic acid solution at pH 2.3
+  conditions: In vitro; one Pd-Ag alloy (Aurolite 2B), tested with two Co-Cr alloys
+  description: Released elements were low against the ISO 22674 threshold in both tests, and dynamic loading did not increase release.
+  evidence:
+  - reference: PMID:32490402
+    reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: One Pd-Ag alloy (Aurolite 2B) and two Co-Cr alloys (Wirobond 280 and d.Sign 30) were investigated.
+    explanation: The alloys tested.
+  - reference: PMID:32490402
+    reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Two different corrosion immersion tests were used: a standardized static test (ISO 22674: 2016) and an experimental dynamic test. Both tests involved immersion of the specimens in a lactic acidic solution (pH = 2.3).'
+    explanation: Test methods.
+  - reference: PMID:32490402
+    reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: According to the threshold defined in ISO 22674, only low concentrations of released elements were observed for both corrosion tests. No increase in metal ion release from the dynamic test compared with the static test was observed.
+    explanation: Results, for all three alloys together.
 clinical_performance:
 - name: Cast crowns and bridges, 3-year clinical evaluation
   measure_type: OTHER
@@ -364,7 +388,7 @@ regulatory_status:
   - name: Fabrication of porcelain-fused-to-metal crown and bridge restorations
     use_context: INDIRECT_RESTORATION
   source_url: https://www.ecfr.gov/current/title-21/section-872.3060
-  notes: Paragraph (a) explicitly names palladium and silver among noble metals. Product code EJS (Alloy, Other Noble Metal) is recorded because silver-palladium alloys are not gold-based (EJT is Alloy, Gold-Based Noble Metal; EIT is a rapid wax applicator laboratory accessory and is excluded). All three codes under 872.3060 were verified via openFDA on 2026-12-15 (EJS class 2, submission_type_id 4 [510(k) Exempt]). No brand-level listing was curated here.
+  notes: Paragraph (a) explicitly names palladium and silver among noble metals. Product code EJS (Alloy, Other Noble Metal) is recorded because silver-palladium alloys are not gold-based (EJT is Alloy, Gold-Based Noble Metal; EIT is a rapid wax applicator laboratory accessory and is excluded). All three codes under 872.3060 were verified via openFDA on 2026-12-15 (EJS class 2, submission_type_id 4 [510(k) Exempt]). Aurolite 2B (Pd-Ag) was cleared in 1994 under EJT (K940434), so FDA has also coded silver-palladium alloys as EJT; EJT is not added to product_codes because the code is named for gold-based alloys.
   evidence:
   - reference: CFR:872.3060
     reference_title: 21 CFR 872.3060 Noble metal alloy
@@ -390,11 +414,34 @@ regulatory_status:
     evidence_source: REGULATORY_DOCUMENT
     snippet: 'Product code: EJS Device name: Alloy, Other Noble Metal Device class: 2 Regulation number: 872.3060 Submission type: 4'
     explanation: Device name, class and regulation of product code EJS. Submission type 4 is 510(k) exempt. A search by regulation number returns EIT, EJS and EJT only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+standards:
+- identifier: ISO 22674
+  title: Dentistry - Metallic materials for fixed and removable restorations and appliances
+  organization: ISO
 products:
 - name: Albacast
   description: Silver-palladium dental casting alloy evaluated clinically over 3 years (PMID:2251921) and 5 years (PMID:2033540). Manufacturer is not stated in the abstracts; noble metal alloys under 21 CFR 872.3060 are 510(k)-exempt.
 - name: Ney 76
   description: Silver-palladium dental casting alloy evaluated clinically over 5 years in PMID:2033540. Manufacturer is not stated in the abstract; noble metal alloys under 21 CFR 872.3060 are 510(k)-exempt.
+- name: Aurolite 2B
+  manufacturer: Argen Precious Metals, Inc.
+  description: Pd-Ag casting alloy whose ion release was tested against ISO 22674 alongside two Co-Cr alloys (PMID:32490402). Manufacturer from the applicant of its 510(k).
+  submissions:
+  - agency: FDA
+    submission_number: K940434
+    pathway: PREMARKET_NOTIFICATION_510K
+    decision: CLEARED
+    decision_date: '1994-03-07'
+    product_code: EJT
+    regulation_number: '872.3060'
+    source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K940434
+    evidence:
+    - reference: FDA_PMN:K940434
+      reference_title: AUROLITE 2B
+      supports: SUPPORT
+      evidence_source: REGULATORY_DOCUMENT
+      snippet: '510(k) number: K940434 Device name: AUROLITE 2B Applicant: Argen Precious Metals, Inc. Product code: EJT Regulation number: 872.3060 Decision date: 1994-03-07 Decision: Substantially Equivalent'
+      explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
 discussions:
 - discussion_id: composition-threshold-silver-palladium
   kind: KNOWLEDGE_GAP
@@ -415,7 +462,7 @@ notes: 'Terms. OHD has no silver-palladium-specific dental procedures, so the pa
 
   Evidence sources. PMID:31147298 and PMID:8462294 are narrative reviews/commentaries and are marked OTHER. PMID:4066727 is a guinea-pig subcutaneous implantation study (animal in vivo, neither HUMAN_CLINICAL nor IN_VITRO) and is marked OTHER. PMID:2251921 was previously logged REJECT when curating High noble metal because its focus is low-gold and silver-palladium alternatives; it is newly accepted here because it directly evaluates silver-palladium (Albacast) crowns and bridges.
 
-  Standards. ISO 22674, recorded on the parent Noble metal record, is not repeated here because no source read this session names it for silver-palladium alloys.
+  Standards. ISO 22674 is recorded because PMID:32490402 tested ion release of a Pd-Ag alloy (Aurolite 2B) with its static corrosion test (ISO 22674:2016).
 
   Regulatory. 21 CFR 872.3060 scopes to product code EJS (Alloy, Other Noble Metal), verified via openFDA on 2026-12-15.'
 parents:
@@ -459,4 +506,22 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T20:47:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added Aurolite 2B with 510(k) K940434 (PMID:32490402)."
+- timestamp: '2026-12-21T21:35:45+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Regulatory notes: replaced the stale 'no brand-level listing' with the EJT clearance of Aurolite 2B (K940434) and why EJT is not added to product_codes. Review of #135."
+- timestamp: '2026-12-21T21:36:19+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Moved the ISO 22674 ion release row of the Pd-Ag alloy Aurolite 2B (PMID:32490402) between Noble metal and Silver-palladium alloy metal: it describes one Pd-Ag alloy. On Silver-palladium, added the test-method quote, ISO 22674 to standards, and corrected the Standards note. Review of #135."
+updated_date: '2026-12-21'

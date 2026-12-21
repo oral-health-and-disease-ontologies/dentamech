@@ -1,6 +1,49 @@
 id: OHD:0001047
 name: Resin matrix ceramic
-description: A ceramic dental restoration material that consists of a ceramic network infiltrated with a polymer resin to integrate the mechanical properties of ceramics with the improved elasticity of resins.
+description: "A ceramic dental restoration material that OHD defines as consisting of a ceramic network infiltrated with a polymer resin. A three-family classification of ceramic restorative materials defines resin-matrix ceramics as materials with an organic matrix highly filled with ceramic particles. In one product, VITA Enamic, a fine-structure feldspar ceramic network makes up 86 wt% and a urethane dimethacrylate and triethylene glycol dimethacrylate polymer 14 wt%; it is supplied as CAD/CAM blocks and milled. A consensus review reported short-term survival of 89.3% for resin-matrix ceramic partial coverage restorations, against 93.7% for lithium disilicate. In a 12-month randomized trial of implant-supported single crowns, the PICN (VITA Enamic) group had a 12-month survival of 84%, with two catastrophic crown fractures."
+description_evidence:
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "This new classification system categorizes ceramic restorative materials into three families: (1) glass-matrix ceramics, (2) polycrystalline ceramics, and (3) resin-matrix ceramics."
+    explanation: "The three families; resin-matrix ceramics is one."
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "an all-ceramic material is classified according to whether a glass-matrix phase is present (glass-matrix ceramics) or absent (polycrystalline ceramics) or whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)."
+    explanation: "The defining criterion of the family."
+  - reference: DOI:10.1186/s12903-025-07454-5
+    reference_title: "Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "14 wt % methacrylate polymer (urethane dimethacrylate and triethylene glycol dimethacrylate). 86 wt % fine-structure feldspar ceramic network"
+    explanation: "VITA Enamic's composition, from the paper's materials table; the same quote is under composition."
+  - reference: DOI:10.1186/s12903-025-07454-5
+    reference_title: "Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "were sectioned from CAD/CAM blocks of EN material"
+    explanation: "Supplied as CAD/CAM blocks."
+  - reference: DOI:10.1186/s12903-025-07454-5
+    reference_title: "Effect of in-office bleaching on surface roughness of additively versus subtractively manufactured tooth-colored materials used for fixed definitive prostheses"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "one subtractively manufactured polymer-infiltrated ceramic, Vita enamic (EN)"
+    explanation: "Subtractively manufactured, that is milled."
+  - reference: PMID:40245384
+    reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC."
+    explanation: "Partial coverage restorations; the same quote is under clinical_performance."
+  - reference: DOI:10.1186/s40729-026-00671-9
+    reference_title: "Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial"
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: "Two catastrophic crown fractures (Fig. 6) were observed, both occurred in the PICN group, leading to a survival rate of 84% for this material (Table 4)."
+    explanation: "The 12-month trial; details under clinical_performance."
 record_term:
   id: OHD:0001047
   label: resin matrix ceramic dental restoration material
@@ -479,6 +522,32 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Antagonist wear was not analyzed.
         explanation: Antagonist wear was not measured.
+  - name: Short-term survival of partial coverage restorations (resin-matrix ceramic)
+    measure_type: SURVIVAL_RATE
+    value: '89.3'
+    unit: '%'
+    population: 35 publications reviewed for a consensus conference on ceramic partial coverage restorations and laminate veneers
+    comparator: Lithium disilicate partial coverage restorations, 93.7%
+    description: Short-term only, as the source states; the abstract gives no follow-up time. Lithium disilicate performed slightly better for retention and fracture resistance.
+    evidence:
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC."
+        explanation: "Source of both figures and of the short-term qualifier."
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "LDS showed slightly better performance in terms of retention and fracture resistance."
+        explanation: "The comparison in the description."
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "A systematic screening of the literature identified 35 publications, which were critically reviewed based on PRISMA guidelines, resulting in two systematic reviews."
+        explanation: "Source of the publication count."
 adverse_effects:
   - name: Wear of opposing enamel (BRILLIANT Crios overlays, 2 years)
     effect_category: ANTAGONIST_WEAR
@@ -529,15 +598,31 @@ adverse_effects:
 products:
   - name: VITA Enamic
     manufacturer: VITA Zahnfabrik
-    description: Polymer-infiltrated ceramic network CAD/CAM block; its composition and bleaching result above are from DOI:10.1186/s12903-025-07454-5, its 12-month results as implant-supported crowns from DOI:10.1186/s40729-026-00671-9, and its untreated water contact angle from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
+    description: "Polymer-infiltrated ceramic network CAD/CAM block; its composition and bleaching result above are from DOI:10.1186/s12903-025-07454-5, its 12-month results as implant-supported crowns from DOI:10.1186/s40729-026-00671-9, and its untreated water contact angle from DOI:10.1186/s40729-026-00685-3. openFDA lists it as ENAMIC (K122269), not an exact name match, so none is attached."
   - name: BRILLIANT Crios
     manufacturer: Coltène
-    description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. No 510(k) record was looked up.
-notes: BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly.
+    description: CAD/CAM block the trial calls a milled resin-matrix ceramic. Its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of the subtypes (nano ceramic, glass ceramic, zirconia silica) clearly, so it sits on this parent record. Its 2-year opposing enamel wear as overlays is from DOI:10.1038/s41405-026-00400-9. Cleared by 510(k) K181500 under product code EBF, the tooth shade resin device type, not the porcelain powder type under which ENAMIC (K122269), VITA Enamic's nearest clearance, was cleared.
+    submissions:
+      - agency: FDA
+        submission_number: K181500
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2018-08-15'
+        product_code: EBF
+        regulation_number: '872.3690'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K181500
+        evidence:
+          - reference: FDA_PMN:K181500
+            reference_title: 'BRILLIANT Crios'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K181500 Device name: BRILLIANT Crios Applicant: Coltene/Whaledent AG Product code: EBF Regulation number: 872.3690 Decision date: 2018-08-15 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+notes: "BRILLIANT Crios (DOI:10.1038/s41405-026-00400-9) is recorded on this parent record, not a subtype. The trial calls it a milled resin-matrix ceramic, and its materials table lists a dimethacrylate matrix with silanized barium glass, silica and ytterbium trifluoride fillers (quoted under the antagonist wear entry), which matches none of OHD's subtypes (nano ceramic, glass ceramic, zirconia silica) clearly. No regulatory_status is recorded, because the two products' clearances fall under different device types (ENAMIC, K122269, the nearest clearance for VITA Enamic and not attached to it, under 872.6660, EIH; BRILLIANT Crios under 872.3690, EBF), so neither is the class's own."
 parents:
   - OHD:0000135
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -977,6 +1062,54 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Fatigue row: dropped a comparison with lithium disilicate that the abstract does not state."
+  - timestamp: '2026-12-21T20:32:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description from sources (the three-family classification PMID:25965634, VITA Enamic's composition and CAD/CAM supply, the partial coverage consensus PMID:40245384, the 12-month implant crown trial) and added description_evidence."
+  - timestamp: '2026-12-21T20:32:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added short-term survival of resin-matrix ceramic partial coverage restorations (89.3%, against 93.7% for lithium disilicate) from PMID:40245384."
+  - timestamp: '2026-12-21T20:32:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: attached 510(k) K122269 (device name ENAMIC, EIH) to VITA Enamic and K181500 (EBF) to BRILLIANT Crios, read from openFDA; notes say why no regulatory_status is recorded."
+  - timestamp: '2026-12-21T20:32:24+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:09:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: attributed the opening definition to OHD."
+  - timestamp: '2026-12-21T21:37:52+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Detached 510(k) K122269 from VITA Enamic: its device name, ENAMIC, is not an exact name match; the description, the BRILLIANT Crios description and notes now call it the nearest clearance."
+  - timestamp: '2026-12-21T21:39:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: the trial sentence now states the PICN (VITA Enamic) group's 12-month survival of 84% with two catastrophic crown fractures, as the source does, rather than implying the 84% follows from the two fractures."
+  - timestamp: '2026-12-21T21:52:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "PMID:40245384 is a consensus statement: evidence_source OTHER, as on ceramic."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s12903-025-07454-5

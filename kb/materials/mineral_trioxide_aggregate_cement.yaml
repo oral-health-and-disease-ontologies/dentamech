@@ -1,6 +1,67 @@
 id: OHD:00001025
 name: Mineral trioxide aggregate cement
-description: A dental restoration material that primarily consists of tricalcium silicate, dicalcium silicate (similar to Portland cement), calcium aluminate, gypsum, radiopacifiers and set by hydration of silicates in the presence of moisture.
+description: Mineral trioxide aggregate (MTA), Portland cement with bismuth oxide added 4 to 1 so that it shows on a radiograph; its main phases are tricalcium and dicalcium silicate. It sets by hydration, the silicates reacting with water to give calcium silicate hydrate and calcium hydroxide. It is used for root-end filling, perforation repair, vital pulp therapy and apical barrier formation in teeth with necrotic pulps and open apexes, and its known drawbacks are a long setting time, high cost and potential discoloration. In direct pulp capping of cariously exposed pulps in mature permanent teeth, pooled success was 91% at 6 months and 81% at 4 to 5 years, against 74% and 56% for calcium hydroxide, and significantly better than calcium hydroxide at 1 year and at 2 to 3 years; MTA pulpotomy of primary teeth succeeded in 94%. FDA clears MTA products under the root canal filling resin regulation, product code KIF.
+description_evidence:
+  - reference: PMID:20351970
+    reference_title: The chemical composition of mineral trioxide aggregate.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Mineral trioxide aggregate (MTA) is composed of Portland cement, with 4:1 addition of bismuth oxide added so that the material can be detected on a radiograph.
+    explanation: Composition; a review.
+  - reference: PMID:20351970
+    reference_title: The chemical composition of mineral trioxide aggregate.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The main constituent phases are tricalcium and dicalcium silicate and tricalcium aluminate.
+    explanation: Main phases.
+  - reference: PMID:20351970
+    reference_title: The chemical composition of mineral trioxide aggregate.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Tricalcium and dicalcium silicate react with water to produce calcium silicate hydrate and calcium hydroxide, which is leached out of the cement with time.
+    explanation: Setting by hydration.
+  - reference: PMID:20171353
+    reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+    explanation: Uses.
+  - reference: PMID:20171353
+    reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: MTA has some known drawbacks such as a long setting time, high cost, and potential of discoloration.
+    explanation: Drawbacks.
+  - reference: PMID:33222178
+    reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Mineral trioxide aggregate (MTA) success was 91%, 86%, 84% and 81% at the same time points.
+    explanation: The time points are 6 months, 1 year, 2-3 years and 4-5 years, given in the sentence before for calcium hydroxide.
+  - reference: PMID:33222178
+    reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Calcium hydroxide success rate was 74% at 6-months, 65% at 1-year, 59% at 2-3 years and 56% at 4-5 years.
+    explanation: The time points, and the calcium hydroxide comparator.
+  - reference: PMID:38129755
+    reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Two calcium silicate cement (CSC) pulpotomies' success using mineral trioxide aggregate (MTA) and Biodentine® were 94 percent and 90 percent, respectively
+    explanation: Primary teeth.
+  - reference: FDA_PRODUCT_CODE:KIF
+    reference_title: Resin, Root Canal Filling
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Product code: KIF Device name: Resin, Root Canal Filling Device class: 2 Regulation number: 872.3820 Submission type: 1'
+    explanation: The product code under which openFDA lists MTA 510(k)s (see regulatory_status).
+  - reference: FDA_PMN:K964174
+    reference_title: MINERAL TRIOXIDE AGGREGATE (MTA)
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Device name: MINERAL TRIOXIDE AGGREGATE (MTA) Applicant: Tulsa Dental Products, Ltd. Product code: KIF Regulation number: 872.3820 Decision date: 1997-02-10 Decision: Substantially Equivalent'
+    explanation: An MTA 510(k) cleared under KIF and 872.3820, which ties the product code to MTA.
 record_term:
   id: OHD:00001025
   label: mineral trioxide aggregate cement dental restoration material
@@ -8,20 +69,141 @@ category: CEMENT
 synonyms:
   - MTA
   - mineral trioxide aggregate
-  - calcium silicate cement
 setting_mechanisms:
   - HYDRATION
 composition:
   - name: Tricalcium silicate
-    role: POWDER
-    description: Principal hydraulic phase.
+    chemical:
+      preferred_term: tricalcium silicate
+      term:
+        id: CHEBI:190294
+        label: calcium silicate
+    description: A main phase, with dicalcium silicate; 51.9% of ProRoot MTA by X-ray diffraction. Bound to the broader ChEBI term calcium silicate, as ChEBI has no tricalcium silicate term.
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The main constituent phases are tricalcium and dicalcium silicate and tricalcium aluminate.
+        explanation: Main phases.
+      - reference: PMID:19482189
+        reference_title: Phase composition of ProRoot mineral trioxide aggregate by X-ray powder diffraction.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA is composed of bismuth oxide (19.8%), tricalcium silicate (51.9%), dicalcium silicate (23.2%), calcium dialuminate (3.8%), and calcium sulfate dehydrated (1.3%).
+        explanation: One product, by Rietveld refinement. Not a class range.
   - name: Dicalcium silicate
-    role: POWDER
+    chemical:
+      preferred_term: dicalcium silicate
+      term:
+        id: CHEBI:190294
+        label: calcium silicate
+    description: A main phase; 23.2% of ProRoot MTA by X-ray diffraction. Bound to the broader ChEBI term calcium silicate.
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The main constituent phases are tricalcium and dicalcium silicate and tricalcium aluminate.
+        explanation: Main phases.
+      - reference: PMID:19482189
+        reference_title: Phase composition of ProRoot mineral trioxide aggregate by X-ray powder diffraction.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA is composed of bismuth oxide (19.8%), tricalcium silicate (51.9%), dicalcium silicate (23.2%), calcium dialuminate (3.8%), and calcium sulfate dehydrated (1.3%).
+        explanation: One product. Not a class range.
+  - name: Tricalcium aluminate
+    description: A main phase in one review, which says it reacts first with water in the presence of calcium sulphate to give ettringite. The X-ray diffraction study of ProRoot MTA found calcium dialuminate instead (3.8%).
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The initial reaction between tricalcium aluminate and water in the presence of calcium sulphate results in the production of ettringite.
+        explanation: First stage of hydration.
+      - reference: PMID:19482189
+        reference_title: Phase composition of ProRoot mineral trioxide aggregate by X-ray powder diffraction.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA is composed of bismuth oxide (19.8%), tricalcium silicate (51.9%), dicalcium silicate (23.2%), calcium dialuminate (3.8%), and calcium sulfate dehydrated (1.3%).
+        explanation: The phases found in one product.
+  - name: Calcium sulfate
+    chemical:
+      preferred_term: calcium sulfate
+      term:
+        id: CHEBI:31346
+        label: calcium sulfate
+    description: 1.3% of ProRoot MTA by X-ray diffraction, which reports it as calcium sulfate dehydrated; one review names it as present in the first stage of hydration. Bound to the general ChEBI term, as the hydration state is not clear from the abstract.
+    evidence:
+      - reference: PMID:19482189
+        reference_title: Phase composition of ProRoot mineral trioxide aggregate by X-ray powder diffraction.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA is composed of bismuth oxide (19.8%), tricalcium silicate (51.9%), dicalcium silicate (23.2%), calcium dialuminate (3.8%), and calcium sulfate dehydrated (1.3%).
+        explanation: One product. Not a class range.
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The initial reaction between tricalcium aluminate and water in the presence of calcium sulphate results in the production of ettringite.
+        explanation: Its part in hydration.
+  - name: Tetracalcium alumino-ferrite (grey MTA only)
+    description: The iron-containing phase that distinguishes grey MTA from white MTA, which lacks it. Left unbound, as ChEBI has no term for it.
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The difference between the grey and the white materials is the presence of iron in the grey material, which makes up the phase tetracalcium alumino-ferrite. This phase is absent in white MTA.
+        explanation: Grey MTA only.
   - name: Bismuth oxide (radiopacifier)
     role: RADIOPACIFIER
-    description: Added for radiopacity; implicated in discoloration.
+    chemical:
+      preferred_term: bismuth oxide
+      term:
+        id: CHEBI:757021
+        label: bismuth oxide
+    description: Added 4 to 1 to Portland cement so the material shows on a radiograph; 19.8% of ProRoot MTA. Present in ProRoot MTA and MTA Angelus; other calcium silicate cements use zirconium oxide or tantalum oxide instead. In vitro it changes color in contact with collagen and with sodium hypochlorite (see adverse_effects).
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Mineral trioxide aggregate (MTA) is composed of Portland cement, with 4:1 addition of bismuth oxide added so that the material can be detected on a radiograph.
+        explanation: Radiopacifier.
+      - reference: PMID:35633889
+        reference_title: Morphological and Chemical Analysis of Different Types of Calcium Silicate-Based Cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA and MTA Angelus contained bismuth oxide, Biodentine contains zirconium oxide, whereas Endosequence root repair materials (both putty and paste) contained zirconium oxide and tantalum oxide.
+        explanation: Which products contain it.
+      - reference: PMID:19482189
+        reference_title: Phase composition of ProRoot mineral trioxide aggregate by X-ray powder diffraction.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: ProRoot MTA is composed of bismuth oxide (19.8%), tricalcium silicate (51.9%), dicalcium silicate (23.2%), calcium dialuminate (3.8%), and calcium sulfate dehydrated (1.3%).
+        explanation: One product.
   - name: Water
     role: LIQUID
+    chemical:
+      preferred_term: water
+      term:
+        id: CHEBI:15377
+        label: water
+    description: The mixing liquid; the silicates react with it to set.
+    evidence:
+      - reference: PMID:20351970
+        reference_title: The chemical composition of mineral trioxide aggregate.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Tricalcium and dicalcium silicate react with water to produce calcium silicate hydrate and calcium hydroxide, which is leached out of the cement with time.
+        explanation: Hydration.
+      - reference: PMID:25218527
+        reference_title: Effect of additives on mineral trioxide aggregate setting reaction product formation.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: MTA powder was prepared with distilled water (control)
+        explanation: Water as the mixing liquid.
 clinical_uses:
   - name: Root-end filling
     use_context: ENDODONTIC
@@ -39,12 +221,25 @@ clinical_uses:
       - reference: PMID:20171353
         reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
         explanation: Lists the four established applications.
   - name: Perforation repair
     use_context: ENDODONTIC
-  - name: Vital pulp therapy (pulp capping, pulpotomy)
+    evidence:
+      - reference: PMID:20171353
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+        explanation: Perforation repair.
+      - reference: PMID:26364002
+        reference_title: 'Treatment Outcome of Repaired Root Perforation: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The use of mineral trioxide aggregate appeared to enhance the success rate to 80.9% (confidence interval, 67.1%-89.8%), but the difference was not statistically significant.
+        explanation: Nonsurgical repair of root perforations with MTA.
+  - name: Pulp capping (vital pulp therapy)
     use_context: PULP_THERAPY
     procedure:
       preferred_term: pulp capping
@@ -56,19 +251,124 @@ clinical_uses:
       term:
         id: UBERON:0001754
         label: dental pulp
-  - name: Apical barrier formation in teeth with necrotic pulps and open apexes
-    use_context: ENDODONTIC
-properties:
-  - name: Setting time
-    property_type: SETTING_TIME
-    description: Long; named as a drawback.
     evidence:
       - reference: PMID:20171353
         reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
         supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+        explanation: Vital pulp therapy.
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
+        snippet: Mineral trioxide aggregate (MTA) success was 91%, 86%, 84% and 81% at the same time points.
+        explanation: Direct pulp capping.
+  - name: Pulpotomy (vital pulp therapy)
+    use_context: PULP_THERAPY
+    anatomical_site:
+      preferred_term: dental pulp
+      term:
+        id: UBERON:0001754
+        label: dental pulp
+    evidence:
+      - reference: PMID:20171353
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+        explanation: Vital pulp therapy.
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Two calcium silicate cement (CSC) pulpotomies' success using mineral trioxide aggregate (MTA) and Biodentine® were 94 percent and 90 percent, respectively
+        explanation: Pulpotomy of primary teeth.
+  - name: Apical barrier formation in teeth with necrotic pulps and open apexes
+    use_context: ENDODONTIC
+    evidence:
+      - reference: PMID:20171353
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: MTA is a promising material for root-end filling, perforation repair, vital pulp therapy, and apical barrier formation for teeth with necrotic pulps and open apexes.
+        explanation: Apical barrier formation.
+      - reference: PMID:28508244
+        reference_title: 'Interventions for the endodontic management of non-vital traumatised immature permanent anterior teeth in children and adolescents: a systematic review of the evidence and guidelines of the European Academy of Paediatric Dentistry.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The current review supports the use of MTA followed by root canal obturation as the treatment of choice.
+        explanation: European Academy of Paediatric Dentistry guideline review, for non-vital immature permanent incisors.
+properties:
+  - name: Setting time
+    property_type: SETTING_TIME
+    description: Long; named as a drawback. By isothermal calorimetry at 37 °C, MTA mixed 3 to 1 with distilled water showed its two main exothermic peaks at 44 ± 12 and 343 ± 57 minutes; these are exotherm peak times, not an initial or final setting time.
+    conditions: Calorimetry values from one in vitro study, MTA powder and distilled water in a 3:1 mixture at 37 °C for 8 hours; the abstract does not name the product
+    evidence:
+      - reference: PMID:20171353
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
+        supports: SUPPORT
+        evidence_source: OTHER
         snippet: MTA has some known drawbacks such as a long setting time, high cost, and potential of discoloration.
         explanation: Setting time named among the drawbacks.
+      - reference: PMID:25218527
+        reference_title: Effect of additives on mineral trioxide aggregate setting reaction product formation.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Isothermal DSC identified 2 main exothermal peaks occurring at 44 ± 12 and 343 ± 57 minutes for the control.
+        explanation: The control is MTA with distilled water.
+      - reference: PMID:25218527
+        reference_title: Effect of additives on mineral trioxide aggregate setting reaction product formation.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: MTA powder was prepared with distilled water (control), phosphate buffered saline, 5% calcium chloride (CaCl2), 3% sodium hypochlorite (NaOCl), or lidocaine in a 3:1 mixture and placed in crucibles for DSC evaluation. The setting exothermic reactions were evaluated at 37°C for 8 hours to determine the setting time.
+        explanation: Conditions.
+  - name: Setting reaction and its sensitivity
+    property_type: OTHER
+    description: 'Hydrated MTA forms calcium silicate hydrate and calcium hydroxide; the calcium hydroxide reacts with phosphate in body fluid to form amorphous calcium phosphate and then calcium-deficient hydroxyapatite, reported to form the MTA-dentin interfacial layer. A review advises that zinc oxide eugenol materials may retard setting, and that acids or excessive blood should be avoided before MTA has set. OTHER: PropertyTypeEnum has no type for setting chemistry.'
+    evidence:
+      - reference: PMID:23429542
+        reference_title: Chemical characteristics of mineral trioxide aggregate and its hydration reaction.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: When MTA is hydrated, calcium silicate hydrate (CSH) and calcium hydroxide is formed. Formed calcium hydroxide interacts with the phosphate ion in body fluid and form amorphous calcium phosphate (ACP) which finally transforms into calcium deficient hydroxyapatite (CDHA). These mineral precipitate were reported to form the MTA-dentin interfacial layer which enhances the sealing ability of MTA.
+        explanation: Hydration products and interfacial layer; a review.
+      - reference: PMID:23429542
+        reference_title: Chemical characteristics of mineral trioxide aggregate and its hydration reaction.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Clinically, the use of zinc oxide euginol (ZOE) based materials may retard the setting of MTA. Also, the use of acids or contact with excessive blood should be avoided before complete set of MTA, because these conditions could adversely affect the hydration reaction of MTA.
+        explanation: Conditions that disturb setting.
+  - name: pH
+    property_type: OTHER
+    description: 'High pH, as a literature review states without a value. OTHER: PropertyTypeEnum has no pH type.'
+    evidence:
+      - reference: PMID:20003930
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part I: chemical, physical, and antibacterial properties.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: It has a long setting time, high pH, and low compressive strength.
+        explanation: Literature review of 1993 to 2009, Part I.
+  - name: Compressive strength
+    property_type: COMPRESSIVE_STRENGTH
+    description: Low, as a literature review states without a value.
+    evidence:
+      - reference: PMID:20003930
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part I: chemical, physical, and antibacterial properties.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: It has a long setting time, high pH, and low compressive strength.
+        explanation: Literature review of 1993 to 2009, Part I.
+  - name: Antibacterial and antifungal activity
+    property_type: ANTIBACTERIAL_ACTIVITY
+    description: Some antibacterial and antifungal activity, which depends on the powder-to-liquid ratio.
+    evidence:
+      - reference: PMID:20003930
+        reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part I: chemical, physical, and antibacterial properties.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: It possesses some antibacterial and antifungal properties, depending on its powder-to-liquid ratio.
+        explanation: Literature review of 1993 to 2009, Part I.
   - name: Organic substances released into methanol
     property_type: OTHER
     test_method: GC/MS
@@ -123,29 +423,354 @@ properties:
         evidence_source: IN_VITRO
         snippet: Each specimen (1 disc per vial) was incubated in 1 mL of either methanol...Incubation was carried out at 37°C in the dark for 3 d.
         explanation: 'Methods 2.1.2: extraction.'
+      - reference: DOI:10.1016/j.dental.2026.07.021
+        reference_title: Cytotoxicity of released monomers, additives, and ions from bioactive dental liners in human dental pulp stem cells
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: TheraCal LC® (TC)...Resin-modified Calcium Silicate- based cement...Portland cement type III and resin containing Bis-GMA, PEGDMA
+        explanation: 'Table 1, TheraCal LC row: it contains resin, as the description says.'
+clinical_performance:
+  - name: Success of direct pulp capping of cariously exposed pulps in mature permanent teeth
+    measure_type: SUCCESS_RATE
+    value: 91 (6 months); 86 (1 year); 84 (2-3 years); 81 (4-5 years)
+    unit: '%'
+    population: Pooled from prospective, retrospective cohort and randomized studies of mature permanent teeth with a carious pulp exposure and reversible pulpitis
+    comparator: Calcium hydroxide (74%, 65%, 59% and 56% at the same follow-ups); Biodentine
+    description: MTA did better than calcium hydroxide at 1 year (OR 2.66) and at 2 to 3 years (OR 2.21), and did not differ from Biodentine. The authors rate the evidence as low quality.
+    evidence:
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Calcium hydroxide success rate was 74% at 6-months, 65% at 1-year, 59% at 2-3 years and 56% at 4-5 years. Mineral trioxide aggregate (MTA) success was 91%, 86%, 84% and 81% at the same time points.
+        explanation: Pooled success by follow-up, and the calcium hydroxide comparator.
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The meta-analysis revealed MTA had better success than calcium hydroxide at 1-year (OR 2.66, 95% CI; 1.46- 4.84, P = 0.001) and 2- to 3-year follow-up (OR 2.21, 95% CI; 1.42-3.44, P = 0.0004). There was no difference between MTA and Biodentine.
+        explanation: Odds ratios, and Biodentine.
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: To conduct a systematic review and meta-analysis determining the outcome of direct pulp capping (DPC) in mature permanent teeth with a cariously exposed pulp and a clinical diagnosis of reversible pulpitis
+        explanation: Population.
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Inclusion: Prospective, retrospective cohort studies and randomized trials investigating DPC outcome or comparing different capping materials after carious pulp exposure.'
+        explanation: Studies pooled.
+      - reference: PMID:33222178
+        reference_title: 'Efficacy of direct pulp capping for management of cariously exposed pulps in permanent teeth: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Low-quality evidence suggests a high success rate for direct pulp capping in teeth with cariously exposed pulps with better long-term outcomes for MTA and Biodentine compared with calcium hydroxide.
+        explanation: The authors' grading of the evidence.
+  - name: Success of direct pulp capping against calcium hydroxide and tricalcium silicate cements (22-study meta-analysis)
+    measure_type: SUCCESS_RATE
+    population: Studies of direct pulp capping; 46 in the systematic review, 22 in the meta-analysis
+    comparator: Calcium hydroxide cements; tricalcium silicate cements
+    description: MTA cements had higher success than calcium hydroxide cements in all parameters (OR 2.72, 95% CI 1.90-3.90) and did not differ from tricalcium silicate cements (OR 1.18, 95% CI 0.53-2.65). No pooled success rate is given in the abstract.
+    evidence:
+      - reference: PMID:30514444
+        reference_title: 'Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Forty-six studies were included in the systematic review, while 22 studies were included in the meta-analysis.
+        explanation: Studies pooled.
+      - reference: PMID:30514444
+        reference_title: 'Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: MTA cements showed a significantly higher success rate, in all parameters, compared with calcium hydroxide cements (odds ratio = 2.72; 95% confidence interval [CI] = 1.90-3.90; P = 0.000).
+        explanation: Against calcium hydroxide.
+      - reference: PMID:30514444
+        reference_title: 'Direct Pulp Capping: What is the Most Effective Therapy?-Systematic Review and Meta-Analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: However, when compared with the tricalcium silicate cements, there were no statistically significant differences (odds ratio = 1.18; 95% CI = 0.53-2.65; P = 0.672).
+        explanation: Against tricalcium silicate cements.
+  - name: Success of direct pulp capping against calcium hydroxide (13-study meta-analysis)
+    measure_type: SUCCESS_RATE
+    population: Human studies of direct pulp capping with MTA or calcium hydroxide; 13 studies
+    comparator: Calcium hydroxide
+    description: MTA had higher success than calcium hydroxide in randomized trials (OR 2.26, 95% CI 1.33-3.85) and in retrospective nonrandomized trials (OR 2.88, 95% CI 1.86-4.44), with less pulpal inflammation and more predictable dentin bridges. No pooled success rate is given in the abstract.
+    evidence:
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Thirteen studies met the inclusion criteria.
+        explanation: Studies pooled.
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The MTA treatment groups showed a significantly higher success rate compared with CH-capped groups (randomized controlled trials: odds ratio [OR] = 2.26; 95% confidence interval [CI] = 1.33-3.85; P = .003; retrospective nonrandomized trials: OR = 2.88; 95% CI, 1.86-4.44; P < .00001).'
+        explanation: Odds ratios.
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The purpose of this study was to compare the effectiveness of mineral trioxide aggregate (MTA) and calcium hydroxide (CH) as pulp capping materials in humans by means of a meta-analysis.
+        explanation: Population.
+      - reference: PMID:25990198
+        reference_title: 'Direct Pulp Capping with Calcium Hydroxide or Mineral Trioxide Aggregate: A Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: MTA has a higher success rate and results in less pulpal inflammatory response and more predictable hard dentin bridge formation than CH.
+        explanation: Conclusion.
+  - name: Success of MTA pulpotomy in primary teeth
+    measure_type: SUCCESS_RATE
+    value: '94'
+    unit: '%'
+    population: Primary teeth receiving vital pulp therapy, from a systematic review and meta-analyses updating 2016 evidence
+    comparator: Biodentine pulpotomy (90%); ferric sulfate (69% against 92% for MTA at 24 months); formocresol
+    description: MTA and Biodentine pulpotomies did not differ at 24 months. Formocresol and ferric sulfate pulpotomies had significantly lower 24-month success than MTA.
+    evidence:
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Two calcium silicate cement (CSC) pulpotomies' success using mineral trioxide aggregate (MTA) and Biodentine® were 94 percent and 90 percent, respectively, greater than for direct pulp capping (DPC; 86 percent) and other pulpotomies (moderate certainty).
+        explanation: Pooled success.
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The two CSC pulpotomies were not significantly different based on 24-month success (P=0.34). The formocresol pulpotomy success at 24 months was significantly lower than for MTA (P=0.02). Ferric sulfate had a significant lower success at 24 months than MTA pulpotomy (69 percent versus 92 percent; P=0.03). Zinc oxide eugenol, as a singular pulpotomy, had low success (65 percent).
+        explanation: Comparators.
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'to update the 2016 systematic review evidence for vital pulp therapy (VPT) for primary teeth affected by caries or trauma.'
+        explanation: Population.
+  - name: Ranking of MTA among pulpotomy medicaments for primary molars (network meta-analysis)
+    measure_type: OTHER
+    population: Primary molars receiving pulpotomy; 43 randomized trials
+    comparator: Formocresol, ferric sulfate, sodium hypochlorite, calcium hydroxide, Biodentine and laser
+    description: 'MTA ranked first in all outcomes except clinical success at 6 months. MTA and Biodentine had better clinical and radiographic success than formocresol, ferric sulfate and sodium hypochlorite. OTHER: a ranking, not a single rate.'
+    evidence:
+      - reference: PMID:36580161
+        reference_title: 'Comparative efficacy of medicaments or techniques for pulpotomy of primary molars: a network meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: A total of 43 RCTs were included.
+        explanation: Network meta-analysis of primary molar pulpotomy.
+      - reference: PMID:36580161
+        reference_title: 'Comparative efficacy of medicaments or techniques for pulpotomy of primary molars: a network meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: We performed this network meta-analysis to determine the comparative efficacy of formocresol (FC), ferric sulfate (FS), sodium hypochlorite (NaOCl), calcium hydroxide (CH), mineral trioxide aggregate (MTA), biodentine, and laser for pulpotomy of molar teeth.
+        explanation: Comparators.
+      - reference: PMID:36580161
+        reference_title: 'Comparative efficacy of medicaments or techniques for pulpotomy of primary molars: a network meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Network meta-analysis indicated that CH was inferior to other medicaments and techniques in all outcomes, and MTA and biodentine was better than FC, FS, and NaOCl in terms of clinical and radiographic success rates.
+        explanation: MTA and Biodentine against the other medicaments.
+      - reference: PMID:36580161
+        reference_title: 'Comparative efficacy of medicaments or techniques for pulpotomy of primary molars: a network meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Results of ranking probabilities suggested that MTA ranked first in all outcomes except for clinical success at both 6 months.
+        explanation: Ranking.
+  - name: Survival of teeth treated with an MTA apical plug
+    measure_type: SURVIVAL_RATE
+    value: '97.1'
+    unit: '%'
+    population: Teeth with necrotic pulps and open apices; pooled from a systematic review whose included studies were mostly case reports and case series (72% for MTA apical plug), with ten randomized trials in subgroup analyses
+    comparator: Regenerative endodontic treatment (97.8%); no significant difference
+    description: Pooled survival, 95% CI 93.7 to 100. The authors rate the overall level of evidence as low.
+    evidence:
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The pooled survival rates were 97.1% (95% confidence interval [CI], 93.7-100) and 97.8% (95% CI, 94.8-100) for MAP and RET, respectively.
+        explanation: Pooled survival.
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Most of the studies in both groups were case reports and case series (72% and 86% in MAP and RET, respectively). The overall level of evidence in both groups was low.
+        explanation: Evidence base.
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: There was no significant difference between the 2 groups regarding survival (P = 1.00) or success rates (P = .58).
+        explanation: Comparison.
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Ten randomized clinical trials were included in subgroup analyses.
+        explanation: Randomized trials.
+  - name: Success of teeth treated with an MTA apical plug
+    measure_type: SUCCESS_RATE
+    value: '94.6'
+    unit: '%'
+    population: Teeth with necrotic pulps and open apices; same systematic review as the survival row
+    comparator: Regenerative endodontic treatment (91.3%); no significant difference
+    description: Pooled success, 95% CI 90.2 to 99.1.
+    evidence:
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The pooled success rates were 94.6% (95% CI, 90.2-99.1) and 91.3% (95% CI, 84.5-98.2) for MAP and RET, respectively.
+        explanation: Pooled success.
+      - reference: PMID:28822564
+        reference_title: 'Regenerative Endodontic Treatment or Mineral Trioxide Aggregate Apical Plug in Teeth with Necrotic Pulps and Open Apices: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: There was no significant difference between the 2 groups regarding survival (P = 1.00) or success rates (P = .58).
+        explanation: Comparison.
+  - name: Success of nonsurgical repair of root perforations with MTA
+    measure_type: SUCCESS_RATE
+    value: '80.9'
+    unit: '%'
+    population: Clinical studies of repaired root perforations published 1950 to mid-2014 (17 in the review, 12 in the meta-analysis)
+    comparator: All nonsurgical perforation repairs (72.5%); the difference was not statistically significant
+    description: 95% CI 67.1 to 89.8.
+    evidence:
+      - reference: PMID:26364002
+        reference_title: 'Treatment Outcome of Repaired Root Perforation: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: An overall pooled success rate of 72.5% (confidence interval, 61.9%-81.0%) was estimated for nonsurgical repair of root perforations. The use of mineral trioxide aggregate appeared to enhance the success rate to 80.9% (confidence interval, 67.1%-89.8%), but the difference was not statistically significant.
+        explanation: Pooled success.
+      - reference: PMID:26364002
+        reference_title: 'Treatment Outcome of Repaired Root Perforation: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Clinical studies published from 1950 to mid-2014 that evaluated the outcome of repaired root perforations were identified.
+        explanation: Population.
+      - reference: PMID:26364002
+        reference_title: 'Treatment Outcome of Repaired Root Perforation: A Systematic Review and Meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Seventeen studies were included for systematic review and 12 suitable for meta-analysis.
+        explanation: Studies.
 adverse_effects:
   - name: Tooth discoloration
     effect_category: ESTHETIC
-    description: Potential for discoloration, attributed largely to the bismuth oxide radiopacifier in the original formulation.
+    description: Discoloration is a known drawback. In vitro, teeth filled with white MTA Angelus turned grayish with dentin staining, and bismuth oxide changed color in contact with collagen; white MTA and bismuth oxide turned dark brown in contact with sodium hypochlorite, and the authors advise avoiding that contact. They suggest replacing bismuth oxide with another radiopacifier.
     evidence:
       - reference: PMID:20171353
         reference_title: 'Mineral trioxide aggregate: a comprehensive literature review--Part III: Clinical applications, drawbacks, and mechanism of action.'
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: MTA has some known drawbacks such as a long setting time, high cost, and potential of discoloration.
         explanation: Discoloration named among the drawbacks.
+      - reference: PMID:25069940
+        reference_title: Assessment of color stability of white mineral trioxide aggregate angelus and bismuth oxide in contact with tooth structure.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The teeth filled with white MTA Angelus demonstrated a grayish discoloration with evident dentin staining. Bismuth oxide exhibited a color change when in contact with collagen.
+        explanation: Bovine teeth.
+      - reference: PMID:25069940
+        reference_title: Assessment of color stability of white mineral trioxide aggregate angelus and bismuth oxide in contact with tooth structure.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The use of an alternative radiopacifier to replace bismuth in white MTA is indicated.
+        explanation: The authors' recommendation.
+      - reference: PMID:24565667
+        reference_title: Color stability of white mineral trioxide aggregate in contact with hypochlorite solution.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Immersion of white MTA and bismuth oxide in sodium hypochlorite resulted in the formation of a dark brown discoloration.
+        explanation: Contact with hypochlorite.
+      - reference: PMID:24565667
+        reference_title: Color stability of white mineral trioxide aggregate in contact with hypochlorite solution.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Contact of white MTA and other bismuth-containing materials with sodium hypochlorite solution should be avoided.
+        explanation: The authors' recommendation.
 regulatory_status:
   - agency: FDA
-    status: UNKNOWN
-    notes: MTA products have been cleared through 510(k) under endodontic regulations (root canal filling resin, 872.3820, and related product codes) rather than a material-specific regulation. The specific regulation and product codes for representative products have not yet been verified against the FDA database, so no class is recorded here.
-standards:
-  - identifier: ISO 6876
-    title: Dentistry - Root canal sealing materials
-    organization: ISO
+    status: CLEARED
+    regulation_number: '872.3820'
+    regulation_title: Root canal filling resin
+    device_class: CLASS_II
+    product_codes:
+      - KIF
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: A root canal filling resin is a device composed of material, such as methylmethacrylate, intended for use during endodontic therapy to fill the root canal of a tooth.
+    approved_uses:
+      - name: Filling the root canal during endodontic therapy
+        use_context: ENDODONTIC
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3820
+    notes: MTA is not a resin, but openFDA lists MTA 510(k)s under product code KIF of this regulation, among them the earliest openFDA lists under the name MTA, MINERAL TRIOXIDE AGGREGATE (MTA) (K964174, Tulsa Dental Products, 1997), MTA ANGELUS (K112046, 2012) and PROROOT MTA WHITE, PROROOT MTA GRAY (K142178, 2015). The regulation is class II when no chloroform is an ingredient and class III otherwise; MTA contains none, so class II is recorded.
+    evidence:
+      - reference: CFR:872.3820
+        reference_title: 21 CFR 872.3820 Root canal filling resin
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (a) Identification. A root canal filling resin is a device composed of material, such as methylmethacrylate, intended for use during endodontic therapy to fill the root canal of a tooth.
+        explanation: Identification paragraph, quoted in full; the text recorded in identification.
+      - reference: CFR:872.3820
+        reference_title: 21 CFR 872.3820 Root canal filling resin
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (1) Class II if chloroform is not used as an ingredient in the device.
+        explanation: Classification.
+      - reference: FDA_PRODUCT_CODE:KIF
+        reference_title: Resin, Root Canal Filling
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: KIF Device name: Resin, Root Canal Filling Device class: 2 Regulation number: 872.3820 Submission type: 1'
+        explanation: Device name, class and regulation of product code KIF. Submission type 1 is 510(k). Read 2026-12-21 through openFDA.
+      - reference: FDA_PMN:K964174
+        reference_title: MINERAL TRIOXIDE AGGREGATE (MTA)
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Device name: MINERAL TRIOXIDE AGGREGATE (MTA) Applicant: Tulsa Dental Products, Ltd. Product code: KIF Regulation number: 872.3820 Decision date: 1997-02-10 Decision: Substantially Equivalent'
+        explanation: The earliest 510(k) openFDA lists under the name MTA, cleared under KIF.
+products:
+  - name: ProRoot MTA
+    manufacturer: Dentsply
+    description: MTA whose phase composition was measured by X-ray diffraction (PMID:19482189) and which contains bismuth oxide (PMID:35633889). Dentsply is the applicant on its 510(k) in openFDA. No 510(k) is attached, as the one found is named for the white and gray variants (K142178, PROROOT MTA WHITE, PROROOT MTA GRAY).
+  - name: MTA Angelus
+    manufacturer: Angelus Industria DE Productos Odontologicos
+    description: MTA containing bismuth oxide (PMID:35633889); its white form turned tooth structure grayish in vitro (PMID:25069940). Cleared under K112046 (2012); the manufacturer is the applicant as openFDA spells it.
+    submissions:
+      - agency: FDA
+        submission_number: K112046
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2012-01-06'
+        product_code: KIF
+        regulation_number: '872.3820'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K112046
+        evidence:
+          - reference: FDA_PMN:K112046
+            reference_title: 'MTA ANGELUS'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K112046 Device name: MTA ANGELUS Applicant: Angelus Industria DE Productos Odontologicos Product code: KIF Regulation number: 872.3820 Decision date: 2012-01-06 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+  - name: Medcem MTA
+    description: Hydraulic silicate cement of Portland cement and zirconium oxide, studied for its released substances (DOI:10.1016/j.dental.2026.07.021). No manufacturer is recorded here, and openFDA has no 510(k) under this name.
+discussions:
+  - discussion_id: mineral-trioxide-aggregate-standard
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: The converted source listed ISO 6876 (root canal sealing materials). It was removed on 2026-12-21, because it was never checked and MTA's main uses (root-end filling, perforation repair, pulp capping, apical barriers) are not root canal sealing. Find the standard, if any, that covers MTA or hydraulic calcium silicate cements for these uses, and record it with a quote from the standard.
+  - discussion_id: mineral-trioxide-aggregate-medcem-scope
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: Medcem MTA, which DOI:10.1016/j.dental.2026.07.021 classes as a hydraulic silicate cement of Portland cement and zirconium oxide, has no bismuth oxide, the radiopacifier this record's description and composition name for MTA. Decide whether its leachables row and product entry belong here or on a broader calcium silicate cement record, and move them if so.
 parents:
   - OHD:0000000
+notes: Composition percentages are for one product, ProRoot MTA, and are not class ranges. The Medcem MTA row in properties is for a product with zirconium oxide, not bismuth oxide, as its radiopacifier. All clinical values are from PubMed abstracts.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -213,4 +838,99 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: the leachables description no longer contrasts Medcem MTA with all resin-containing liners, since TheraCal LC also released no HEMA; it now states which liners released which substances, as the quotes do."
-updated_date: '2026-12-18'
+  - timestamp: '2026-12-21T20:45:28+00:00'
+    curator: claude-code
+    llm_assisted: false
+    action: EDIT
+    description: Filled reference_title from references_cache/ with `just fill-titles`.
+  - timestamp: '2026-12-21T20:45:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten with description_evidence; composition quoted (PMID:20351970, PMID:19482189, PMID:35633889) with tricalcium aluminate and water added; uses quoted; setting time, setting reaction, pH, compressive strength and antibacterial rows added; clinical performance added (pulp capping PMID:33222178, PMID:30514444, PMID:25990198; primary pulpotomy PMID:38129755, PMID:36580161; apical plug PMID:28822564; perforation repair PMID:26364002); discoloration quoted (PMID:25069940, PMID:24565667); regulatory status set from UNKNOWN to CLEARED under 872.3820, KIF, with CFR and openFDA quotes; products ProRoot MTA, MTA Angelus (K112046) and Medcem MTA added; unchecked ISO 6876 removed with an OPEN_QUESTION; status PROPOSED."
+  - timestamp: '2026-12-21T21:35:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Removed the synonym calcium silicate cement, which names the broader class MTA belongs to, not MTA itself."
+  - timestamp: '2026-12-21T21:35:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Bismuth oxide no longer called the cause of discoloration; it now says what the in vitro studies found, a color change in contact with collagen and with sodium hypochlorite."
+  - timestamp: '2026-12-21T21:35:42+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "PMID:20171353, a narrative literature review (Part III), retyped from SYSTEMATIC_REVIEW to OTHER on every evidence item."
+  - timestamp: '2026-12-21T21:37:04+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Split the pooled pulp-capping row into one row per meta-analysis: PMID:30514444 with OR 2.72 against calcium hydroxide and the quoted no-difference result against tricalcium silicate cements (OR 1.18); PMID:25990198 with its quoted odds ratios (2.26 in randomized, 2.88 in nonrandomized trials) and population."
+  - timestamp: '2026-12-21T21:37:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Moved the PMID:36580161 network meta-analysis finding out of the primary pulpotomy success row, whose population names only PMID:38129755, into its own ranking row with quoted comparators; dropped zinc oxide eugenol alone (65%) from that row's comparator, as the source does not compare it with MTA."
+  - timestamp: '2026-12-21T21:37:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Split the vital pulp therapy use, which was bound only to pulp capping (OHD:0000286), into a pulp capping row and a pulpotomy row. The pulpotomy row is left without a procedure term: just search-term OHD l~pulpotomy finds only CDT billing codes, no OHD procedure."
+  - timestamp: '2026-12-21T21:38:16+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Kept resin-containing for TheraCal LC in the leachables description and added the signed Table 1 quote from DOI:10.1016/j.dental.2026.07.021 that it contains resin (Bis-GMA, PEGDMA)."
+  - timestamp: '2026-12-21T21:38:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "K964174 is now called the earliest 510(k) openFDA lists under the name MTA, not the first MTA 510(k), in the regulatory notes and its evidence explanation."
+  - timestamp: '2026-12-21T21:38:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added an OPEN_QUESTION discussion on whether Medcem MTA, which uses zirconium oxide rather than bismuth oxide, belongs on this record or on a broader calcium silicate cement record."
+  - timestamp: '2026-12-21T21:39:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added two composition rows: calcium sulfate (CHEBI:31346, verified with just search-term), 1.3% of ProRoot MTA per PMID:19482189 and part of hydration per PMID:20351970; tetracalcium alumino-ferrite, present in grey MTA only per PMID:20351970, left unbound as ChEBI has no term."
+  - timestamp: '2026-12-21T21:39:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Setting time description now says the calorimetry values are exotherm peak times, not an initial or final setting time."
+  - timestamp: '2026-12-21T21:52:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description: pulp-capping comparison with calcium hydroxide now names the time points (1 year, 2 to 3 years) at which the pooled difference was significant."
+  - timestamp: '2026-12-21T21:53:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "pH and compressive strength: removed the word values high and low; the descriptions carry them."
+  - timestamp: '2026-12-21T21:53:35+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "description_evidence: added the K964174 quote, which names MTA under KIF and 872.3820."
+updated_date: '2026-12-21'

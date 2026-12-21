@@ -1,13 +1,73 @@
 id: OHD:0000156
 name: Predominantly base metal
-description: A metal dental restoration material that is composed of group of cast metals that rely on Chromium for corrosion resistance.
+description: 'Predominantly base metal alloys are one of the three groups of dental casting alloys in the ADA classification, with high noble and noble alloys. The FDA identifies a base metal alloy as a device composed primarily of base metals, such as nickel, chromium or cobalt, for cast or porcelain-fused-to-metal crown and bridge restorations. One 1991 review describes base metal alloys as made principally of nickel, chromium and beryllium, and as widely used for their lower cost and higher mechanical properties. Cobalt-chromium alloys are classed as predominantly base metal alloys. They are used for removable partial denture frameworks, porcelain-fused-to-metal substructures and implant frameworks, and in many countries are replacing nickel-chromium alloys because of concern about nickel toxicity. Besides casting, cobalt-chromium alloys are milled, laser melted and presintered milled. Predominantly base alloys dominate the market for removable partial denture frameworks because the metal is cheap and easy to cast, and has a high yield strength and modulus of elasticity. In one comparison, base metal alloys cast more completely than noble alloys. Nickel and cobalt have a relatively high potential to cause allergy, and patients with predominantly base metal appliances had higher salivary nickel.'
+description_evidence:
+  - reference: PMID:26393194
+    reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: According to ADA system casting alloys were divided into three groups (wt%); high noble, Noble and predominantly base metal alloys.
+    explanation: The ADA classification of casting alloys, stated as background.
+  - reference: CFR:872.3710
+    reference_title: 21 CFR 872.3710 Base metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: FDA identification of the device type.
+  - reference: PMID:1777669
+    reference_title: Noble alloys in dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Base metal alloys, principally made of nickel, chromium, and beryllium have gained widespread usage, especially in the United States, due to their lower cost and higher mechanical properties.
+    explanation: Composition and the reasons for use, from a 1991 narrative review.
+  - reference: PMID:24843400
+    reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Cobalt-Chromium (Co-Cr) alloys are classified as predominantly base-metal alloys and are widely known for their biomedical applications in the orthopedic and dental fields. In dentistry, Co-Cr alloys are commonly used for the fabrication of metallic frameworks of removable partial dentures and recently have been used as metallic substructures for the fabrication of porcelain-fused-to-metal restorations and implant frameworks.
+    explanation: Co-Cr as a predominantly base metal alloy, and its uses.
+  - reference: PMID:24843400
+    reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Additionally, among base-metal alloys, Co-Cr alloys are used more frequently in many countries to replace Nickel-Chromium (Ni-Cr) alloys. This is mainly due to the increased concern regarding the toxic effects of Ni on the human body when alloys containing Ni are exposed to the oral cavity.
+    explanation: Co-Cr replacing Ni-Cr.
+  - reference: PMID:37355405
+    reference_title: 'Cobalt chromium alloys in fixed prosthodontics: Investigations of mechanical properties and microstructure.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Traditional manufacturing techniques of Co-Cr alloys such as casting have been replaced with newer fabrication techniques, such as milling, laser melting, and presintered milling.
+    explanation: Manufacturing routes, for Co-Cr alloys; the basis of MILLING and ADDITIVE_MANUFACTURING.
+  - reference: PMID:9516269
+    reference_title: Metals used to fabricate removable partial denture frameworks.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Although all of the materials discussed produce a clinically acceptable removable partial denture framework, the predominantly base alloys dominate the market because of the low cost of the metal, case of casting, high yield strength and modulus of elasticity.
+    explanation: Reasons for use in removable partial dentures. "case of casting" is the abstract's typo for ease of casting.
+  - reference: PMID:8642521
+    reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The base metal alloys generally cast more completely than the noble alloys
+    explanation: Castability of 17 porcelain-fused-to-metal alloys.
+  - reference: PMID:10668036
+    reference_title: 'Biocompatibility of dental casting alloys: a review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Several elements such as nickel and cobalt have relatively high potential to cause allergy, but the true risk of using alloys containing these elements remains undefined.
+    explanation: Allergy potential.
+  - reference: PMID:21489358
+    reference_title: Salivary concentrations of nickel and chromium in patients with burning mouth syndrome.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Results showed a higher Ni concentration in patients with metal restorations, especially wearers of predominantly base metal appliances.
+    explanation: Salivary nickel.
 record_term:
   id: OHD:0000156
   label: predominantly base metal dental restoration material
 category: METAL
 synonyms:
   - base metal alloy
-  - non-precious alloy
 setting_mechanisms:
   - CASTING
   - MILLING
@@ -20,7 +80,20 @@ composition:
       term:
         id: CHEBI:28073
         label: chromium atom
-    description: Provides corrosion resistance through a passive oxide layer.
+    description: A main base metal. In cobalt-chromium alloys it forms a protective Cr2O3 passive film, which acid destabilizes in vitro.
+    evidence:
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Chromium is named as a main base metal.
+      - reference: PMID:42072200
+        reference_title: 'Corrosion Behavior and Ion Release of Co-Cr Dental Alloys Fabricated by Casting, CAD/CAM, SLM and DMLS: Influence of Manufacturing Route and Microstructure.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Among the analyzed elements, only chromium showed a statistically significant difference between media (p < 0.05), with an approximately 25-fold-higher release in acidic conditions compared with the fluoride medium, confirming the predominant role of proton-induced destabilization of the protective Cr2O3 passive film.
+        explanation: The Cr2O3 passive film of Co-Cr alloys and its destabilization in acid.
   - name: Nickel
     role: ALLOYING_ELEMENT
     chemical:
@@ -28,7 +101,26 @@ composition:
       term:
         id: CHEBI:28112
         label: nickel atom
-    description: Base of nickel-chromium alloys; the main sensitizer in the class.
+    description: A main base metal. Nickel has a relatively high potential to cause allergy, and concern about its toxicity is shifting use from nickel-chromium to cobalt-chromium alloys.
+    evidence:
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Nickel is named as a main base metal.
+      - reference: PMID:10668036
+        reference_title: 'Biocompatibility of dental casting alloys: a review.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Several elements such as nickel and cobalt have relatively high potential to cause allergy, but the true risk of using alloys containing these elements remains undefined.
+        explanation: Allergy potential.
+      - reference: PMID:24843400
+        reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Additionally, among base-metal alloys, Co-Cr alloys are used more frequently in many countries to replace Nickel-Chromium (Ni-Cr) alloys. This is mainly due to the increased concern regarding the toxic effects of Ni on the human body when alloys containing Ni are exposed to the oral cavity.
+        explanation: The shift away from nickel.
   - name: Cobalt
     role: ALLOYING_ELEMENT
     chemical:
@@ -36,7 +128,53 @@ composition:
       term:
         id: CHEBI:27638
         label: cobalt atom
-    description: Base of cobalt-chromium alloys.
+    description: A main base metal, and the base of cobalt-chromium alloys.
+    evidence:
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Cobalt is named as a main base metal.
+      - reference: PMID:24843400
+        reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Cobalt-Chromium (Co-Cr) alloys are classified as predominantly base-metal alloys
+        explanation: Co-Cr alloys belong to the class.
+  - name: Beryllium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: beryllium
+      term:
+        id: CHEBI:30501
+        label: beryllium atom
+    description: Present in some alloys, such as nickel-chromium-beryllium alloys. In one study of 17 porcelain-fused-to-metal alloys, beryllium was an important factor for castability among base metal alloys, and nickel-chromium-beryllium alloys bonded better to porcelain than nickel-chromium alloys without it. It is a known carcinogen in some chemical forms.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Base metal alloys, principally made of nickel, chromium, and beryllium have gained widespread usage, especially in the United States, due to their lower cost and higher mechanical properties.
+        explanation: Beryllium named as a principal element, in 1991.
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The base metal alloys generally cast more completely than the noble alloys, with the presence of beryllium as an important factor for greater castability among the base metal alloys.
+        explanation: Castability.
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Porcelain bond testing revealed that nickel-chromium-beryllium alloys produced significantly better porcelain-metal bonds than nickel-chromium alloys without beryllium.
+        explanation: Porcelain bonding.
+      - reference: PMID:10668036
+        reference_title: 'Biocompatibility of dental casting alloys: a review.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Several elements in casting alloys are known mutagens, and a few such as beryllium and cadmium are known carcinogens in different chemical forms.
+        explanation: Carcinogen in some chemical forms.
 clinical_uses:
   - name: Cast crown and bridge restorations
     use_context: INDIRECT_RESTORATION
@@ -45,6 +183,13 @@ clinical_uses:
       term:
         id: OHD:0000162
         label: predominantly base metal crown restoration procedure
+    evidence:
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Cast crown and bridge restorations.
   - name: Porcelain-fused-to-metal frameworks
     use_context: INDIRECT_RESTORATION
     procedure:
@@ -52,34 +197,200 @@ clinical_uses:
       term:
         id: OHD:0000161
         label: porcelain fused to predominantly base metal crown restoration procedure
+    evidence:
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Porcelain-fused-to-metal crown and bridge restorations.
+      - reference: PMID:24843400
+        reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In dentistry, Co-Cr alloys are commonly used for the fabrication of metallic frameworks of removable partial dentures and recently have been used as metallic substructures for the fabrication of porcelain-fused-to-metal restorations and implant frameworks.
+        explanation: Co-Cr substructures for porcelain-fused-to-metal restorations.
   - name: Removable partial denture frameworks
     use_context: PROSTHODONTIC
+    evidence:
+      - reference: PMID:24843400
+        reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In dentistry, Co-Cr alloys are commonly used for the fabrication of metallic frameworks of removable partial dentures and recently have been used as metallic substructures for the fabrication of porcelain-fused-to-metal restorations and implant frameworks.
+        explanation: Co-Cr frameworks of removable partial dentures.
+      - reference: PMID:9516269
+        reference_title: Metals used to fabricate removable partial denture frameworks.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Although all of the materials discussed produce a clinically acceptable removable partial denture framework, the predominantly base alloys dominate the market because of the low cost of the metal, case of casting, high yield strength and modulus of elasticity.
+        explanation: Predominantly base alloys dominate this use.
+  - name: Implant frameworks
+    use_context: PROSTHODONTIC
+    evidence:
+      - reference: PMID:24843400
+        reference_title: 'Physico-mechanical properties and prosthodontic applications of Co-Cr dental alloys: a review of the literature.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: In dentistry, Co-Cr alloys are commonly used for the fabrication of metallic frameworks of removable partial dentures and recently have been used as metallic substructures for the fabrication of porcelain-fused-to-metal restorations and implant frameworks.
+        explanation: Co-Cr implant frameworks.
+properties:
+  - name: Castability compared with noble alloys
+    property_type: OTHER
+    test_method: Castability, among 17 porcelain-fused-to-metal alloys of various types
+    conditions: In vitro
+    description: Base metal alloys generally cast more completely than noble alloys, and beryllium was an important factor for greater castability among the base metal alloys.
+    evidence:
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The base metal alloys generally cast more completely than the noble alloys, with the presence of beryllium as an important factor for greater castability among the base metal alloys.
+        explanation: Comparison across alloy types.
+  - name: Porcelain bond strength, nickel-chromium with and without beryllium
+    property_type: BOND_STRENGTH
+    conditions: In vitro; porcelain-fused-to-metal alloys
+    description: Nickel-chromium-beryllium alloys bonded to porcelain significantly better than nickel-chromium alloys without beryllium.
+    evidence:
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Porcelain bond testing revealed that nickel-chromium-beryllium alloys produced significantly better porcelain-metal bonds than nickel-chromium alloys without beryllium.
+        explanation: Effect of beryllium.
+  - name: Porcelain bond strength of nickel-chromium alloy, by airborne-particle abrasion
+    property_type: BOND_STRENGTH
+    test_method: Compressive load at the metal-porcelain junction, 0.5 mm/min, on a universal testing machine (reported as shear bond strength)
+    conditions: In vitro; 40 induction-cast nickel-chromium specimens with 1 mm feldspathic porcelain, sandblasted with 50, 110 or 250 µm Al2O3, one group oxidized and re-blasted
+    description: Bond strength rose with abrasive particle size.
+    evidence:
+      - reference: PMID:26929487
+        reference_title: 'A comparative evaluation of bond strength of feldspathic porcelain to nickel-chromium alloy, when subjected to various surface treatments: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose was to evaluate the effect of various surface treatments and sandblasting with different particle size on the bond strength of feldspathic porcelain with predominantly base metal alloys, using a universal testing machine.
+        explanation: The study calls nickel-chromium a predominantly base metal alloy.
+      - reference: PMID:26929487
+        reference_title: 'A comparative evaluation of bond strength of feldspathic porcelain to nickel-chromium alloy, when subjected to various surface treatments: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Totally, 40 specimen of nickel-chromium alloy were prepared in an induction casting machine.
+        explanation: Specimens.
+      - reference: PMID:26929487
+        reference_title: 'A comparative evaluation of bond strength of feldspathic porcelain to nickel-chromium alloy, when subjected to various surface treatments: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: a cross head speed of 0.5 mm/min was used to apply a compressive force at the junction of metal and feldspathic porcelain.
+        explanation: Test method; the results are reported as shear bond strength.
+      - reference: PMID:26929487
+        reference_title: 'A comparative evaluation of bond strength of feldspathic porcelain to nickel-chromium alloy, when subjected to various surface treatments: An in vitro study.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Different particle size and surface treatment have an important role on the bond strength of ceramic-metal interface. Greater particle size demonstrated higher bond strength.
+        explanation: Conclusion.
+  - name: Tensile strength of recast nickel-chromium alloy
+    property_type: TENSILE_STRENGTH
+    test_method: Tensile test on a universal testing machine
+    conditions: In vitro; 100 specimens of new and 100 of recast nickel-chromium alloy
+    description: Tensile strength of recast alloy did not differ significantly from new alloy.
+    evidence:
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Tensile strength of new alloy showed no statistically significant difference (p-value>0.05) from recast alloy
+        explanation: Result.
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: divided into two groups- 100 specimens of new alloy and 100 specimens of recast alloys, which were tested for tensile strength on universal testing machine and surface roughness on surface roughness tester.
+        explanation: Specimens and test methods.
+  - name: Surface roughness of recast nickel-chromium alloy
+    property_type: OTHER
+    test_method: Surface roughness tester
+    conditions: In vitro; 100 specimens of new and 100 of recast nickel-chromium alloy
+    description: Surface roughness differed significantly between new and recast alloy, and the authors conclude that recasting raises it markedly.
+    evidence:
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: new alloy had statistically significant surface roughness (Maximum and Average surface roughness) difference (p-value<0.01) as compared to recast alloy.
+        explanation: Result.
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Within the limitations of the study it is concluded that the tensile strength will not be affected by recasting of nickel-chromium alloy whereas surface roughness increases markedly.
+        explanation: Conclusion.
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: divided into two groups- 100 specimens of new alloy and 100 specimens of recast alloys, which were tested for tensile strength on universal testing machine and surface roughness on surface roughness tester.
+        explanation: Specimens and test methods.
+  - name: Ion release of cobalt-chromium alloys under the ISO 22674 corrosion test
+    property_type: CORROSION_RESISTANCE
+    test_method: Static immersion test of ISO 22674:2016 and an experimental dynamic test, in lactic acid solution at pH 2.3
+    conditions: In vitro; two Co-Cr alloys (Wirobond 280 and d.Sign 30), tested with one Pd-Ag alloy
+    description: Released elements were low against the ISO 22674 threshold in both tests, and dynamic loading did not increase release.
+    evidence:
+      - reference: PMID:32490402
+        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: One Pd-Ag alloy (Aurolite 2B) and two Co-Cr alloys (Wirobond 280 and d.Sign 30) were investigated.
+        explanation: The alloys tested.
+      - reference: PMID:32490402
+        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Two different corrosion immersion tests were used: a standardized static test (ISO 22674: 2016) and an experimental dynamic test. Both tests involved immersion of the specimens in a lactic acidic solution (pH = 2.3).'
+        explanation: Test methods.
+      - reference: PMID:32490402
+        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: According to the threshold defined in ISO 22674, only low concentrations of released elements were observed for both corrosion tests. No increase in metal ion release from the dynamic test compared with the static test was observed.
+        explanation: Results, for all three alloys together.
 adverse_effects:
   - name: Nickel and cobalt hypersensitivity
     effect_category: ALLERGIC_OR_HYPERSENSITIVITY
-    effect_term:
-      preferred_term: allergic contact reaction
-      term:
-        id: MONDO:0006525
-        label: allergic contact dermatitis
-    description: Nickel and cobalt have relatively high potential to cause allergy; the true risk from alloys containing them remains undefined.
+    description: Nickel and cobalt have relatively high potential to cause allergy; the true risk from alloys containing them remains undefined, and the review advises avoiding such alloys where possible.
     evidence:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
         evidence_source: OTHER
-        snippet: Several elements such as nickel and cobalt have relatively high potential to cause allergy, but the true risk of using alloys containing these elements remains undefined.
+        snippet: Several elements such as nickel and cobalt have relatively high potential to cause allergy, but the true risk of using alloys containing these elements remains undefined. Prudence dictates that alloys containing these elements be avoided if possible.
         explanation: Names nickel and cobalt as the sensitizers.
   - name: Beryllium and cadmium content in some alloys
     effect_category: TOXICITY
-    description: Known carcinogens in some chemical forms; carcinogenic effects from dental alloys have not been demonstrated but prudence argues for avoiding them.
+    description: Beryllium and cadmium are known carcinogens in some chemical forms. Carcinogenic effects from dental casting alloys have not been demonstrated, but the review advises avoiding alloys that contain them.
     evidence:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
         supports: SUPPORT
         evidence_source: OTHER
-        snippet: Several elements in casting alloys are known mutagens, and a few such as beryllium and cadmium are known carcinogens in different chemical forms.
+        snippet: Several elements in casting alloys are known mutagens, and a few such as beryllium and cadmium are known carcinogens in different chemical forms. Despite these facts, carcinogenic effects from dental casting alloys have not been demonstrated. Prudent practitioners should avoid alloys containing these known carcinogens.
         explanation: Identifies beryllium and cadmium.
+  - name: Nickel in saliva
+    effect_category: OTHER
+    description: In 85 patients with and without metal dental appliances, salivary nickel was higher in those with metal restorations, especially predominantly base metal appliances; salivary chromium did not differ. Neither was correlated with burning mouth syndrome.
+    evidence:
+      - reference: PMID:21489358
+        reference_title: Salivary concentrations of nickel and chromium in patients with burning mouth syndrome.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Results showed a higher Ni concentration in patients with metal restorations, especially wearers of predominantly base metal appliances. The concentration of Cr showed no difference between patient groups. Although burning mouth syndrome was more frequent in the group with dental casting alloys, there was no correlation between higher Ni and Cr concentrations and burning mouth syndrome.
+        explanation: Results.
+      - reference: PMID:21489358
+        reference_title: Salivary concentrations of nickel and chromium in patients with burning mouth syndrome.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The aim of this study was to measure metal content of nickel (Ni) and chromium (Cr) in whole saliva of 85 patients with and without metal dental appliances.
+        explanation: Population.
 regulatory_status:
   - agency: FDA
     status: EXEMPT
@@ -104,6 +415,18 @@ regulatory_status:
         reference_title: 21 CFR 872.3710 Base metal alloy
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
+        snippet: A base metal alloy is a device composed primarily of base metals, such as nickel, chromium, or cobalt, that is intended for use in fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Identification and approved uses.
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Classification. Class II (special controls). The special control for this device is FDA''s “Class II Special Controls Guidance Document: Dental Base Metal Alloys.”'
+        explanation: Class II and its special control.
+      - reference: CFR:872.3710
+        reference_title: 21 CFR 872.3710 Base metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
         snippet: The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to the limitations in § 872.9.
         explanation: Class II with special controls, 510(k)-exempt.
       - reference: FDA_PRODUCT_CODE:EJH
@@ -116,10 +439,11 @@ standards:
   - identifier: ISO 22674
     title: Dentistry - Metallic materials for fixed and removable restorations and appliances
     organization: ISO
+notes: 'A class record. Cobalt-chromium metal and nickel-chromium metal are subtypes with their own records, and their brands (such as the Co-Cr alloys Wirobond 280 and d.Sign 30 named in a property here) are listed there, so no products are listed on this record. OHD defines the class by reliance on chromium for corrosion resistance; the quote here for chromium''s passive film is from a Co-Cr study. Several sources here describe one subtype (Co-Cr or Ni-Cr) and say so in their entries. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402 applies its corrosion test to two Co-Cr alloys.'
 parents:
   - OHD:0000048
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -151,4 +475,94 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description from sources and added description_evidence (PMID:26393194, CFR:872.3710, PMID:1777669, PMID:24843400, PMID:37355405, PMID:9516269, PMID:8642521, PMID:10668036, PMID:21489358)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Composition: quoted nickel, chromium and cobalt from CFR:872.3710 and the sources; replaced unsourced descriptions; chromium passive film from PMID:42072200; added beryllium (CHEBI:30501) from PMID:1777669, PMID:8642521 and PMID:10668036."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Clinical uses: quoted CFR:872.3710, PMID:24843400 and PMID:9516269; added implant frameworks (PMID:24843400)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Properties: added castability and beryllium porcelain bonding (PMID:8642521), porcelain bond by abrasive particle size (PMID:26929487), tensile strength and surface roughness after recasting (PMID:26393194), and Co-Cr ion release under the ISO 22674 test (PMID:32490402)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Adverse effects: extended the nickel and cobalt and the beryllium and cadmium quotes to cover their descriptions (PMID:10668036); added salivary nickel (PMID:21489358)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory: quoted the identification and the special-control sentence of CFR:872.3710."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added notes (class record, no products: brands go on the Co-Cr and Ni-Cr records); status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:09:40+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes: the Co-Cr and Ni-Cr brands are now listed on their child records."
+  - timestamp: '2026-12-21T21:35:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Co-Cr ISO 22674 ion release row: dropped the Zn(II)/Co(II) cytotoxicity claim and trimmed its quote (PMID:32490402), since cytotoxicity is not a corrosion property. Review of #135."
+  - timestamp: '2026-12-21T21:36:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Co-Cr ISO 22674 ion release row: quoted the static and dynamic immersion tests (PMID:32490402) behind test_method. Review of #135."
+  - timestamp: '2026-12-21T21:36:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ni-Cr porcelain bond row: quoted the specimens and the loading (PMID:26929487); test_method now says compressive load, reported as shear bond strength. Review of #135."
+  - timestamp: '2026-12-21T21:36:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Recast Ni-Cr tensile strength and surface roughness rows: quoted the specimen groups and test machines (PMID:26393194) behind test_method and conditions. Review of #135."
+  - timestamp: '2026-12-21T21:38:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Nickel and cobalt hypersensitivity: removed effect_term MONDO:0006525 (allergic contact dermatitis); PMID:10668036 states only a potential to cause allergy, not diagnosed contact dermatitis. Review of #135."
+  - timestamp: '2026-12-21T21:38:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Beryllium composition: the castability and porcelain-bond claims are now attributed to the one study of 17 porcelain-fused-to-metal alloys (PMID:8642521) instead of stated as general effects. Review of #135."
+  - timestamp: '2026-12-21T21:38:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Synonyms: dropped 'non-precious alloy', which no cited source uses. Review of #135."
+updated_date: '2026-12-21'

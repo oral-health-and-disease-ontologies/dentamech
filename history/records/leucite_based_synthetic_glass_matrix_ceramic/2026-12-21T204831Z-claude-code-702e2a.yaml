@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: leucite_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/leucite_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-21T204831Z-claude-code-702e2a
+  timestamp: '2026-12-21T20:48:31Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Added Esthetic Empress, Cergo and Performance Plus products
+  details: Brands named in PMID:25489158, which this record and ceramic already cite; openFDA has no 510(k)
+    under these names.

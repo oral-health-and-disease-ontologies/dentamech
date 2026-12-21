@@ -1,0 +1,37 @@
+history_version: 1
+target:
+  kind: record
+  slug: mineral_trioxide_aggregate_cement
+  path: kb/materials/mineral_trioxide_aggregate_cement.yaml
+session:
+  id: 2026-12-21T204625Z-claude-code-160196
+  timestamp: '2026-12-21T20:46:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  sections:
+  - description
+  - composition
+  - properties
+  - clinical_uses
+  - clinical_performance
+  - adverse_effects
+  - regulatory_status
+  - standards
+  - products
+  - discussions
+  summary: Curated Mineral trioxide aggregate cement from DRAFT to PROPOSED
+  details: 'Checked the id: OHD spells it OHD:00001025 (search-term returns that id with this label),
+    so it was left. Rewrote the description with description_evidence. Quoted composition (PMID:20351970,
+    PMID:19482189, PMID:35633889), uses, setting time and setting chemistry (PMID:25218527, PMID:23429542,
+    PMID:20003930). Added clinical performance for pulp capping, primary pulpotomy, apical plug and perforation
+    repair, and quoted discoloration (PMID:25069940, PMID:24565667). Set regulatory status from UNKNOWN
+    to CLEARED under 872.3820, product code KIF, from CFR and openFDA (K964174). Added products ProRoot
+    MTA, MTA Angelus (K112046) and Medcem MTA. Removed the unchecked ISO 6876 and opened an OPEN_QUESTION
+    for the right standard. The primary-molar perforation review PMID:36865717 could not be fetched and
+    is not cited.'

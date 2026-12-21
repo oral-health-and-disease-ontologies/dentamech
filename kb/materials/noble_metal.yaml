@@ -1,6 +1,37 @@
 id: OHD:0000146
 name: Noble metal
-description: A metal dental restoration material that is composed of a metallic alloy that contains 25% or more (by weight) of noble metal elements.
+description: 'Noble dental casting alloys, in the broad sense that includes high-noble alloys, are alloys of gold, palladium and silver (which is not itself a noble metal), with smaller amounts of iridium, ruthenium and platinum. Most are used as a backing for fired porcelain; the rest are used as inlays, onlays and unveneered crowns. The FDA identifies a noble metal alloy as a device composed primarily of noble metals, for cast or porcelain-fused-to-metal crown and bridge restorations. Adding 25% palladium by weight to a cobalt-chromium or nickel-chromium base metal alloy raises it to the noble class. In vitro, noble and silver-based alloys released more elements than a high-noble alloy, and the alloys'' cytotoxicity was attributed mainly to silver and copper. Base metal alloys generally cast more completely than noble alloys.'
+description_evidence:
+  - reference: PMID:1777669
+    reference_title: Noble alloys in dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum. The majority are used as a backing for ceramic baking, with the rest used as inlays, onlays, and unveneered crowns.
+    explanation: Composition and uses, from a 1991 narrative review.
+  - reference: CFR:872.3060
+    reference_title: 21 CFR 872.3060 Noble metal alloy
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+    explanation: FDA identification of the device type.
+  - reference: PMID:21194586
+    reference_title: Corrosion of CoCr and NiCr dental alloys alloyed with palladium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: A new subclass of casting alloy composition involving the addition of palladium (25 wt%) to traditional base metal alloys, thereby raising their classification to that of a noble alloy, has been recently introduced.
+    explanation: The 25% palladium addition that moves a base metal alloy into the noble class; the base alloys in the study were CoCr and NiCr.
+  - reference: PMID:7710632
+    reference_title: Correlation between cytotoxicity and the elements released by dental casting alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The high-noble alloy released low levels of elements that did not increase after 6 hours, whereas the other alloys released higher levels of elements that increased over time. The cytotoxic effects of the alloys were attributed primarily to the release of silver and copper.
+    explanation: The other alloys were the noble and silver-based alloys tested.
+  - reference: PMID:8642521
+    reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The base metal alloys generally cast more completely than the noble alloys
+    explanation: Castability of 17 porcelain-fused-to-metal alloys.
 record_term:
   id: OHD:0000146
   label: noble metal dental restoration material
@@ -10,7 +41,6 @@ synonyms:
   - noble alloy
 setting_mechanisms:
   - CASTING
-  - MILLING
 composition:
   - name: Gold
     role: ALLOYING_ELEMENT
@@ -19,11 +49,34 @@ composition:
       term:
         id: CHEBI:29287
         label: gold atom
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Gold is one of the three main elements.
   - name: Palladium
     role: ALLOYING_ELEMENT
-    description: Palladium raises melting range and strength; silver-palladium alloys reach nobility through palladium.
-  - name: Platinum
-    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: palladium
+      term:
+        id: CHEBI:33363
+        label: palladium atom
+    description: One of the three main elements. Added at 25% by weight to cobalt-chromium or nickel-chromium base metal alloys, it raises them to the noble class.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Palladium is one of the three main elements.
+      - reference: PMID:21194586
+        reference_title: Corrosion of CoCr and NiCr dental alloys alloyed with palladium.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: A new subclass of casting alloy composition involving the addition of palladium (25 wt%) to traditional base metal alloys, thereby raising their classification to that of a noble alloy, has been recently introduced.
+        explanation: The palladium-alloyed CoCr and NiCr subclass.
   - name: Silver
     role: ALLOYING_ELEMENT
     chemical:
@@ -31,6 +84,65 @@ composition:
       term:
         id: CHEBI:30512
         label: silver atom
+    description: One of the three main elements, though not itself a noble metal. In one cytotoxicity study of high-noble, noble and silver-based alloys, released silver and copper accounted for most of the cytotoxicity.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Silver is a main element but not a noble metal.
+      - reference: PMID:7710632
+        reference_title: Correlation between cytotoxicity and the elements released by dental casting alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The cytotoxic effects of the alloys were attributed primarily to the release of silver and copper.
+        explanation: Silver release and cytotoxicity.
+  - name: Platinum
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: platinum
+      term:
+        id: CHEBI:33364
+        label: platinum atom
+    description: Present in smaller amounts, with iridium and ruthenium.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Platinum is a minor element.
+  - name: Iridium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: iridium
+      term:
+        id: CHEBI:49666
+        label: iridium atom
+    description: Present in smaller amounts, with platinum.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Iridium is a minor element.
+  - name: Ruthenium
+    role: ALLOYING_ELEMENT
+    chemical:
+      preferred_term: ruthenium
+      term:
+        id: CHEBI:30682
+        label: ruthenium atom
+    description: Present in smaller amounts, with platinum.
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Noble metals used for dental castings continue to consist of alloys of gold, palladium, and silver (not a noble metal), with smaller amounts of iridium, ruthenium, and platinum.
+        explanation: Ruthenium is a minor element.
 clinical_uses:
   - name: Cast crown and bridge restorations
     use_context: INDIRECT_RESTORATION
@@ -39,6 +151,19 @@ clinical_uses:
       term:
         id: OHD:0000142
         label: noble metal crown restoration procedure
+    evidence:
+      - reference: CFR:872.3060
+        reference_title: 21 CFR 872.3060 Noble metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Cast crown and bridge restorations.
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The majority are used as a backing for ceramic baking, with the rest used as inlays, onlays, and unveneered crowns.
+        explanation: Unveneered crowns.
   - name: Porcelain-fused-to-metal crown and bridge frameworks
     use_context: INDIRECT_RESTORATION
     procedure:
@@ -46,6 +171,19 @@ clinical_uses:
       term:
         id: OHD:0000160
         label: porcelain fused to noble metal crown restoration procedure
+    evidence:
+      - reference: CFR:872.3060
+        reference_title: 21 CFR 872.3060 Noble metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Porcelain-fused-to-metal crown and bridge restorations.
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The majority are used as a backing for ceramic baking, with the rest used as inlays, onlays, and unveneered crowns.
+        explanation: Most noble alloys are used as a backing for fired porcelain.
   - name: Inlays and onlays
     use_context: INDIRECT_RESTORATION
     procedure:
@@ -53,10 +191,59 @@ clinical_uses:
       term:
         id: OHD:0000167
         label: noble metal inlay restoration procedure
+    evidence:
+      - reference: PMID:1777669
+        reference_title: Noble alloys in dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The majority are used as a backing for ceramic baking, with the rest used as inlays, onlays, and unveneered crowns.
+        explanation: Inlays and onlays.
+properties:
+  - name: Castability compared with base metal alloys
+    property_type: OTHER
+    test_method: Castability, among 17 porcelain-fused-to-metal alloys of various types
+    conditions: In vitro
+    description: Base metal alloys generally cast more completely than noble alloys.
+    evidence:
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The base metal alloys generally cast more completely than the noble alloys
+        explanation: Comparison across alloy types.
+  - name: Porcelain bond strength, palladium-copper against palladium-cobalt alloys
+    property_type: BOND_STRENGTH
+    conditions: In vitro; porcelain-fused-to-metal alloys
+    description: Palladium-copper alloys bonded to porcelain significantly better than palladium-cobalt alloys. The source does not state the alloys' noble-metal content.
+    evidence:
+      - reference: PMID:8642521
+        reference_title: Castability, opaque masking, and porcelain bonding of 17 porcelain-fused-to-metal alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: In addition, it was found that palladium-copper alloys produced significantly better bonds with porcelain than palladium-cobalt alloys.
+        explanation: Two palladium-based alloy families.
+  - name: Corrosion of palladium-alloyed cobalt-chromium and nickel-chromium alloys
+    property_type: CORROSION_RESISTANCE
+    test_method: Open circuit potential for 20 hours, then linear and cyclic polarization
+    conditions: In vitro; two CoPdCr alloys and one NiPdCr alloy against one CoCr and one NiCr alloy, as cast and oxidized, in phosphate-buffered saline at 24 °C
+    description: The palladium-containing alloys had a higher open circuit potential, but lower polarization resistance, significantly higher corrosion current density and more pitting than the CoCr and NiCr alloys.
+    evidence:
+      - reference: PMID:21194586
+        reference_title: Corrosion of CoCr and NiCr dental alloys alloyed with palladium.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The palladium-containing alloys possessed a significantly greater OCP (P<.001); however, their polarization resistance was less and the corrosion current density was significantly greater (P<.05) than their traditional CoCr and NiCr alloy counterparts. Additionally, a greater incidence of pitting was observed in the palladium-containing alloys.
+        explanation: Results.
+      - reference: PMID:21194586
+        reference_title: Corrosion of CoCr and NiCr dental alloys alloyed with palladium.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Cylindrical (4.8-mm diameter) as-cast and oxidized specimens were assessed electrochemically in phosphate-buffered saline at 24°C (n=8 and n=6, respectively).
+        explanation: Conditions.
 adverse_effects:
   - name: Element release through corrosion
     effect_category: TOXICITY
-    description: Corrosion is the single most relevant property for biologic safety; noble and high-noble single-phase alloys release the least.
+    description: A review names corrosion as the property of a casting alloy most relevant to its biologic safety, and recommends high-noble or noble alloys with single-phase microstructures to keep element release low.
     evidence:
       - reference: PMID:10668036
         reference_title: 'Biocompatibility of dental casting alloys: a review.'
@@ -69,7 +256,33 @@ adverse_effects:
         supports: SUPPORT
         evidence_source: OTHER
         snippet: This goal can be achieved by using high-noble or noble alloys with single-phase microstructures.
-        explanation: Noble alloys are the low-release choice.
+        explanation: The goal is the lowest release of elements.
+  - name: Cytotoxicity from released silver and copper
+    effect_category: TOXICITY
+    description: In vitro, noble and silver-based alloys released more elements than a high-noble alloy, and the release rose over time; the alloys' cytotoxicity was attributed mainly to silver and copper.
+    evidence:
+      - reference: PMID:7710632
+        reference_title: Correlation between cytotoxicity and the elements released by dental casting alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Elements that caused cytotoxicity of high-noble, noble, and silver-based dental casting alloys were identified by correlating the release of elements with the cytotoxicities of the alloys.
+        explanation: The alloy groups tested.
+      - reference: PMID:7710632
+        reference_title: Correlation between cytotoxicity and the elements released by dental casting alloys.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The high-noble alloy released low levels of elements that did not increase after 6 hours, whereas the other alloys released higher levels of elements that increased over time. The cytotoxic effects of the alloys were attributed primarily to the release of silver and copper.
+        explanation: Results.
+  - name: Palladium sensitization
+    effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+    description: Palladium-silver alloys are a substantial part of noble metal-ceramic alloy sales, and reports of palladium allergy rose with palladium's use. Sensitization rates of 2.8% (a European study) and 8.3% (unselected Austrian eczema patients) were reported, without clear clinical relevance.
+    evidence:
+      - reference: PMID:8462294
+        reference_title: Palladium in dental alloys--the dermatologists' responsibility to warn?
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Thus, palladium-silver alloys comprise a substantial part of the noble metal ceramic alloy sales in Western countries. The increased use of this metal seems, however, to be paralleled by a rise in the number of reports of palladium allergy. Recently a European study reported a sensitization rate of 2.8%. In Austria, where palladium has started to displace amalgam in dental fillings because of concerns about mercury toxicity, and gold due to price factors, we have found a sensitization rate of 8.3% in unselected eczema patients. Despite the current lack of clear clinical relevance of this finding, these numbers should motivate us to question this substance as "the alloy of the future".
+        explanation: Palladium in noble metal-ceramic alloys and sensitization rates.
 regulatory_status:
   - agency: FDA
     status: EXEMPT
@@ -90,8 +303,20 @@ regulatory_status:
       - name: Fabrication of porcelain-fused-to-metal crown and bridge restorations
         use_context: INDIRECT_RESTORATION
     source_url: https://www.ecfr.gov/current/title-21/section-872.3060
-    notes: Product code EJT is gold-based noble metal alloy; EJS is other noble metal alloy.
+    notes: Product code EJT is gold-based noble metal alloy; EJS is other noble metal alloy. EIT (applicator, rapid wax, dental) is also returned under 872.3060; it is a laboratory accessory, not an alloy, and is excluded.
     evidence:
+      - reference: CFR:872.3060
+        reference_title: 21 CFR 872.3060 Noble metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: A noble metal alloy is a device composed primarily of noble metals, such as gold, palladium, platinum, or silver, that is intended for use in the fabrication of cast or porcelain-fused-to-metal crown and bridge restorations.
+        explanation: Identification and approved uses.
+      - reference: CFR:872.3060
+        reference_title: 21 CFR 872.3060 Noble metal alloy
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Classification. Class II (special controls). The special control for these devices is FDA''s “Class II Special Controls Guidance Document: Dental Noble Metal Alloys.”'
+        explanation: Class II and its special control.
       - reference: CFR:872.3060
         reference_title: 21 CFR 872.3060 Noble metal alloy
         supports: SUPPORT
@@ -114,10 +339,18 @@ standards:
   - identifier: ISO 22674
     title: Dentistry - Metallic materials for fixed and removable restorations and appliances
     organization: ISO
+products:
+  - name: NobleCrown NF
+    description: Cobalt-palladium-chromium (CoPdCr) casting alloy of the palladium-alloyed base metal subclass (PMID:21194586), whose corrosion was compared there with CoCr and NiCr alloys. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
+  - name: Callisto CP+
+    description: Cobalt-palladium-chromium (CoPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
+  - name: Noble Crown
+    description: Nickel-palladium-chromium (NiPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
+notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402, cited on the silver-palladium record, applies its corrosion test to a Pd-Ag alloy. PMID:1777669, PMID:8642521 and CFR:872.3060 use ''noble'' in a broad sense that includes high-noble alloys.'
 parents:
   - OHD:0000048
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -149,4 +382,94 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T20:37:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description from sources and added description_evidence (PMID:1777669, CFR:872.3060, PMID:21194586, PMID:7710632, PMID:8642521)."
+  - timestamp: '2026-12-21T20:37:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Composition: quoted every element from PMID:1777669; bound palladium (CHEBI:33363) and platinum (CHEBI:33364); replaced the unsourced palladium melting-range claim with the 25 wt% palladium classification from PMID:21194586."
+  - timestamp: '2026-12-21T20:37:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Clinical uses: quoted CFR:872.3060 and PMID:1777669 for crowns, porcelain-fused-to-metal frameworks, inlays and onlays."
+  - timestamp: '2026-12-21T20:37:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Properties: added castability against base metal alloys and palladium-copper against palladium-cobalt porcelain bonding (PMID:8642521), corrosion of palladium-alloyed CoCr and NiCr (PMID:21194586), and ion release of a Pd-Ag alloy under the ISO 22674 test (PMID:32490402)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Adverse effects: reworded the corrosion row to what PMID:10668036 says; added cytotoxicity from silver and copper (PMID:7710632) and palladium sensitization (PMID:8462294)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory: quoted the identification and the special-control sentence of CFR:872.3060."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added NobleCrown NF, Callisto CP+ and Noble Crown (PMID:21194586); no manufacturer in the abstract, and no 510(k) under these names (the device type is exempt)."
+  - timestamp: '2026-12-21T20:37:15+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Dropped MILLING from setting_mechanisms (no source); added notes; status DRAFT to PROPOSED."
+  - timestamp: '2026-12-21T21:36:14+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Moved the ISO 22674 ion release row of the Pd-Ag alloy Aurolite 2B (PMID:32490402) between Noble metal and Silver-palladium alloy metal: it describes one Pd-Ag alloy. On Silver-palladium, added the test-method quote, ISO 22674 to standards, and corrected the Standards note. Review of #135."
+  - timestamp: '2026-12-21T21:37:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description and notes: PMID:1777669, PMID:8642521 and CFR:872.3060 use 'noble' in a broad sense that includes high-noble alloys, and the description now says so. Review of #135."
+  - timestamp: '2026-12-21T21:37:23+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Silver composition, description and the cytotoxicity adverse effect: PMID:7710632 attributes cytotoxicity of high-noble, noble and silver-based alloys together to silver and copper; reworded so it is not pinned on the noble and silver-based alloys alone. Review of #135."
+  - timestamp: '2026-12-21T21:37:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Pd-Cu against Pd-Co porcelain bond row: added that PMID:8642521 does not state the alloys' noble-metal content. Review of #135."
+  - timestamp: '2026-12-21T21:37:48+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: NobleCrown NF described as of the palladium-alloyed base metal subclass (PMID:21194586) without asserting its own palladium content; all three products now say openFDA lists no dental 510(k) under the name. Review of #135."
+  - timestamp: '2026-12-21T21:38:00+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory notes: EIT (applicator, rapid wax, dental), also returned under 872.3060, is a laboratory accessory and is excluded. Review of #135."
+  - timestamp: '2026-12-21T21:54:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Composition: added iridium (CHEBI:49666) and ruthenium (CHEBI:30682) as minor elements, from the PMID:1777669 sentence already quoted."
+updated_date: '2026-12-21'

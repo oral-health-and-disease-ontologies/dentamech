@@ -1,6 +1,43 @@
 id: OHD:0001006
 name: Glass ionomer cement
-description: An acid-base cement dental restoration material containing basic ion-leachable glass (fluoroaluminosilicate glass) as a powder component with polymeric water-soluble acid (polyacrylic acid, polyprotic carboxylic acid) as liquid component to complete the acid-base reaction.
+description: A glass ionomer cement, a self-adhesive material of a polyacrylic acid liquid and a fluoro-aluminosilicate glass powder that sets by an acid-base reaction within 2 to 3 minutes. Glass ionomers release fluoride and are bioactive, and their adhesion comes from an ion-exchange layer that forms at the interface with the tooth. They are used for cementation and for direct restorations, including atraumatic restorative treatment (ART). In posterior restorations, glass ionomer and compomer restorations together had a mean survival of about 80% after 6 years, and a meta-analysis reported significantly shorter longevity for them; single-surface ART restorations in high-viscosity glass ionomer survived 93% over 2 years in primary teeth and 80% over 5 years in permanent teeth.
+description_evidence:
+  - reference: PMID:38351604
+    reference_title: 'Clinical Performance of Glass Ionomer Cement in Load-Bearing Restorations: A Systematic Review.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Glass ionomer cement (GIC) is a self-adhesive dental restorative material composed of a polyacrylic acid liquid and fluoro-aluminosilicate glass powder. It is commonly used for cementation during dental restoration.
+    explanation: 'Background sentence of a systematic review (so OTHER): composition and use.'
+  - reference: PMID:27367737
+    reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Glass-ionomers are shown to set by an acid-base reaction within 2-3 min and to form hard, reasonably strong materials with acceptable appearance. They release fluoride and are bioactive, so that they gradually develop a strong, durable interfacial ion-exchange layer at the interface with the tooth, which is responsible for their adhesion.
+    explanation: Setting, fluoride release and adhesion; a narrative review.
+  - reference: PMID:35221127
+    reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: For compomer and GIC restorations the mean overall survival rate was about 80% after 6 years.
+    explanation: Posterior restorations; the figure covers compomer and GIC together.
+  - reference: PMID:35221127
+    reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Compomer and GIC restorations demonstrated considerable shortcomings and had a significant shorter longevity.
+    explanation: Shorter longevity; the sentence names no comparator.
+  - reference: PMID:21274581
+    reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively
+    explanation: ART survival.
+  - reference: PMID:21274581
+    reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+    explanation: The ART restorations are high-viscosity glass ionomer.
 record_term:
   id: OHD:0001006
   label: glass ionomer cement dental restoration material
@@ -14,7 +51,14 @@ setting_mechanisms:
 composition:
   - name: Fluoroaluminosilicate glass
     role: POWDER
-    description: Basic, ion-leachable glass powder; also the fluoride source.
+    description: The powder component.
+    evidence:
+      - reference: PMID:38351604
+        reference_title: 'Clinical Performance of Glass Ionomer Cement in Load-Bearing Restorations: A Systematic Review.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: composed of a polyacrylic acid liquid and fluoro-aluminosilicate glass powder
+        explanation: 'Background sentence of a systematic review (so OTHER): glass powder.'
   - name: Polyacrylic acid
     role: LIQUID
     chemical:
@@ -22,38 +66,105 @@ composition:
       term:
         id: CHEBI:61372
         label: poly(acrylic acid) polymer
-    description: Water-soluble polymeric acid that attacks the glass to set the cement.
+    description: The liquid component.
+    evidence:
+      - reference: PMID:38351604
+        reference_title: 'Clinical Performance of Glass Ionomer Cement in Load-Bearing Restorations: A Systematic Review.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: composed of a polyacrylic acid liquid and fluoro-aluminosilicate glass powder
+        explanation: 'Background sentence of a systematic review (so OTHER): polyacrylic acid liquid.'
   - name: Fluoride
     role: FLUORIDE_SOURCE
-    description: Released from the glass phase over time.
+    description: Released by the set cement.
     evidence:
       - reference: PMID:27367737
         reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: They release fluoride and are bioactive, so that they gradually develop a strong, durable interfacial ion-exchange layer at the interface with the tooth, which is responsible for their adhesion.
-        explanation: Fluoride release and the ion-exchange adhesion mechanism.
+        explanation: Fluoride release; a narrative review.
 properties:
   - name: Setting time
     property_type: SETTING_TIME
     value: 2-3
     unit: min
+    description: Sets by an acid-base reaction within 2 to 3 minutes, as a review states for glass ionomers generally.
     evidence:
       - reference: PMID:27367737
         reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
         supports: SUPPORT
-        evidence_source: SYSTEMATIC_REVIEW
+        evidence_source: OTHER
         snippet: Glass-ionomers are shown to set by an acid-base reaction within 2-3 min and to form hard, reasonably strong materials with acceptable appearance.
-        explanation: Setting time and mechanism.
+        explanation: Setting time and mechanism; a narrative review.
   - name: Fluoride release
     property_type: FLUORIDE_RELEASE
-    description: Sustained release; the basis for the caries-protective claim.
+    description: Glass ionomers release fluoride and are bioactive; over time they form an ion-exchange layer at the interface with the tooth, which gives their adhesion. No amount is recorded here.
+    evidence:
+      - reference: PMID:27367737
+        reference_title: A Review of Glass-Ionomer Cements for Clinical Dentistry.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: They release fluoride and are bioactive, so that they gradually develop a strong, durable interfacial ion-exchange layer at the interface with the tooth, which is responsible for their adhesion.
+        explanation: Fluoride release; a narrative review.
+  - name: Diametral tensile strength, Ketac Cem
+    property_type: TENSILE_STRENGTH
+    value: '4.4'
+    unit: MPa
+    test_method: Diametral tensile test on a universal testing machine
+    conditions: In vitro; one conventional glass ionomer luting cement (Ketac Cem), measured 15 min, 1 h and 24 h after mixing; the abstract does not say at which time this value was found
+    description: The lowest diametral tensile strength of seven cements (4.4 ± 0.9 MPa); the others were cermet, metal-reinforced and zinc phosphate cements and a second conventional glass ionomer.
+    evidence:
+      - reference: PMID:11641841
+        reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Diametral tensile strengths ranged widely from 4.4 +/- 0.9 MPa for Ketac Cem to 11.5 +/- 2.2 MPa for Chelon Silver.
+        explanation: Ketac Cem is the low end.
+      - reference: PMID:11641841
+        reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Properties were measured using a universal testing machine at 15 minutes, 1 hour, and 24 hours after first mixing.
+        explanation: Times of measurement.
+      - reference: PMID:11641841
+        reference_title: Laboratory strength of glass ionomer and zinc phosphate cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The examined materials were 2 cermet cements ... 1 metal-reinforced glass ionomer cement ... 2 conventional glass ionomer cements (Ketac Bond [ESPE] and Ketac Cem [ESPE]), 1 standard cure zinc phosphate cement ... and 1 zinc phosphate cement with the addition of 30% silver amalgam alloy powder
+        explanation: The seven cements compared.
 clinical_uses:
-  - name: Luting of crowns, bridges, and orthodontic bands
+  - name: Luting of crowns and bridges
     use_context: LUTING
+    evidence:
+      - reference: PMID:38351604
+        reference_title: 'Clinical Performance of Glass Ionomer Cement in Load-Bearing Restorations: A Systematic Review.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: It is commonly used for cementation during dental restoration.
+        explanation: 'Background sentence of a systematic review (so OTHER): cementation.'
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: to affix dental devices such as crowns or bridges
+        explanation: The use the dental cement regulation names; it covers glass ionomer cements under its non-ZOE branch.
   - name: Base or liner under restorations
     use_context: LINER_OR_BASE
-  - name: Direct restoration in low-stress sites and primary teeth
+    evidence:
+      - reference: PMID:25048250
+        reference_title: 'Longevity of posterior composite restorations: a systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: use of glass-ionomer cement as base/liner (present or absent)
+        explanation: A variable in a meta-analysis of posterior composite restorations, which shows the use.
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+        explanation: Base and pulp protection, under the non-ZOE branch.
+  - name: Direct restorations
     use_context: DIRECT_RESTORATION
     anatomical_site:
       preferred_term: tooth
@@ -61,9 +172,327 @@ clinical_uses:
         id: UBERON:0001091
         label: calcareous tooth
     indications:
-      - Cervical (Class V) lesions
-      - Restorations in primary teeth
-      - Atraumatic restorative treatment
+      - Cervical (Class V) lesions, studied in patients after head and neck radiotherapy, where glass ionomer had the highest 2-year failure rate (57%)
+      - Restorations in primary molars
+      - Atraumatic restorative treatment, with high-viscosity glass ionomer
+    evidence:
+      - reference: PMID:33715834
+        reference_title: 'Impact of head and neck radiotherapy on the longevity of dental adhesive restorations: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: All included studies were classified as having a moderate risk of bias and reported results regarding class V restorations.
+        explanation: The studies were of class V restorations.
+      - reference: PMID:33715834
+        reference_title: 'Impact of head and neck radiotherapy on the longevity of dental adhesive restorations: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Overall, composite resins presented lower failure rates at 2 years (30%) when compared with resin-modified glass ionomer (41%) and glass ionomer cements (57%).
+        explanation: Glass ionomer cements were among the class V materials.
+      - reference: PMID:28206891
+        reference_title: 'Survival of Adhesive Restorations for Primary Molars: A Systematic Review and Metaanalysis of Clinical Trials.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The purpose of this study was to assess the scientific evidence regarding the survival and clinical performance of adhesive materials for primary molars, comparing composite resin (CR), conventional glass ionomer cement (GIC), resin-modified glass ionomer (RMGIC), silver-reinforced glass ionomer cement, and compomer.
+        explanation: Primary molars.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: ART.
+clinical_performance:
+  - name: Survival of posterior glass ionomer and compomer restorations
+    measure_type: SURVIVAL_RATE
+    value: about 80
+    unit: '%'
+    follow_up_years: 6
+    population: Prospective clinical trials of posterior restorations published 2000 to 2019 with at least 2 years of observation; 11 GIC experiments with 2121 restorations
+    comparator: Resin composite restorations (about 85-90% after 10 years; no 6-year figure is given)
+    description: The row pools compomer with GIC; the 80% figure is for compomer and GIC restorations together. For GIC, the main reasons for failure were loss of anatomical contour with loss of proximal contacts, and loss of retention. The review concluded that compomer and GIC restorations had significantly shorter longevity, without naming the comparison in that sentence. The review's GIC category may include newer GIC-based materials, which it says had been introduced since the earlier review.
+    evidence:
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: For compomer and GIC restorations the mean overall survival rate was about 80% after 6 years. For GIC, the main reasons for failure were substantial loss of anatomical contour along with loss of proximal contacts and retention loss.
+        explanation: Survival and failure modes.
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: the GIC (11 experiments/2121 restorations)
+        explanation: GIC data in the review.
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: New materials such as bulk fill resin composites and new glass-ionomer (GIC) based materials had been introduced.
+        explanation: Newer GIC-based materials are within the review's scope.
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: (1) studies published between 2000 and 2019, (2) prospective clinical trial with at least 2 years of observation
+        explanation: Inclusion criteria.
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: After 10 years, the survival rate for resin composite restorations dropped to about 85-90% with no significant difference between hybrid, microhybrid and nao-hybrid resin materials.
+        explanation: Comparator.
+      - reference: PMID:35221127
+        reference_title: Clinical efficacy of resin-based direct posterior restorations and glass-ionomer restorations - An updated meta-analysis of clinical outcome parameters.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Compomer and GIC restorations demonstrated considerable shortcomings and had a significant shorter longevity.
+        explanation: Conclusion.
+  - name: Survival of single-surface ART restorations in primary teeth at 2 years (high-viscosity glass ionomer)
+    measure_type: SURVIVAL_RATE
+    value: '93'
+    unit: '%'
+    follow_up_years: 2
+    population: Single-surface ART restorations in primary teeth with high-viscosity glass ionomers, pooled from 29 publications; location (school or clinic) was a variable
+    description: 'Pooled rate, 95% CI 91-94%. No location effect was found. The authors conclude that single-surface ART restorations have high short-term survival.'
+    evidence:
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively and for multiple-surface ART restorations in permanent teeth over 1 year it was 86% (CI, 59-98%).
+        explanation: Pooled survival; this row is the single-surface primary teeth rate over 2 years.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: two independent reviewers selected the 29 publications that accounted for the meta-analysis
+        explanation: Publications pooled.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Location (school/clinic) was an independent variable.
+        explanation: Setting as a variable.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: No location effect and no differences between the 2005 and 2010 survival rates of ART restorations and sealants were observed.
+        explanation: No location effect.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: Material.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The short-term survival rates of single-surface ART restorations in primary and permanent teeth, and the caries-preventive effect of ART sealants were high.
+        explanation: The authors' conclusion on single-surface restorations.
+  - name: Survival of multiple-surface ART restorations in primary teeth at 2 years (high-viscosity glass ionomer)
+    measure_type: SURVIVAL_RATE
+    value: '62'
+    unit: '%'
+    follow_up_years: 2
+    population: Multiple-surface ART restorations in primary teeth with high-viscosity glass ionomers, pooled from 29 publications; location (school or clinic) was a variable
+    description: 'Pooled rate, 95% CI 51-73%. No location effect was found.'
+    evidence:
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively and for multiple-surface ART restorations in permanent teeth over 1 year it was 86% (CI, 59-98%).
+        explanation: Pooled survival; this row is the multiple-surface primary teeth rate over 2 years.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: two independent reviewers selected the 29 publications that accounted for the meta-analysis
+        explanation: Publications pooled.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Location (school/clinic) was an independent variable.
+        explanation: Setting as a variable.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: No location effect and no differences between the 2005 and 2010 survival rates of ART restorations and sealants were observed.
+        explanation: No location effect.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: Material.
+  - name: Survival of single-surface ART restorations in permanent teeth at 3 years (high-viscosity glass ionomer)
+    measure_type: SURVIVAL_RATE
+    value: '85'
+    unit: '%'
+    follow_up_years: 3
+    population: Single-surface ART restorations in permanent teeth with high-viscosity glass ionomers, pooled from 29 publications; location (school or clinic) was a variable
+    description: 'Pooled rate, 95% CI 77-91%. No location effect was found. The authors conclude that single-surface ART restorations have high short-term survival.'
+    evidence:
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively and for multiple-surface ART restorations in permanent teeth over 1 year it was 86% (CI, 59-98%).
+        explanation: Pooled survival; this row is the single-surface permanent teeth rate over 3 years.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: two independent reviewers selected the 29 publications that accounted for the meta-analysis
+        explanation: Publications pooled.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Location (school/clinic) was an independent variable.
+        explanation: Setting as a variable.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: No location effect and no differences between the 2005 and 2010 survival rates of ART restorations and sealants were observed.
+        explanation: No location effect.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: Material.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The short-term survival rates of single-surface ART restorations in primary and permanent teeth, and the caries-preventive effect of ART sealants were high.
+        explanation: The authors' conclusion on single-surface restorations.
+  - name: Survival of single-surface ART restorations in permanent teeth at 5 years (high-viscosity glass ionomer)
+    measure_type: SURVIVAL_RATE
+    value: '80'
+    unit: '%'
+    follow_up_years: 5
+    population: Single-surface ART restorations in permanent teeth with high-viscosity glass ionomers, pooled from 29 publications; location (school or clinic) was a variable
+    description: 'Pooled rate, 95% CI 76-83%. No location effect was found. The authors conclude that single-surface ART restorations have high short-term survival.'
+    evidence:
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively and for multiple-surface ART restorations in permanent teeth over 1 year it was 86% (CI, 59-98%).
+        explanation: Pooled survival; this row is the single-surface permanent teeth rate over 5 years.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: two independent reviewers selected the 29 publications that accounted for the meta-analysis
+        explanation: Publications pooled.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Location (school/clinic) was an independent variable.
+        explanation: Setting as a variable.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: No location effect and no differences between the 2005 and 2010 survival rates of ART restorations and sealants were observed.
+        explanation: No location effect.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: Material.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The short-term survival rates of single-surface ART restorations in primary and permanent teeth, and the caries-preventive effect of ART sealants were high.
+        explanation: The authors' conclusion on single-surface restorations.
+  - name: Survival of multiple-surface ART restorations in permanent teeth at 1 year (high-viscosity glass ionomer)
+    measure_type: SURVIVAL_RATE
+    value: '86'
+    unit: '%'
+    follow_up_years: 1
+    population: Multiple-surface ART restorations in permanent teeth with high-viscosity glass ionomers, pooled from 29 publications; location (school or clinic) was a variable
+    description: 'Pooled rate, 95% CI 59-98%. No location effect was found.'
+    evidence:
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The survival rates of single-surface and multiple-surface ART restorations in primary teeth over the first 2 years were 93% (CI, 91-94%) and 62% (CI, 51-73%), respectively; for single-surface ART restorations in permanent teeth over the first 3 and 5 years it was 85% (CI, 77-91%) and 80% (CI, 76-83%), respectively and for multiple-surface ART restorations in permanent teeth over 1 year it was 86% (CI, 59-98%).
+        explanation: Pooled survival; this row is the multiple-surface permanent teeth rate over 1 year.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: two independent reviewers selected the 29 publications that accounted for the meta-analysis
+        explanation: Publications pooled.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Location (school/clinic) was an independent variable.
+        explanation: Setting as a variable.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: No location effect and no differences between the 2005 and 2010 survival rates of ART restorations and sealants were observed.
+        explanation: No location effect.
+      - reference: PMID:21274581
+        reference_title: 'Survival of atraumatic restorative treatment (ART) sealants and restorations: a meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: survival of atraumatic restorative treatment (ART) sealants and restorations using high-viscosity glass ionomers
+        explanation: Material.
+  - name: Failure of Class V restorations after head and neck radiotherapy
+    measure_type: OTHER
+    value: '57'
+    unit: '%'
+    follow_up_years: 2
+    population: Patients after head and neck radiotherapy with Class V restorations (4 studies, moderate risk of bias)
+    comparator: Resin-modified glass ionomer (41%); composite resin (30%)
+    description: 'Failure, not survival: PerformanceMeasureEnum has no failure-rate type other than annual failure rate. The risk of failure with glass ionomer was greater than with resin-modified glass ionomer (RR 1.71) and with composite resin (RR 2.29).'
+    evidence:
+      - reference: PMID:33715834
+        reference_title: 'Impact of head and neck radiotherapy on the longevity of dental adhesive restorations: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Overall, composite resins presented lower failure rates at 2 years (30%) when compared with resin-modified glass ionomer (41%) and glass ionomer cements (57%).
+        explanation: Failure at 2 years.
+      - reference: PMID:33715834
+        reference_title: 'Impact of head and neck radiotherapy on the longevity of dental adhesive restorations: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Meta-analysis showed that the risk of failure with glass ionomer cements was greater than with resin-modified glass ionomer cements (RR: 1.71, P<.001). Composite resins presented lower risk of failure when compared with glass ionomer (RR: 2.29, P<.001)'
+        explanation: Risk ratios.
+      - reference: PMID:33715834
+        reference_title: 'Impact of head and neck radiotherapy on the longevity of dental adhesive restorations: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Four studies met the inclusion criteria. All included studies were classified as having a moderate risk of bias and reported results regarding class V restorations.
+        explanation: Population.
+  - name: Median survival time of restorations in primary molars
+    measure_type: MEDIAN_SURVIVAL_TIME
+    population: Clinical trials of adhesive restorations in primary molars (11 trials)
+    comparator: Resin-modified glass ionomer, compomer and silver-reinforced glass ionomer
+    description: Two studies found a lower median survival time for conventional glass ionomer than for both resin-modified glass ionomer and compomer, and two found silver-reinforced glass ionomer lower than conventional glass ionomer. No pooled value for conventional glass ionomer is given.
+    evidence:
+      - reference: PMID:28206891
+        reference_title: 'Survival of Adhesive Restorations for Primary Molars: A Systematic Review and Metaanalysis of Clinical Trials.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Eleven clinical trials were included. Two studies found that the median survival time (MST) of SRGIC was less than that of GIC and RMGIC (P<0.005), and two studies found that the GIC had a lower MST than both RMGIC and compomer (P<0.05).
+        explanation: Comparisons.
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -85,24 +514,42 @@ regulatory_status:
       - name: Application to a tooth to protect the pulp
         use_context: LINER_OR_BASE
     source_url: https://www.ecfr.gov/current/title-21/section-872.3275
-    notes: Glass ionomer marketed as a permanent restorative is often cleared under 872.3690 (tooth shade resin material, EBF) instead; check the product's 510(k) record.
+    notes: The regulation does not name glass ionomer. EMA is recorded because KETAC-CEM MAXICAP (K897188), a variant of Ketac Cem, which PMID:11641841 classes as a conventional glass ionomer cement, was cleared under it; FDA's records do not say glass ionomer. Variants of glass ionomer products also appear under other codes (ESPE KETAC-BOND, K844845, a variant of Ketac Bond, under EBD, 872.3310), so a particular product's code should be read from its own 510(k).
     evidence:
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol
-        explanation: The non-ZOE branch of the dental cement regulation is class II.
+        snippet: (1) Identification. Dental cement other than zinc oxide-eugenol is a device composed of various materials other than zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+        explanation: Identification paragraph, quoted in full; the text recorded in identification.
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (2) Classification. Class II.
+        explanation: The non-ZOE branch is class II.
       - reference: FDA_PRODUCT_CODE:EMA
         reference_title: Cement, Dental
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: EMA Device name: Cement, Dental Device class: 2 Regulation number: 872.3275 Submission type: 1'
         explanation: Device name, class and regulation of product code EMA. Submission type 1 is 510(k). A search by regulation number returns EMA, EMB, MZW and NEA only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PMN:K897188
+        reference_title: KETAC-CEM MAXICAP
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K897188 Device name: KETAC-CEM MAXICAP Applicant: Espe GmbH (Us) Product code: EMA Regulation number: 872.3275 Decision date: 1990-03-27 Decision: Substantially Equivalent'
+        explanation: A variant of Ketac Cem, a conventional glass ionomer cement in PMID:11641841, cleared under EMA; the FDA record does not say glass ionomer. Read 2026-12-21 through openFDA.
+      - reference: FDA_PMN:K844845
+        reference_title: ESPE KETAC-BOND
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: '510(k) number: K844845 Device name: ESPE KETAC-BOND Applicant: Espe GmbH (Us) Product code: EBD Regulation number: 872.3310 Decision date: 1985-08-19 Decision: Substantially Equivalent'
+        explanation: A variant of Ketac Bond, a conventional glass ionomer cement in PMID:11641841, cleared under EBD (872.3310), not EMA; the FDA record does not say glass ionomer. Read 2026-12-21 through openFDA.
 adverse_effects:
   - name: Environmental impact
     effect_category: ENVIRONMENTAL
-    description: A 2026 systematic review of 21 studies of amalgam and its alternatives found glass ionomer cement, like amalgam and resin-based composite, associated with environmental impact; confidence is limited by heterogeneous designs and outcomes and little comparative data. The abstract does not say what the impact is.
+    description: "A 2026 systematic review of 21 studies of amalgam and its alternatives found glass ionomer cement, like amalgam and resin-based composite, associated with environmental impact. In one clinic of one study, total suspended solids in wastewater from glass ionomer and resin-based composite exceeded permissible limits, highest for glass ionomer; in another study a glass ionomer restoration had just over half the carbon footprint per procedure of amalgam or resin-based composite (8.58 against 14.76 and 14.75 kgCO2e), from data on time and energy, not the material. Both studies were rated high risk of bias, and confidence is limited by heterogeneous designs and outcomes."
     evidence:
       - reference: DOI:10.1038/s41405-026-00399-z
         reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
@@ -128,10 +575,29 @@ adverse_effects:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data
         explanation: The review's caveat.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This showed that levels of total suspended solids derived from RBC and GIC materials were higher than permissible limits according to the Protection of the Environment Act (2003) and EU Directive 91/271/EEC. The highest levels related to GIC material.
+        explanation: Results, wastewater; one clinic of one study, rated high risk of bias.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Per procedure, glass-ionomer restorations had just over half the carbon footprint of dental amalgam or RBC (8.58 vs 14.76 vs 14.75 kgCO2e respectively).
+        explanation: Results, carbon footprint; one study, rated high risk of bias.
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: PARTIAL
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: there were no data available relating to the materials themselves
+        explanation: The carbon figures rest on time and energy use, not the material.
 standards:
-  - identifier: ISO 9917-1
-    title: Dentistry - Water-based cements - Part 1 - Powder/liquid acid-base cements
+  - identifier: ISO 9917-1:2025
+    title: Dentistry - Water-based cements - Part 1 - Acid-base cements
     organization: ISO
+    url: https://www.iso.org/standard/76037.html
 products:
   - name: Ketac Cem
     manufacturer: ESPE
@@ -142,12 +608,14 @@ products:
 discussions:
   - discussion_id: environmental-impact-glass-ionomer-cement
     kind: KNOWLEDGE_GAP
-    status: OPEN
+    status: RESOLVED
     prompt: 'The environmental impact entry quotes only the abstract of a systematic review (DOI:10.1038/s41405-026-00399-z), which does not say what the impact is. The review is CC BY 4.0; its Results should be read and the specific impacts it reports (and the studies behind them) quoted.'
+    resolved_date: '2026-12-21'
+    resolution_note: The review's full text (Results) was read and the wastewater and carbon-footprint results it reports for glass ionomer are now quoted in the environmental impact entry.
 parents:
   - OHD:0001021
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -215,4 +683,76 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Products: added Ketac Cem and Ketac Bond (PMID:11641841, PMID:2269210), named on the acid-base cement record; no 510(k) attached, as openFDA lists only variant names."
+  - timestamp: '2026-12-21T20:45:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten with description_evidence (PMID:38351604, PMID:27367737, PMID:35221127, PMID:21274581); composition, uses and fluoride release quoted; orthodontic bands, low-stress and caries-protective claims dropped as unsourced; Ketac Cem diametral tensile strength added (PMID:11641841); clinical performance added (posterior survival PMID:35221127, ART PMID:21274581, Class V after radiotherapy PMID:33715834, primary molars PMID:28206891); the unsupported note on EBF clearance replaced by an openFDA product-code count; identification quoted in full; standard set to ISO 9917-1:2025 as on sibling records; status PROPOSED."
+  - timestamp: '2026-12-21T21:08:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory notes: replaced live openFDA counts with two cited 510(k)s (K897188 under EMA, K844845 under EBD)."
+  - timestamp: '2026-12-21T21:37:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "PMID:38351604 opening background sentences (description_evidence, both composition rows, luting use) retyped from SYSTEMATIC_REVIEW to OTHER."
+  - timestamp: '2026-12-21T21:38:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Posterior survival: dropped 'than resin composites' (the conclusion names no comparator) from the description and the row; comparator says no 6-year resin composite figure is given; row description says it pools compomer."
+  - timestamp: '2026-12-21T21:38:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "ART survival: split the one row holding five pooled rates into one row per rate with follow_up_years and CI; quoted that location (school/clinic) was a variable and the authors' conclusion on single-surface restorations (PMID:21274581)."
+  - timestamp: '2026-12-21T21:38:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ketac Cem diametral tensile strength: quoted the list of the seven cements compared (PMID:11641841)."
+  - timestamp: '2026-12-21T21:39:38+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Direct restorations use: dropped the PMID:38351604 aim sentence, which supports no listed indication; added the PMID:33715834 sentence that names glass ionomer cements among the class V materials."
+  - timestamp: '2026-12-21T21:39:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Posterior survival row: says the review's GIC category may include newer GIC-based materials, quoted from PMID:35221127."
+  - timestamp: '2026-12-21T21:40:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory notes and 510(k) explanations: K897188 and K844845 are variants of Ketac Cem and Ketac Bond, which PMID:11641841 classes as conventional glass ionomer cements; the FDA records do not say glass ionomer."
+  - timestamp: '2026-12-21T21:40:13+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Setting time value is '2-3' (min); 'within' stays in the description."
+  - timestamp: '2026-12-21T21:53:49+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Direct restorations: Class V indication qualified; its only source studies patients after head and neck radiotherapy, where glass ionomer failed most (57% at 2 years)."
+  - timestamp: '2026-12-21T21:56:01+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Environmental impact: quoted the review's wastewater (total suspended solids highest for GIC) and carbon-footprint (8.58 kgCO2e per procedure) results from the CC BY full text and re-signed the bundle; KNOWLEDGE_GAP resolved."
 updated_date: '2026-12-21'

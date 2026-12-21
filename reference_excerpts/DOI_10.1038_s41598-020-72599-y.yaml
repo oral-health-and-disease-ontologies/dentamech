@@ -1,0 +1,16 @@
+reference_id: DOI:10.1038/s41598-020-72599-y
+title: Nano-CT as tool for characterization of dental resin composites
+source_char_count: 19684
+excerpts:
+- text: Filler particle sizes decreased between the late 1980s, when hybrid composites were introduced, to the 2000s when nano-fill and nano-hybrid composites first appeared
+  verification:
+    method: local_full_text
+    source_sha256: 15093b62880c18dd68a1b9148e920156ecc96ff5b147c3c570b254b549df48d9
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The predominant size of nano-fillers is 1.0–100.0 nm sized particles, nanohybrids ranging from 0.4 to 5.0 µm. That said, they are therefore not truly nano-filled.
+  verification:
+    method: local_full_text
+    source_sha256: 15093b62880c18dd68a1b9148e920156ecc96ff5b147c3c570b254b549df48d9
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'

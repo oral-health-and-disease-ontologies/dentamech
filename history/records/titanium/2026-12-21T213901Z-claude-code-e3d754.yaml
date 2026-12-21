@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: titanium
+  path: kb/materials/titanium.yaml
+session:
+  id: 2026-12-21T213901Z-claude-code-e3d754
+  timestamp: '2026-12-21T21:39:01Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: 872.3640 blade-form special controls and class quote added; root-form quote replaced with the
+    class II sentence; framework fabrication sentence scoped to in vitro cp-Ti RPD frameworks; PMID:25458351
+    implant-use quote typed OTHER; titanium composition role OTHER; discussions point to matching commercially
+    pure titanium discussions.

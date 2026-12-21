@@ -14,6 +14,24 @@ description_evidence:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: Although the addition of HEMA to dental adhesives improves dentin wettability and resin diffusion into demineralized collagen fibrils, HEMA's high hydrophilicity can lead to hydrolytic degradation of the adhesive interface.
     explanation: HEMA is highly hydrophilic.
+  - reference: PMID:26916063
+    reference_title: HEMA release and degree of conversion from a resin-modified glass ionomer cement after various delays of light activation.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The setting of resin-modified glass ionomer cements (RMGIC) involves the acid-base reaction and the polymerization of HEMA monomers.
+    explanation: HEMA in resin-modified glass ionomer cements.
+  - reference: PMID:26714346
+    reference_title: Diffusion of HEMA from resin cements through different dentin thicknesses in vitro.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: To evaluate the in vitro diffusion of 2-hydroxyethyl methacrylate (HEMA) from the resin cements through different thicknesses of dentin
+    explanation: HEMA in resin cements.
+  - reference: PMID:34013195
+    reference_title: Comparative evaluation of the efficacy of the desensitizing and remineralizing agent in the reduction of dentin hypersensitivity after orthodontic debonding - a randomized clinical trial.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: Gluma® desensitizer (5% glutaraldehyde and 35% hydroxyethyl methacrylate (HEMA))
+    explanation: HEMA in a desensitizer.
 record_term:
   id: OHD:0001082
   label: hydroxyethyl methacrylate dental restoration material
@@ -125,8 +143,20 @@ clinical_uses:
     indications:
       - Bonding of direct resin composite restorations to enamel and dentin
     contraindications:
-      - Known contact allergy to HEMA or other methacrylates
+      - Known contact allergy to HEMA, or to methacrylates that cross-react with it
     evidence:
+      - reference: PMID:37752620
+        reference_title: '2-Hydroxyethyl methacrylate (HEMA): A clinical review of contact allergy and allergic contact dermatitis-Part 1. Introduction, epidemiology, case series and case reports.'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: HEMA is an important cause of contact allergy/allergic contact dermatitis in North America and Europe with recent prevalences of >3% in the USA + Canada and 1.5%-3.7% in Europe.
+        explanation: 'Basis of the contraindication: HEMA is a contact allergen. PARTIAL: the review does not state the contraindication as a rule; it follows from the allergy.'
+      - reference: PMID:37778325
+        reference_title: '2-Hydroxyethyl methacrylate (HEMA): A clinical review of contact allergy and allergic contact dermatitis. Part 2. Cross- and co-sensitization, other skin reactions to HEMA, position of HEMA among (meth)acrylates, sensitivity as screening agent, presence of HEMA in commercial products and practical information on patch test procedures.'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: Primary sensitization to methacrylates including HEMA may result in methacrylate and acrylate cross-sensitization.
+        explanation: 'Cross-sensitization, the basis for naming cross-reacting methacrylates. PARTIAL, as above.'
       - reference: PMID:18433860
         reference_title: The role of HEMA in one-step self-etch adhesives.
         supports: SUPPORT
@@ -911,24 +941,28 @@ standards:
     organization: ISO
 products:
   - name: Scotchbond Universal
-    description: Universal adhesive that a bond-strength study classes as HEMA-containing. That study is quoted under the dentin-moisture bond strength property.
+    manufacturer: 3M
+    description: Universal adhesive that a bond-strength study classes as HEMA-containing. That study is quoted under the dentin-moisture bond strength property. openFDA lists no 510(k) under this name (searched by name and by 3M bonding-agent submissions); the manufacturer is the openFDA applicant (3M Company) of the earlier SCOTCHBOND adhesive 510(k)s, such as SCOTCHBOND DENTAL ADHESIVE (K813180), and a clinical trial in primary molars (PMID:31093618) names it Scotchbond Universal (3M Oral Care).
     see_also:
       - https://pubmed.ncbi.nlm.nih.gov/34269543/
+      - https://pubmed.ncbi.nlm.nih.gov/31093618/
   - name: Gluma Desensitizer
-    description: Dentin desensitizer of 5% glutaraldehyde and 35% HEMA. No 510(k) record was looked up for this product.
+    manufacturer: Heraeus Kulzer
+    description: Dentin desensitizer of 5% glutaraldehyde and 35% HEMA. openFDA has no 510(k) under this exact name; the nearest are GLUMA DESENSITIZER/GLUMA 3 PRIMER (K962812) and GLUMA DESENSITIZER POWER GEL (K093575), so none is attached. The manufacturer is the applicant (Heraeus Kulzer) of those 510(k)s.
     see_also:
       - https://pubmed.ncbi.nlm.nih.gov/34013195/
   - name: Vitremer
-    description: Resin-modified glass ionomer restorative; showed the highest HEMA release of three RMGICs tested.
+    manufacturer: 3M
+    description: Resin-modified glass ionomer restorative; showed the highest HEMA release of three RMGICs tested. openFDA lists 3M VITREMER TRI-CURE GLASS IONOMER SYSTEM (K925032) and 3M VITREMER LUTING CEMENT (K933139), neither an exact name match, so none is attached. The manufacturer is the applicant (3M Company) of those two 510(k)s.
     see_also:
       - https://pubmed.ncbi.nlm.nih.gov/19826597/
 notes: |-
   HEMA is a component monomer. Values for flexural strength, hardness, wear, shrinkage, radiopacity, and the like belong to the host products and are not reported here. Working and setting times likewise belong to host products. EU MDR, Health Canada, and TGA standing are not recorded.
-  Standards. This slot records standards this material is tested or specified against, scoped to the monomer and not to a product code. ISO 29022, ISO 7405 and ISO/TS 16506 are among the consensus standards FDA recognises for product code KLE, and each url points at that standard's FDA recognition record. ISO 29022's title is given in its ISO form; the FDA record renders it "Adhesive - Notched-edge sheer bond strength test". ISO 9917-2 covers the resin-modified cements that carry HEMA as their resin component. ISO 4049 is listed because the HEMA-release study of resin-modified glass ionomers (PMID:19826597) ran its water absorption tests to it.
+  Standards. This slot records standards this material is tested or specified against, scoped to the monomer and not to a product code. ISO 29022, ISO 7405 and ISO/TS 16506 are among the consensus standards FDA recognises for product code KLE, and each url points at that standard's FDA recognition record. ISO 29022's title is given in its ISO form; the FDA record renders it "Adhesive - Notched-edge sheer bond strength test". ISO 9917-2 covers the resin-modified cements that carry HEMA as their resin component; a study of resin-modified glass ionomers measured film thickness to it (PMID:29508472). ISO 4049 is listed because the HEMA-release study of resin-modified glass ionomers (PMID:19826597) ran its water absorption tests to it.
 parents:
   - OHD:0000000
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -1020,4 +1054,28 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from FDA_PRODUCT_CODE:EMA to regulatory_status[1].
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T20:44:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: quoted the HEMA-allergy contraindication (PMID:37752620, PMID:37778325, PARTIAL) and narrowed it to methacrylates that cross-react; looked up Scotchbond Universal, Gluma Desensitizer and Vitremer in openFDA by name and applicant (no exact-name 510(k)) and gave each manufacturer from the openFDA applicant; verified ISO 29022, ISO 7405 and ISO/TS 16506 against their FDA recognition records and ISO 9917-2 by PMID:29508472."
+  - timestamp: '2026-12-21T20:45:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "description_evidence: quoted HEMA in resin-modified glass ionomer cements (PMID:26916063), resin cements (PMID:26714346) and a desensitizer (PMID:34013195), the host products the description names."
+  - timestamp: '2026-12-21T21:08:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Scotchbond Universal: named the SCOTCHBOND 510(k) (K813180) whose applicant gives the manufacturer."
+  - timestamp: '2026-12-21T21:40:43+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Scotchbond Universal product: added PMID:31093618, whose abstract names it Scotchbond Universal (3M Oral Care), as direct support for the manufacturer."
+updated_date: '2026-12-21'

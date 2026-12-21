@@ -1,0 +1,28 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_composite
+  path: kb/materials/resin_based_composite.yaml
+session:
+  id: 2026-12-21T204245Z-claude-code-87b393
+  timestamp: '2026-12-21T20:42:45Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated resin-based composite from DRAFT to PROPOSED
+  details: Rewrote the description from sources and added description_evidence (CFR:872.3690; CC BY review
+    DOI:10.3390/jfb17100513 full text, signed; guideline PMID:39286910; PMID:27452342; DOI:10.1016/j.jdent.2026.106626;
+    PMID:21093034; PMID:25048250; PMID:24683067). Quoted the diluent, filler, silane and photoinitiator
+    composition rows from DOI:10.3390/jfb17100513 and dropped the unquoted 60-80 wt% filler range. Quoted
+    the direct-use indications and replaced the unsourced moisture-control contraindication with the guideline's
+    class V condition (PMID:39286910). Renamed the indirect use to inlays and onlays (veneers had no source)
+    and quoted it (PMID:27452342, PMID:39286910). Read the full text of the CC BY review DOI:10.1038/s41405-026-00399-z
+    (signed) and rewrote the environmental impact entry with the impacts it reports for composite; resolved
+    the KNOWLEDGE_GAP. Quoted the FDA identification. Verified ISO 4049:2019 by its title in PMID:39192908.
+    Added products VarseoSmile Crown plus (K201668) and Grandio blocs (K171200), with exact-name 510(k)s,
+    and Crowntec, Permanent Crown Resin and OnX Tough 2 without (no exact match in openFDA).

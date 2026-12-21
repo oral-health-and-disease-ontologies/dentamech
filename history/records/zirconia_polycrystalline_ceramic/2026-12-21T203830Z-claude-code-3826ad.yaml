@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_polycrystalline_ceramic
+  path: kb/materials/zirconia_polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-21T203830Z-claude-code-3826ad
+  timestamp: '2026-12-21T20:38:30Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Curated to PROPOSED: sourced description and composition, quoted uses, 872.6660 status, four
+    survival rows, standards checked'
+  details: 'Description rewritten with description_evidence. Composition quoted (PMID:33581865, PMID:39884951,
+    PMID:38521694); the unquoted yttria span 3-5 mol% dropped. FPD framework use quoted (PMID:17659331,
+    PMID:29520468); abutment use quoted (PMID:40551320). Four clinical_performance rows reused from Ceramic''s
+    sources (PMID:41489982, PMID:30328190, PMID:29520468, PMID:36104182). Regulatory UNKNOWN entry suggesting
+    872.3690 replaced by 872.6660 (EIH), quoted (issue #35). ISO 6872 and ISO 13356 checked on FDA recognition
+    pages (13356: 2015 third edition, Rec# 8-430, surgical-implant Y-TZP scope; noted). Status PROPOSED.'

@@ -1,0 +1,23 @@
+history_version: 1
+target:
+  kind: record
+  slug: glass_ionomer_cement
+  path: kb/materials/glass_ionomer_cement.yaml
+session:
+  id: 2026-12-21T214101Z-claude-code-d27321
+  timestamp: '2026-12-21T21:41:01Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: PMID:38351604 background sentences typed OTHER; posterior survival drops the unquoted resin
+    composite comparator, says no 6-year figure is given, that compomer is pooled and that newer GIC-based
+    materials may be included; ART survival split into five rows with follow_up_years and the school/clinic
+    variable quoted; Ketac Cem comparison cements quoted; direct restorations evidence names glass ionomer,
+    aim sentence dropped; K897188 and K844845 explained as variants of products PMID:11641841 classes
+    as conventional GIC; setting time value '2-3'.

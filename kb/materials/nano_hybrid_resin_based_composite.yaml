@@ -1,14 +1,299 @@
 id: OHD:0001018
 name: Nano hybrid resin-based composite
-description: A resin-based composite dental restoration material which consist of large particles (0.4 to 5 m) with added nanometer-sized filler particles. Thus they are hybrid materials, not true nanofilled composites.
+description: 'A resin-based composite whose filler particles range from 0.4 to 5.0 µm, with nanometre-sized fillers added, so that it is not truly nanofilled; nanohybrid composites first appeared in the 2000s and are now the dominant category for universal restorative use. Products studied include Grandio, Ceram X duo, Filtek Z250 XT, Filtek Z550 and Spectra ST-HV; Spectra ST-HV is stated to be photo-polymerized. In a comparison of 34 composites, nanohybrids differed from microhybrids as a category only in higher Vickers hardness and lower flexural modulus and filler weight, and no clear mechanical advantage in stress-bearing areas was expected. Two systematic reviews of randomized trials, which pool nanohybrid with nanofilled composites, found clinical performance in posterior teeth comparable to hybrid or microhybrid composites. It is used for direct restorations in anterior and posterior teeth.'
+description_evidence:
+  - reference: DOI:10.1038/s41598-020-72599-y
+    reference_title: Nano-CT as tool for characterization of dental resin composites.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: The predominant size of nano-fillers is 1.0–100.0 nm sized particles, nanohybrids ranging from 0.4 to 5.0 µm. That said, they are therefore not truly nano-filled.
+    explanation: 'Discussion, citing earlier work (so OTHER): the particle-size range of nanohybrids and why they are not nanofilled. Open access, CC BY 4.0; quoted from the full text.'
+  - reference: DOI:10.1038/s41598-020-72599-y
+    reference_title: Nano-CT as tool for characterization of dental resin composites.
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Filler particle sizes decreased between the late 1980s, when hybrid composites were introduced, to the 2000s when nano-fill and nano-hybrid composites first appeared
+    explanation: 'Introduction (background, so OTHER): when nanohybrids appeared.'
+  - reference: PMID:37232686
+    reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: This in vitro study investigated color stability of two photo-polymerized nano-filled and nano-hybrid composite resins
+    explanation: The nanohybrid studied (Spectra ST-HV) is photo-polymerized.
+  - reference: PMID:22392162
+    reference_title: Investigations towards nano-hybrid resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The former two categories differ significantly only with regard to three parameters, with nano-hybrid RBCs showing higher HV respectively lower E(flexural) and filler weight.
+    explanation: Nanohybrid against microhybrid composites as categories.
+  - reference: PMID:22392162
+    reference_title: Investigations towards nano-hybrid resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Only few differences were found between nano-hybrid and micro-hybrid RBCs as a material category and thus, from laboratory tests, no clear advantages in the mechanical stability in stress-bearing areas of nano-hybrid RBCs are expected clinically.
+    explanation: No clear mechanical advantage expected.
+  - reference: PMID:22392162
+    reference_title: Investigations towards nano-hybrid resin-based composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thirty-four RBCs with traditional and new monomer formulation or photo-polymerization initiator technology-15 nano-hybrid, nine micro-hybrid and ten flowable-were therefore considered.
+    explanation: The 34 composites compared.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The clinical performance of nanofilled/nanohybrid composites was found to be comparable to that of traditional composites in the posterior area.
+    explanation: 'PARTIAL: nanofilled and nanohybrid are pooled.'
+  - reference: PMID:32526348
+    reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: No evidence of difference was found between nanofilled/nanohybrid and hybrid composite in any of the clinical parameters evaluated.
+    explanation: 'PARTIAL: nanofilled and nanohybrid are pooled in this conclusion.'
+  - reference: PMID:32526348
+    reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Randomized clinical trials that compared nanofilled/nanohybrid and hybrid composite in direct restoration in posterior teeth were included.
+    explanation: The review pooled randomized trials only.
+  - reference: PMID:29570022
+    reference_title: Do Nanofilled/Nanohybrid Composites Allow for Better Clinical Performance of Direct Restorations Than Traditional Microhybrid Composites? A Systematic Review.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: The present review selected only randomized controlled trials comparing the clinical performance of a nanofilled or nanohybrid composite for direct restorations with that of a microhybrid composite.
+    explanation: The review pooled randomized trials only.
+  - reference: PMID:29533716
+    reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: For each patient, half the number of restorations were performed using a nanohybrid composite (Ceram X duo) and the remaining half used a nanofilled resin composite (Filtek Supreme XT)
+    explanation: Anterior (class IV) use, and Ceram X duo as a nanohybrid.
+  - reference: PMID:19824560
+    reference_title: 'Nanohybrid composite vs. fine hybrid composite in extended class II cavities: clinical and microscopic results after 2 years.'
+    supports: SUPPORT
+    evidence_source: HUMAN_CLINICAL
+    snippet: '30 subjects received 68 direct resin composite restorations (Grandio bonded with Solobond M: n=36, Tetric Ceram bonded with Syntac: n=32)'
+    explanation: Posterior (class II) use. The title compares a nanohybrid with a fine hybrid composite; Grandio is the nanohybrid arm.
+  - reference: PMID:39192908
+    reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: a conventional nano-hybrid composite (Filtek™ Z250 XT)
+    explanation: Filtek Z250 XT as a nanohybrid.
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Nanohybrid composites now represent the dominant category for universal restorative use.'
+    explanation: 'Introduction (background, so OTHER). Open access, CC BY 4.0; quoted from the full text.'
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Filtek™ Z550 (3M ESPE, St. Paul, MN, USA) was introduced in 2012 as a universal nanohybrid'
+    explanation: 'Filtek Z550 as a nanohybrid.'
 record_term:
   id: OHD:0001018
   label: nano hybrid resin-based composite dental restoration material
 category: RESIN_COMPOSITE
+synonyms:
+  - nanohybrid composite
+  - nano-hybrid composite
+  - nanohybrid resin composite
+setting_mechanisms:
+  - LIGHT_CURED
+composition:
+  - name: Filler particles of 0.4 to 5.0 µm with added nanofillers
+    role: FILLER
+    description: Filler particles in the 0.4 to 5.0 µm range, with nanometre-sized particles added; a narrative review describes discrete nanoparticles combined with nanoscale clusters or conventional glass fillers. The filler's chemistry differs by product and is not given for the class.
+    evidence:
+      - reference: DOI:10.1038/s41598-020-72599-y
+        reference_title: Nano-CT as tool for characterization of dental resin composites.
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: The predominant size of nano-fillers is 1.0–100.0 nm sized particles, nanohybrids ranging from 0.4 to 5.0 µm. That said, they are therefore not truly nano-filled.
+        explanation: 'Discussion, citing earlier work (so OTHER).'
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'nanofilled and nanohybrid composites combine discrete nanoparticles with nanoscale clusters or conventional glass fillers to reconcile mechanical reinforcement with a fine, polishable surface'
+        explanation: 'Introduction (background, so OTHER): nanoparticles combined with clusters or conventional glass fillers.'
+  - name: Bis-GMA
+    role: MATRIX
+    chemical:
+      preferred_term: bisphenol A glycidyl methacrylate (Bis-GMA)
+      term:
+        id: CHEBI:34580
+        label: Bisphenol A glycidylmethacrylate
+    description: The nanohybrid of one bleaching study was described as Bis-GMA based; the study measured its release of Bis-GMA, TEGDMA and UDMA. Shown for that product only, not for the class.
+    evidence:
+      - reference: PMID:28785128
+        reference_title: Effect of Laser-assisted and Conventional In-office Bleaching on Monomer Release from Microhybrid and Nanohybrid Composite.
+        supports: PARTIAL
+        evidence_source: IN_VITRO
+        snippet: This study aimed to evaluate the effect of Laser-assisted and conventional in-office bleaching on the release of BIS-GMA, TEGDMA, and UDMA monomers from a nanohybrid and a microhybrid BIS-GMA based composite.
+        explanation: 'PARTIAL: one unnamed nanohybrid product.'
+clinical_uses:
+  - name: Direct anterior restorations (class IV)
+    use_context: DIRECT_RESTORATION
+    procedure:
+      preferred_term: resin filling
+      term:
+        id: OHD:0000042
+        label: resin filling restoration procedure
+    evidence:
+      - reference: PMID:29533716
+        reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The purpose of this study was to evaluate a nanofilled and a nanohybrid composite, in combination with manufacturer-recommended etch-and-rinse adhesives, in class IV cavities.
+        explanation: Class IV restorations with a nanohybrid.
+  - name: Direct posterior restorations (class II)
+    use_context: DIRECT_RESTORATION
+    procedure:
+      preferred_term: resin filling
+      term:
+        id: OHD:0000042
+        label: resin filling restoration procedure
+    evidence:
+      - reference: PMID:19824560
+        reference_title: 'Nanohybrid composite vs. fine hybrid composite in extended class II cavities: clinical and microscopic results after 2 years.'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: To evaluate the clinical behavior of two different resin composites in Class II cavities over a period of 2 years in a controlled prospective split-mouth study.
+        explanation: Class II restorations with Grandio.
+      - reference: DOI:10.1038/s41405-026-00423-2
+        reference_title: 'Clinical performance of low-shrinkage giomer compared to nanohybrid resin composite in proximal restorations after one year: a randomized clinical trial'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Fifty participants with proximal caries in posterior teeth (n = 25) were recruited.
+        explanation: Proximal restorations in posterior teeth with Filtek Z250XT.
+properties:
+  - name: Vickers hardness against microhybrid composites
+    property_type: HARDNESS
+    test_method: Vickers hardness after 24 h in water at 37 °C
+    conditions: In vitro; 15 nanohybrid and 9 microhybrid composites compared as categories
+    description: Nanohybrids as a category had higher Vickers hardness than microhybrids.
+    evidence:
+      - reference: PMID:22392162
+        reference_title: Investigations towards nano-hybrid resin-based composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The former two categories differ significantly only with regard to three parameters, with nano-hybrid RBCs showing higher HV respectively lower E(flexural) and filler weight.
+        explanation: Higher HV.
+      - reference: PMID:22392162
+        reference_title: Investigations towards nano-hybrid resin-based composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Flexural strength, flexural modulus (E(flexural)), indentation modulus, Vickers hardness (HV) and creep were measured after the samples had been stored in water for 24 h at 37°C.
+        explanation: Test conditions.
+  - name: Flexural modulus against microhybrid composites
+    property_type: ELASTIC_MODULUS
+    test_method: Flexural modulus after 24 h in water at 37 °C
+    conditions: In vitro; 15 nanohybrid and 9 microhybrid composites compared as categories
+    description: Nanohybrids as a category had a lower flexural modulus than microhybrids. Several individual nanohybrids still exceeded the microhybrid mean.
+    evidence:
+      - reference: PMID:22392162
+        reference_title: Investigations towards nano-hybrid resin-based composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The former two categories differ significantly only with regard to three parameters, with nano-hybrid RBCs showing higher HV respectively lower E(flexural) and filler weight.
+        explanation: Lower flexural modulus.
+      - reference: PMID:22392162
+        reference_title: Investigations towards nano-hybrid resin-based composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: However, several of the measured nano-hybrid RBCs showed consistently higher mechanical properties than the mean values of the micro-hybrid RBCs.
+        explanation: Spread within the category.
+  - name: Color stability against a nanofilled composite
+    property_type: COLOR_STABILITY
+    test_method: Spectrophotometer, CIE L*a*b* color difference after 4 weeks of daily immersion in tea or cola
+    conditions: In vitro; one nanohybrid (Spectra ST-HV) against one nanofilled composite (Filtek Z350), three light-curing modes
+    description: The nanofilled composite was more color-stable than the nanohybrid in both staining media.
+    evidence:
+      - reference: PMID:37232686
+        reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Nano-filled composite resin was more color-stable than nano-hybrid composite resin (P < .001), regardless of the staining media.
+        explanation: The comparison.
+      - reference: PMID:37232686
+        reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'nano-filled (Filtek Z350, shade A1, 3M ESPE) and nano-hybrid (Spectra ST-HV, shade A1, Dentsply Sirona) composite resins'
+        explanation: The two products.
+      - reference: PMID:37232686
+        reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: one group was stored in tea and the other group was stored in cola, each 1 hour daily for 4 weeks
+        explanation: Staining protocol.
+      - reference: PMID:37232686
+        reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Specimens of each resin type were photopolymerized using the following polymerization modes: LED conventional, ramp, and pulse'
+        explanation: The three light-curing modes.
+      - reference: PMID:37232686
+        reference_title: The Effect of Different Immersion Media, Polymerization Modes, and Brushing on the Color Stability of Different Composite Resins.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: baseline color of the specimens was evaluated using a spectrophotometer (Easyshade V, VITA), and color change was evaluated using the CIE L*a*b* formula
+        explanation: Measurement method.
+  - name: Water sorption, Filtek Z250 XT
+    property_type: WATER_SORPTION
+    test_method: ISO 4049:2019
+    conditions: In vitro; Filtek Z250 XT against a single-shade composite (Omnichroma), five disks each
+    description: Filtek Z250 XT met the ISO 4049:2019 requirements, with water sorption comparable to Omnichroma.
+    evidence:
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The study concluded that the single-shade resin composite (Omnichroma) and the conventional nano-hybrid composite (Filtek™ Z250 XT) are following the requirements of ISO 4049:2019.
+        explanation: Meets the standard.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The findings showed that the values of Wsl and Wsp of both materials are comparable and revealed no statistically significant difference (P > 0.05).
+        explanation: Wsp comparable to Omnichroma.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Five disks were prepared of each material with dimensions of 15 ± 1 mm in diameter and 1 ± 0.1 mm in thickness, as per ISO 4049:2019.
+        explanation: Five disks of each material.
+  - name: Water solubility, Filtek Z250 XT
+    property_type: SOLUBILITY
+    test_method: ISO 4049:2019
+    conditions: In vitro; Filtek Z250 XT against a single-shade composite (Omnichroma), five disks each
+    description: Filtek Z250 XT met the ISO 4049:2019 requirements, with water solubility comparable to Omnichroma.
+    evidence:
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The study concluded that the single-shade resin composite (Omnichroma) and the conventional nano-hybrid composite (Filtek™ Z250 XT) are following the requirements of ISO 4049:2019.
+        explanation: Meets the standard.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The findings showed that the values of Wsl and Wsp of both materials are comparable and revealed no statistically significant difference (P > 0.05).
+        explanation: Wsl comparable to Omnichroma.
+      - reference: PMID:39192908
+        reference_title: Water Sorption and Solubility of Highly Aesthetic Single-Shade Nano-Hybrid Resin Composites.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Five disks were prepared of each material with dimensions of 15 ± 1 mm in diameter and 1 ± 0.1 mm in thickness, as per ISO 4049:2019.
+        explanation: Five disks of each material.
 clinical_performance:
   - name: Success of proximal restorations at 12 months (Filtek Z250XT)
     measure_type: SUCCESS_RATE
-    value: 96%
+    value: '96'
     unit: percent
     follow_up_years: 1
     population: Randomized clinical trial of proximal restorations in posterior teeth with proximal caries; 25 of 50 participants received Filtek Z250XT, assessed with revised FDI criteria at baseline, 6 and 12 months
@@ -71,14 +356,198 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Wear was assessed after 12 months by using 3D inspection and metrology software
         explanation: How wear was measured.
+  - name: Cumulative success of class IV restorations at 5 years (Ceram X duo)
+    measure_type: SUCCESS_RATE
+    value: '89.7'
+    unit: percent
+    follow_up_years: 5
+    population: Class IV restorations in 34 patients aged 14 to 46 years, half with a nanohybrid (Ceram X duo) and half with a nanofilled composite (Filtek Supreme XT); three Ceram X duo restorations failed
+    comparator: Nanofilled composite (Filtek Supreme XT), 86.2%; no significant difference at any recall
+    description: Fracture was the main cause of failure.
+    evidence:
+      - reference: PMID:29533716
+        reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The cumulative success rates for the Filtek Supreme XT and Ceram X duo restorations after five years were 86.2% and 89.7%, respectively.
+        explanation: Success of both arms.
+      - reference: PMID:29533716
+        reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Thirty-four patients aged 14-46 years (mean age, 27.1 years) comprised the study group.
+        explanation: Population.
+      - reference: PMID:29533716
+        reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Four Filtek Supreme XT and three Ceram X duo restorations failed. There was no statistically significant difference between the nanofilled and nanohybrid composites at any of the evaluation periods for any of the parameters evaluated.
+        explanation: Failures and the comparison.
+      - reference: PMID:29533716
+        reference_title: Five-year Clinical Evaluation of a Nanofilled and a Nanohybrid Composite in Class IV Cavities.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Fracture was the main cause of restoration failure.
+        explanation: Failure mode.
+  - name: Survival of extended class II restorations at 2 years (Grandio)
+    measure_type: SURVIVAL_RATE
+    value: '100'
+    unit: percent
+    follow_up_years: 2
+    population: 36 Grandio restorations in extended class II cavities, all replacement restorations, in a split-mouth study of 30 subjects in one private practice
+    comparator: Fine hybrid composite (Tetric Ceram), also 100%; no significant difference
+    description: Marginal integrity, tooth and restoration integrity and proximal contact deteriorated significantly over time in both groups. Under the microscope Tetric Ceram had more perfect margins.
+    evidence:
+      - reference: PMID:19824560
+        reference_title: 'Nanohybrid composite vs. fine hybrid composite in extended class II cavities: clinical and microscopic results after 2 years.'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Both recall rate and survival rate were 100% after 2 years of clinical service. No significant difference was found between the restorative materials (P > 0.05; Mann-Whitney U-test).
+        explanation: Survival and comparison.
+      - reference: PMID:19824560
+        reference_title: 'Nanohybrid composite vs. fine hybrid composite in extended class II cavities: clinical and microscopic results after 2 years.'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: '30 subjects received 68 direct resin composite restorations (Grandio bonded with Solobond M: n=36, Tetric Ceram bonded with Syntac: n=32) by one dentist in a private practice. All restorations were replacement restorations'
+        explanation: Population.
+      - reference: PMID:19824560
+        reference_title: 'Nanohybrid composite vs. fine hybrid composite in extended class II cavities: clinical and microscopic results after 2 years.'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: A significant deterioration was found over time for marginal integrity, tooth integrity, restoration integrity and proximal contact (P < 0.05; Friedman test). SLM and SEM analysis of restoration margins only revealed differences in the amount of detectable perfect margins, in favor of Tetric Ceram (P < 0.05).
+        explanation: Deterioration and margins.
+  - name: Clinical performance against hybrid composites, posterior teeth (pooled with nanofilled)
+    measure_type: OTHER
+    value: no significant difference
+    population: Randomized trials of direct posterior restorations; 28 studies, none at low risk of bias
+    comparator: Hybrid composites
+    description: 'Recorded as OTHER: a pooled comparison, not a rate. The review ran separate nanohybrid-against-hybrid meta-analyses for surface texture and color match, but its conclusion pools nanofilled and nanohybrid composites.'
+    evidence:
+      - reference: PMID:32526348
+        reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+        supports: PARTIAL
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Meta-analyses of different pairs (nanofilled vs. hybrid and nanohybrid vs. hybrid composite) were conducted for surface texture and color match and other secondary outcomes at different follow-ups, using a random effects model.
+        explanation: Nanohybrid against hybrid was analysed as its own pair.
+      - reference: PMID:32526348
+        reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+        supports: PARTIAL
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: For the primary and secondary outcomes variables no significant differences were detected between nanofilled/nanohybrid restorations and hybrid composite restorations in any of the study follow-ups (p > 0.08).
+        explanation: 'PARTIAL: the result is stated for nanofilled and nanohybrid together.'
+      - reference: PMID:32526348
+        reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'STUDY SELECTION: 28 studies remained. No study was considered to be at low RoB'
+        explanation: Number and quality of studies.
+      - reference: PMID:32526348
+        reference_title: 'Nanofilled/nanohybrid and hybrid resin-based composite in patients with direct restorations in posterior teeth: A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Randomized clinical trials that compared nanofilled/nanohybrid and hybrid composite in direct restoration in posterior teeth were included.
+        explanation: The population is randomized trials of direct posterior restorations.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3690'
+    regulation_title: Tooth shade resin material
+    device_class: CLASS_II
+    product_codes:
+      - EBF
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+    approved_uses:
+      - name: Restoration of carious lesions or structural defects in teeth
+        use_context: DIRECT_RESTORATION
+        procedure:
+          preferred_term: resin filling
+          term:
+            id: OHD:0000042
+            label: resin filling restoration procedure
+    notes: FDA does not classify composites by filler size; nanohybrid composites are cleared as tooth shade resin material, as the Grandio 510(k)s under products show.
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3690
+    evidence:
+      - reference: CFR:872.3690
+        reference_title: 21 CFR 872.3690 Tooth shade resin material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.
+        explanation: The identification.
+      - reference: CFR:872.3690
+        reference_title: 21 CFR 872.3690 Tooth shade resin material
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Class II.
+        explanation: Classification paragraph; no 510(k) exemption is stated.
+      - reference: FDA_PRODUCT_CODE:EBF
+        reference_title: Material, Tooth Shade, Resin
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: EBF Device name: Material, Tooth Shade, Resin Device class: 2 Regulation number: 872.3690 Submission type: 1'
+        explanation: Device name, class and regulation of product code EBF. Submission type 1 is 510(k).
+      - reference: FDA_PMN:K030915
+        reference_title: GRANDIO
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690'
+        explanation: A nanohybrid (Grandio, PMID:19824560) cleared under EBF.
+standards:
+  - identifier: ISO 4049:2019
+    title: Dentistry - Polymer-based restorative materials
+    organization: ISO
 products:
   - name: Filtek Z250XT
     manufacturer: 3M ESPE
-    description: Nano-hybrid universal composite; its 12-month results as the comparator arm of a giomer trial are from DOI:10.1038/s41405-026-00423-2. No 510(k) record was looked up.
+    description: Nano-hybrid universal composite; its 12-month results as the comparator arm of a giomer trial are from DOI:10.1038/s41405-026-00423-2, and its water sorption and solubility under ISO 4049:2019 from PMID:39192908. openFDA lists no 510(k) under this name, searched by name and by 3M applicants.
+  - name: Grandio
+    manufacturer: Voco GmbH
+    description: Nanohybrid composite whose 2-year survival in extended class II cavities is from PMID:19824560. Two 510(k)s are named GRANDIO exactly; the manufacturer is their applicant.
+    submissions:
+      - agency: FDA
+        submission_number: K030915
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2003-05-30'
+        product_code: EBF
+        regulation_number: '872.3690'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K030915
+        evidence:
+          - reference: FDA_PMN:K030915
+            reference_title: 'GRANDIO'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K030915 Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2003-05-30 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+      - agency: FDA
+        submission_number: K051867
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2005-07-27'
+        product_code: EBF
+        regulation_number: '872.3690'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051867
+        evidence:
+          - reference: FDA_PMN:K051867
+            reference_title: 'GRANDIO'
+            supports: SUPPORT
+            evidence_source: REGULATORY_DOCUMENT
+            snippet: '510(k) number: K051867 Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2005-07-27 Decision: Substantially Equivalent'
+            explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
+  - name: Ceram X duo
+    description: Nanohybrid composite whose 5-year class IV success is from PMID:29533716. The closest 510(k) name is CERAM X UNIVERSAL MANO-CERAMIC RESTORATIVE (sic, as in the FDA record) (K052097), not an exact match, so none is attached. Its source does not name the manufacturer, so none is given.
+  - name: Filtek Z550
+    manufacturer: 3M ESPE
+    description: Universal nanohybrid introduced in 2012, the representative material of the narrative review DOI:10.3390/jfb17100513. openFDA lists no 510(k) under this name.
+  - name: Spectra ST-HV
+    manufacturer: Dentsply Sirona
+    description: Nanohybrid composite whose color stability against a nanofilled composite is from PMID:37232686. openFDA lists TPH Spectra ST Flowable Composite Restorative (K182288) and TPH Spectra+ Universal Composite Restorative (K162107), neither an exact match, so none is attached.
+notes: Most comparisons here are of single products, named in each entry, and the two systematic reviews pool nanohybrid with nanofilled composites. OHD's definition (0.4 to 5 µm particles with added nanofillers) matches the size range quoted from DOI:10.1038/s41598-020-72599-y. LIGHT_CURED rests on PMID:37232686, which calls its nanohybrid (Spectra ST-HV) photo-polymerized; no source cited here states light curing for the class or for the other products.
 parents:
   - OHD:0000036
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -140,4 +609,76 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Added evidence from DOI:10.1038/s41405-026-00423-2 to clinical_performance[1].
-updated_date: '2026-12-04'
+  - timestamp: '2026-12-21T20:36:56+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten from sources with description_evidence (filler size range and timing from the CC BY full text of DOI:10.1038/s41598-020-72599-y; category comparison PMID:22392162; pooled reviews PMID:29570022, PMID:32526348); added synonyms, LIGHT_CURED, composition (filler, Bis-GMA), class IV and class II uses, hardness, flexural modulus, color stability, water sorption and solubility, two clinical trials (PMID:29533716, PMID:19824560) and the pooled review, FDA 872.3690/EBF with the identification quoted, ISO 4049:2019, and products Grandio (K030915, K051867), Ceram X duo and Spectra ST-HV; Filtek Z250XT looked up in openFDA (no 510(k))."
+  - timestamp: '2026-12-21T20:42:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added the dominant-category statement, the filler description and Filtek Z550 from the CC BY narrative review DOI:10.3390/jfb17100513 (signed)."
+  - timestamp: '2026-12-21T21:35:39+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description no longer says every listed product is light-cured; only Spectra ST-HV is stated photo-polymerized (PMID:37232686). Notes say what LIGHT_CURED rests on."
+  - timestamp: '2026-12-21T21:35:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Flexural modulus row: dropped filler weight, a second property, from the description."
+  - timestamp: '2026-12-21T21:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Bis-GMA composition: description now says the study measured monomer release, as its aim states, rather than that the product released them."
+  - timestamp: '2026-12-21T21:36:17+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Quoted the randomized-trial inclusion criteria of PMID:32526348 and PMID:29570022 for the description, and of PMID:32526348 for the pooled clinical performance row's population."
+  - timestamp: '2026-12-21T21:36:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "PMID:19824560 explanation no longer says the title names Grandio; the title compares a nanohybrid with a fine hybrid, and Grandio is the nanohybrid arm."
+  - timestamp: '2026-12-21T21:36:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Color stability row: quoted the staining protocol, the three curing modes and the measurement method from PMID:37232686."
+  - timestamp: '2026-12-21T21:36:57+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Water sorption and solubility rows: quoted the specimen count (five disks of each material) from PMID:39192908."
+  - timestamp: '2026-12-21T21:37:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Filtek Z250XT 12-month success: value '96' without the percent sign, which the unit carries."
+  - timestamp: '2026-12-21T21:37:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ceram X duo product: marked MANO-CERAMIC as FDA's own spelling (K052097)."
+  - timestamp: '2026-12-21T21:37:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Spectra ST-HV product: full FDA device names for K182288 and K162107, read from openFDA."
+updated_date: '2026-12-21'

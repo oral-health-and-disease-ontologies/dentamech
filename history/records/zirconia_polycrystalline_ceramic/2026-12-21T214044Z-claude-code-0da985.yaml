@@ -1,0 +1,24 @@
+history_version: 1
+target:
+  kind: record
+  slug: zirconia_polycrystalline_ceramic
+  path: kb/materials/zirconia_polycrystalline_ceramic.yaml
+session:
+  id: 2026-12-21T214044Z-claude-code-0da985
+  timestamp: '2026-12-21T21:40:44Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: 'Description: dropped unquoted tetragonal-phase generalization; most grades yttria-stabilized,
+    one implant study also magnesia-stabilized (PMID:41046619 quote added); yttria row names 3Y/4Y/5Y
+    grades; implant crown population clarified (35 studies, both crown types); FDP objectives snippet
+    extended through the veneer; retrospective design quoted (PMID:36104182); chewing-simulator preconditioning
+    quoted (PMID:41151461); implant context quoted on two implant rows (PMID:41046619); regulatory note
+    history sentence removed; PMID:17659331 retyped OTHER in two places and clinical_uses[0] renamed Crowns,
+    CAD/CAM.'

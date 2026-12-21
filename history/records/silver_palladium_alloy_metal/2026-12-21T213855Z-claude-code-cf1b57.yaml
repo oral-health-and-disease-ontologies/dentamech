@@ -1,0 +1,20 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_palladium_alloy_metal
+  path: kb/materials/silver_palladium_alloy_metal.yaml
+session:
+  id: 2026-12-21T213855Z-claude-code-cf1b57
+  timestamp: '2026-12-21T21:38:55Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: Received the Aurolite 2B ISO 22674 ion release row from Noble metal, with a test-method quote
+    (PMID:32490402); added ISO 22674 to standards and corrected the Standards note; regulatory notes record
+    the EJT clearance of Aurolite 2B (K940434).

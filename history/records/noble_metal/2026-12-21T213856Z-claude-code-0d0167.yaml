@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: noble_metal
+  path: kb/materials/noble_metal.yaml
+session:
+  id: 2026-12-21T213856Z-claude-code-0d0167
+  timestamp: '2026-12-21T21:38:56Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Review fixes for #135'
+  details: Moved the Pd-Ag ISO 22674 ion release row to Silver-palladium alloy metal; description and
+    notes say the sources use noble in the broad sense; cytotoxicity wording covers high-noble, noble
+    and silver-based alloys (PMID:7710632); Pd-Cu/Pd-Co bond row notes unstated noble content; NobleCrown
+    NF wording and dental 510(k) phrasing; regulatory notes explain excluded EIT.
