@@ -514,7 +514,7 @@ regulatory_status:
       - name: Application to a tooth to protect the pulp
         use_context: LINER_OR_BASE
     source_url: https://www.ecfr.gov/current/title-21/section-872.3275
-    notes: The regulation does not name glass ionomer. EMA is recorded because a glass ionomer luting cement, KETAC-CEM MAXICAP (K897188), was cleared under it; glass ionomer 510(k)s also appear under other codes (ESPE KETAC-BOND, K844845, under EBD, 872.3310), so a particular product's code should be read from its own 510(k).
+    notes: The regulation does not name glass ionomer. EMA is recorded because KETAC-CEM MAXICAP (K897188), a variant of Ketac Cem, which PMID:11641841 classes as a conventional glass ionomer cement, was cleared under it; FDA's records do not say glass ionomer. Variants of glass ionomer products also appear under other codes (ESPE KETAC-BOND, K844845, a variant of Ketac Bond, under EBD, 872.3310), so a particular product's code should be read from its own 510(k).
     evidence:
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
@@ -539,13 +539,13 @@ regulatory_status:
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: '510(k) number: K897188 Device name: KETAC-CEM MAXICAP Applicant: Espe GmbH (Us) Product code: EMA Regulation number: 872.3275 Decision date: 1990-03-27 Decision: Substantially Equivalent'
-        explanation: A glass ionomer luting cement cleared under EMA. Read 2026-12-21 through openFDA.
+        explanation: A variant of Ketac Cem, a conventional glass ionomer cement in PMID:11641841, cleared under EMA; the FDA record does not say glass ionomer. Read 2026-12-21 through openFDA.
       - reference: FDA_PMN:K844845
         reference_title: ESPE KETAC-BOND
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
         snippet: '510(k) number: K844845 Device name: ESPE KETAC-BOND Applicant: Espe GmbH (Us) Product code: EBD Regulation number: 872.3310 Decision date: 1985-08-19 Decision: Substantially Equivalent'
-        explanation: A glass ionomer cleared under EBD (872.3310), not EMA. Read 2026-12-21 through openFDA.
+        explanation: A variant of Ketac Bond, a conventional glass ionomer cement in PMID:11641841, cleared under EBD (872.3310), not EMA; the FDA record does not say glass ionomer. Read 2026-12-21 through openFDA.
 adverse_effects:
   - name: Environmental impact
     effect_category: ENVIRONMENTAL
@@ -711,4 +711,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Posterior survival row: says the review's GIC category may include newer GIC-based materials, quoted from PMID:35221127."
+  - timestamp: '2026-12-21T21:40:05+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory notes and 510(k) explanations: K897188 and K844845 are variants of Ketac Cem and Ketac Bond, which PMID:11641841 classes as conventional glass ionomer cements; the FDA records do not say glass ionomer."
 updated_date: '2026-12-21'
