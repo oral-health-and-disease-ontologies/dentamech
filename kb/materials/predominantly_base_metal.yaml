@@ -301,6 +301,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Tensile strength of new alloy showed no statistically significant difference (p-value>0.05) from recast alloy
         explanation: Result.
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: divided into two groups- 100 specimens of new alloy and 100 specimens of recast alloys, which were tested for tensile strength on universal testing machine and surface roughness on surface roughness tester.
+        explanation: Specimens and test methods.
   - name: Surface roughness of recast nickel-chromium alloy
     property_type: OTHER
     test_method: Surface roughness tester
@@ -319,6 +325,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Within the limitations of the study it is concluded that the tensile strength will not be affected by recasting of nickel-chromium alloy whereas surface roughness increases markedly.
         explanation: Conclusion.
+      - reference: PMID:26393194
+        reference_title: Evaluation of Surface Roughness and Tensile Strength of Base Metal Alloys Used for Crown and Bridge on Recasting (Recycling).
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: divided into two groups- 100 specimens of new alloy and 100 specimens of recast alloys, which were tested for tensile strength on universal testing machine and surface roughness on surface roughness tester.
+        explanation: Specimens and test methods.
   - name: Ion release of cobalt-chromium alloys under the ISO 22674 corrosion test
     property_type: CORROSION_RESISTANCE
     test_method: Static immersion test of ISO 22674:2016 and an experimental dynamic test, in lactic acid solution at pH 2.3
@@ -535,4 +547,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Ni-Cr porcelain bond row: quoted the specimens and the loading (PMID:26929487); test_method now says compressive load, reported as shear bond strength. Review of #135."
+  - timestamp: '2026-12-21T21:36:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Recast Ni-Cr tensile strength and surface roughness rows: quoted the specimen groups and test machines (PMID:26393194) behind test_method and conditions. Review of #135."
 updated_date: '2026-12-21'
