@@ -56,7 +56,7 @@ properties:
     value: 182.72 ± 1.5
     unit: MPa
     test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
-    conditions: In vitro; sol-gel derived lithium disilicate powder stirred at 400 rpm, pressureless sintered
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
     description: The best of four stirring speeds (200, 400, 600 and 1000 rpm). At 400 rpm the ceramic also had the highest relative density (94.01%). The authors link the differences between speeds to the aspect ratio of the lithium disilicate crystals.
     evidence:
       - reference: PMID:41043217
@@ -82,7 +82,7 @@ properties:
     value: 3.84 ± 0.20
     unit: GPa
     test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
-    conditions: In vitro; sol-gel derived lithium disilicate powder stirred at 400 rpm, pressureless sintered
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
     description: Hardness at the best of four stirring speeds (200, 400, 600 and 1000 rpm).
     evidence:
       - reference: PMID:41043217
@@ -102,7 +102,7 @@ properties:
     value: 3.07 ± 0.17
     unit: MPa·m½
     test_method: Mechanical testing of sintered specimens; the abstract does not name the test methods
-    conditions: In vitro; sol-gel derived lithium disilicate powder stirred at 400 rpm, pressureless sintered
+    conditions: In vitro; lithium disilicate made by sol-gel synthesis stirred at 400 rpm, then pressureless sintered
     description: Fracture toughness at the best of four stirring speeds (200, 400, 600 and 1000 rpm).
     evidence:
       - reference: PMID:41043217
@@ -165,3 +165,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #133: split the combined row into flexural strength, hardness and fracture toughness rows, each with its own value and unit."
+  - timestamp: '2026-12-21T17:55:19+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: conditions say the sol-gel synthesis was stirred at 400 rpm, not a powder."
