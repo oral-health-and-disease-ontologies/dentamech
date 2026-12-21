@@ -454,8 +454,8 @@ regulatory_status:
         reference_title: 21 CFR 872.3640 Endosseous dental implant
         supports: SUPPORT
         evidence_source: REGULATORY_DOCUMENT
-        snippet: 'The root-form endosseous dental implant is characterized by four geometrically distinct types: Basket, screw, solid cylinder, and hollow cylinder.'
-        explanation: Root-form implants are class II with special controls.
+        snippet: The device is classified as class II if it is a root-form endosseous dental implant.
+        explanation: Root-form implants (DZE) are class II; the root-form guidance document is their special control.
       - reference: CFR:872.3640
         reference_title: 21 CFR 872.3640 Endosseous dental implant
         supports: SUPPORT
@@ -602,4 +602,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Added the blade-form special controls of 21 CFR 872.3640(b)(2) to the 872.3640 entry, with a quote that blade-form implants are class II, since product code NRQ (blade-form) is listed (review of #135)."
+  - timestamp: '2026-12-21T21:35:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Replaced the 872.3640 quote on the four root-form types with the sentence that classifies root-form implants as class II, which is what the explanation claimed (review of #135)."
 updated_date: '2026-12-21'
