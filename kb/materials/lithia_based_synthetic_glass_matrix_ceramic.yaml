@@ -429,7 +429,7 @@ properties:
     unit: N
     test_method: Chewing simulation (50 N, 4 Hz, 300,000 cycles), then lateral cyclic loading at 2 Hz rising from 50 N to 500 N over 8 h until failure; Weibull analysis
     conditions: In vitro; CAD/CAM occlusal veneers on natural lower molars (n = 10 per material), against Vita Enamic and Bruxzir
-    description: All veneers survived the chewing simulation and all failed under the lateral loading. Lithium disilicate had the lowest failure load of the three and a Weibull modulus of 1.21, between the hybrid ceramic (1.77) and zirconia (1.14).
+    description: All veneers survived the chewing simulation and all failed under the lateral loading. Lithium disilicate had the lowest mean failure load of the three, significantly below zirconia only (the abstract reports no other significant difference), and a Weibull modulus of 1.21, between the hybrid ceramic (1.77) and zirconia (1.14).
     evidence:
       - reference: PMID:41151461
         reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
@@ -1486,6 +1486,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "JMBBM batch: added biaxial flexural strength and modulus of IPS e.max CAD (PMID:40972242) and the bruxism-simulating fatigue failure load of e.max CAD occlusal veneers (PMID:41151461), from abstracts."
+  - timestamp: '2026-12-21T17:33:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: veneer fatigue row says the lower mean failure load is significant only against zirconia."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
