@@ -128,7 +128,7 @@ composition:
       term:
         id: CHEBI:757021
         label: bismuth oxide
-    description: Added 4 to 1 to Portland cement so the material shows on a radiograph; 19.8% of ProRoot MTA. Present in ProRoot MTA and MTA Angelus; other calcium silicate cements use zirconium oxide or tantalum oxide instead. It is the cause of discoloration (see adverse_effects).
+    description: Added 4 to 1 to Portland cement so the material shows on a radiograph; 19.8% of ProRoot MTA. Present in ProRoot MTA and MTA Angelus; other calcium silicate cements use zirconium oxide or tantalum oxide instead. In vitro it changes color in contact with collagen and with sodium hypochlorite (see adverse_effects).
     evidence:
       - reference: PMID:20351970
         reference_title: The chemical composition of mineral trioxide aggregate.
@@ -756,4 +756,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Removed the synonym calcium silicate cement, which names the broader class MTA belongs to, not MTA itself."
+  - timestamp: '2026-12-21T21:35:32+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Bismuth oxide no longer called the cause of discoloration; it now says what the in vitro studies found, a color change in contact with collagen and with sodium hypochlorite."
 updated_date: '2026-12-21'
