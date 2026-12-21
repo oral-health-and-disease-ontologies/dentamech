@@ -1,0 +1,144 @@
+id: dentamech:fe3e5e41-396c-4f5b-9ca6-873910400064
+name: Niobium pentoxide-doped 3Y-TZP made by vat photopolymerization
+status: PROPOSED
+category: CERAMIC
+experimental: true
+purpose: RESTORATIVE
+restorative_class: CERAMIC
+description: An experimental 3Y-TZP doped with niobium pentoxide (Nb2O5) and shaped by vat photopolymerization, then sintered at 1500 °C. In the one study curated, 0.3 wt% Nb2O5 raised fracture toughness from 4.36 to 7.52 MPa·m½ over the undoped 3Y-TZP made the same way, while higher doping lowered flexural strength and hardness and raised the monoclinic content. Doping also made the ceramic age faster in steam. The authors frame 3Y-TZP as a material for dental restorations and implants; no dental use of the doped ceramic was tested.
+description_evidence:
+  - reference: PMID:41027093
+    reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+    explanation: Material, doping levels and processing.
+  - reference: PMID:41027093
+    reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'Mechanical testing revealed that low Nb2O5 doping (0.3 wt%) significantly improved fracture toughness (from 4.36 to 7.52 MPa m1/2), while higher doping levels led to a decline in flexural strength (from 999.68 to 380.23 MPa) and hardness (from 12.71 to 9.51 GPa).'
+    explanation: Toughness gain at low doping; strength and hardness loss at higher doping.
+  - reference: PMID:41027093
+    reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'These results highlight a trade-off between improved toughness and hydrothermal degradation in Nb2O5-doped 3Y-TZP ceramics prepared by VPP.'
+    explanation: The authors summary.
+  - reference: DOI:10.1016/j.jmbbm.2025.107209
+    reference_title: 'Vat photopolymerization of Nb2O5-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'ceramic material is an increasingly important biomaterial for dental restorations and implants'
+    explanation: Scope basis; the abstract does not mention dentistry, but the introduction places 3Y-TZP among dental restoration and implant materials.
+synonyms:
+  - Nb2O5-doped 3Y-TZP
+parents:
+  - OHD:0001035
+setting_mechanisms:
+  - ADDITIVE_MANUFACTURING
+  - SINTERING
+composition:
+  - name: Yttria-stabilized tetragonal zirconia (3 mol% yttria)
+    role: MATRIX
+    chemical:
+      preferred_term: 3 mol% yttria-stabilized zirconia
+      term:
+        id: CHEBI:747200
+        label: zirconium dioxide
+    description: The 3Y-TZP base ceramic. Yttria is the stabilizer; ChEBI has no yttrium oxide term (searched), so only zirconium dioxide is bound.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+        explanation: The base ceramic.
+  - name: Niobium pentoxide dopant
+    role: OTHER
+    proportion: 0.3, 0.6 or 1.2 wt% (0 in the undoped control)
+    chemical:
+      preferred_term: niobium pentoxide (Nb2O5)
+    description: The dopant whose level the study varied. ChEBI returned no niobium pentoxide term (searched "niobium pentoxide", "diniobium pentaoxide", "niobium oxide"), so it is unbound.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+        explanation: Dopant and levels.
+properties:
+  - name: Fracture toughness, flexural strength and hardness by Nb2O5 level
+    property_type: FRACTURE_TOUGHNESS
+    value: 4.36 to 7.52
+    unit: MPa·m½
+    test_method: Mechanical testing of VPP-printed, sintered specimens; the abstract does not name the test methods
+    conditions: In vitro; 3Y-TZP with 0 to 1.2 wt% Nb2O5, printed by vat photopolymerization and sintered at 1500 °C
+    description: Toughness rose from 4.36 (undoped) to 7.52 MPa·m½ at 0.3 wt% Nb2O5. Higher doping lowered flexural strength from 999.68 to 380.23 MPa and hardness from 12.71 to 9.51 GPa; the abstract does not say at which doping level the lowest values were reached.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'In this study, 3 mol% yttria-stabilized tetragonal zirconia polycrystals (3Y-TZP) ceramics with four levels of Niobium pentoxide (Nb2O5) doping (0, 0.3, 0.6, and 1.2 wt%) were fabricated using vat photopolymerization (VPP) and subsequently sintered at 1500 °C.'
+        explanation: Specimens.
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Mechanical testing revealed that low Nb2O5 doping (0.3 wt%) significantly improved fracture toughness (from 4.36 to 7.52 MPa m1/2), while higher doping levels led to a decline in flexural strength (from 999.68 to 380.23 MPa) and hardness (from 12.71 to 9.51 GPa).'
+        explanation: Measured values.
+  - name: Monoclinic phase content and grain size by Nb2O5 level
+    property_type: OTHER
+    test_method: X-ray diffraction and scanning electron microscopy
+    conditions: In vitro; 3Y-TZP with 0 to 1.2 wt% Nb2O5, printed by vat photopolymerization and sintered at 1500 °C
+    description: Monoclinic content after sintering rose from 1.03 to 37.60 wt% and grain size from 0.433 to 0.558 μm as doping increased.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'X-ray diffraction revealed an increase in monoclinic phase content with increasing Nb2O5 doping (from 1.03 wt% to 37.60 wt% m-ZrO2). SEM analysis showed grain growth from 0.433 to 0.558 μm with increasing dopant content.'
+        explanation: Measured phase content and grain size.
+  - name: Hydrothermal aging resistance
+    property_type: OTHER
+    test_method: Accelerated aging at 134 °C and 0.2 MPa for up to 50 h
+    conditions: In vitro; 3Y-TZP with 0 to 1.2 wt% Nb2O5, printed by vat photopolymerization and sintered
+    description: Nb2O5 promoted the tetragonal-to-monoclinic transformation during aging, raising monoclinic content and surface roughness, so the doped ceramics aged less well.
+    evidence:
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Accelerated aging tests (134 °C/0.2 MPa, for up to 50 h) demonstrated that Nb2O5 addition promoted t→m transformation, increasing monoclinic content and surface roughness, ultimately reduced aging stability.'
+        explanation: Aging result.
+      - reference: PMID:41027093
+        reference_title: "Vat photopolymerization of Nb(2)O(5)-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'These results highlight a trade-off between improved toughness and hydrothermal degradation in Nb2O5-doped 3Y-TZP ceramics prepared by VPP.'
+        explanation: The authors summary.
+notes: 'One study (PMID:41027093, DOI:10.1016/j.jmbbm.2025.107209); only its first page was available, so the values come from the PubMed abstract, and the test methods are not recorded. The undoped 3Y-TZP is the authors own VPP-printed control, so its values are recorded here as comparisons and not on the 3Y-TZP record. The parent is 3Y-TZP zirconia ceramic (OHD:0001035), the base ceramic of every group. Scope rests on the introduction quote: 3Y-TZP is a dental restoration and implant material, and this is an experimental 3Y-TZP.'
+discussions:
+  - discussion_id: nb2o5-doped-3y-tzp-methods-and-dental-use
+    kind: KNOWLEDGE_GAP
+    status: OPEN
+    attaches_to:
+      - properties
+    prompt: Which tests gave the toughness, strength and hardness values, and at which Nb2O5 level was the lowest strength reached? The full text was not available. Has any Nb2O5-doped 3Y-TZP been tested as a dental restoration?
+    rationale: The record rests on one abstract.
+creation_date: '2026-12-21'
+updated_date: '2026-12-21'
+curation_history:
+  - timestamp: '2026-12-21T16:24:09+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: CREATE
+    description: Scaffolded with `just new-record`.
+  - timestamp: '2026-12-21T16:25:46+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated from one study (PMID:41027093), abstract and first page only: description, composition, three properties, notes and a knowledge gap; DRAFT to PROPOSED."

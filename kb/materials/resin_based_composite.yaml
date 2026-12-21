@@ -703,6 +703,80 @@ properties:
         evidence_source: IN_VITRO
         snippet: Specimens were stored in water for 24 h at 36 °C prior to three-point bending, hardness testing, and cyclic flexural fatigue.
         explanation: Water storage.
+  - name: Biaxial flexural strength and modulus, a 3D-printed composite (Crown X) against four CAD/CAM materials
+    property_type: FLEXURAL_STRENGTH
+    value: 156.55 ± 30.88
+    unit: MPa
+    test_method: Biaxial flexural test on discs (n = 20, 12 mm diameter, 1 mm thick), alone and bonded to a dentin analog (NEMA G10); finite element analysis
+    conditions: In vitro; the 3D-printed resin-based composite Crown X against Emax CAD, Empress CAD, Vita Enamic and Lava Ultimate
+    description: Tested alone, Crown X had the second-highest strength of the five but the lowest modulus (10.77 ± 0.40 GPa). Bonded to the dentin analog it ranked last. In the finite element model, lower-modulus materials passed more stress to the dentin analog. The abstract does not name Crown X's maker.
+    evidence:
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped specimens (n = 20, d = 12 mm, t = 1 mm) were fabricated. BFS and BFM were measured using biaxial flexural testing. Additional specimens were bonded to dentin analog (NEMA G10) and tested for BFS.
+        explanation: Specimens and test.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Crown X demonstrated second-highest BFS (156.55 ± 30.88 MPa) but lowest BFM (10.77 ± 0.40 GPa).
+        explanation: Strength and modulus of the printed composite.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'When bonded to dentin analog, BFS ranking changed: Emax CAD > Empress CAD > Enamic > Lava Ultimate > Crown X.'
+        explanation: Ranking when bonded.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: FEA revealed materials with higher moduli retained stress within restoration, while lower modulus materials transferred stress to dentin analog.
+        explanation: Stress distribution by modulus.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: While 3D-printed composite (Crown X) showed promising strength when tested alone, performance significantly decreased when bonded to dentin analog.
+        explanation: The authors' conclusion on the printed composite.
+  - name: Surface hardness and color change after post-curing, a 3D-printed composite for permanent crowns
+    property_type: COLOR_STABILITY
+    test_method: Vickers hardness (200 g, 15 s) and spectrophotometric color (ΔE00) and translucency (TP00) after 24 h; color reassessed after a further 40 s of light at 7 days
+    conditions: In vitro; discs (10 mm × 1 mm, n = 10 per group) of an unnamed 3D-printable resin composite, post-cured at 405 nm (Wash & Cure Plus 30 or 60 min; ProCure 1 ONX mode) or 385 nm (ProCure 2, two modes), or not post-cured
+    description: Hardness rose with post-curing time and wavelength, and was highest with the 385 nm unit (ProCure 2). Color change was largest without post-curing (ΔE00 3.21) and smallest after 385 nm post-curing (ΔE00 1.02); translucency did not change. The authors warn that 385 nm may cause initial yellowing. The abstract does not name the resin.
+    evidence:
+      - reference: PMID:41161193
+        reference_title: Post-curing strategies for enhanced polymerization and color stability in 3D-printed composite crowns.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disc-shaped specimens (10 mm × 1 mm, n = 10 per group) were fabricated using a 3D-printable resin composite.
+        explanation: Specimens.
+      - reference: PMID:41161193
+        reference_title: Post-curing strategies for enhanced polymerization and color stability in 3D-printed composite crowns.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Post-curing protocols included exposure to 405 nm light (Wash & Cure Plus for 30 or 60 min; ProCure 1 ONX-mode) and to 385 nm light (ProCure 2 in "Surgery Guide" and "Bego" modes). The control group consisted of non-post-cured samples.
+        explanation: Post-curing groups.
+      - reference: PMID:41161193
+        reference_title: Post-curing strategies for enhanced polymerization and color stability in 3D-printed composite crowns.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: After 24 h, surface Vickers hardness (200 g load for 15 s) and color change and translucency (L∗, a∗, b∗, and translucency parameter - TP00) were measured using a benchtop spectrophotometer. After 7 days, all samples received an additional 40 s of light exposure simulating cementation, and color changes (ΔE00) were reassessed.
+        explanation: Measurements.
+      - reference: PMID:41161193
+        reference_title: Post-curing strategies for enhanced polymerization and color stability in 3D-printed composite crowns.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Hardness values significantly increased with curing time and wavelength (p < 0.001), with ProCure 2 yielding the highest values. Translucency remained stable, regardless of the tested group. The highest color change was observed in the non-cured group (ΔE00 = 3.21 ± 0.27) and decreased significantly with the post-curing procedures, especially with the 385 nm-based source (ΔE00 = 1.02 ± 0.18).
+        explanation: Results.
+      - reference: PMID:41161193
+        reference_title: Post-curing strategies for enhanced polymerization and color stability in 3D-printed composite crowns.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: While a 385 nm light source provides the greatest hardness, it may induce initial yellowing that could be clinically unacceptable.
+        explanation: The authors' caution.
 clinical_performance:
   - name: Main reasons for failure, posterior restorations
     measure_type: COMPLICATION_RATE
@@ -1546,4 +1620,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: the solvent-storage flexural modulus property (DOI:10.1016/j.dental.2026.07.019) now says modulus fell less than Martens hardness only, as the quote does, not less than flexural strength; description and explanation reworded."
-updated_date: '2026-12-18'
+  - timestamp: '2026-12-21T16:26:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "JMBBM batch: added the strength and modulus of the 3D-printed composite Crown X (PMID:40972242) and the effect of post-curing on the hardness and color of an unnamed 3D-printed crown composite (PMID:41161193), from abstracts."
+updated_date: '2026-12-21'

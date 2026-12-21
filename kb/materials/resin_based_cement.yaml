@@ -203,6 +203,60 @@ properties:
     evidence_source: IN_VITRO
     snippet: While the microhardness and surface quality of some resin luting cements hardly changed, others showed significantly reduced values in microhardness and changes in their surface quality (p < 0.001).
     explanation: Variation among products.
+- name: Interface fracture toughness of VITA Enamic bonded with NX3 Nexus, under mixed-mode bending
+  property_type: BOND_STRENGTH
+  test_method: Miniature mixed-mode bending of notched, bonded beams at three mode mixities, with in situ microscopy and digital image correlation; interface toughness by the area method, with a full uncertainty analysis
+  conditions: In vitro; VITA Enamic beams etched with 5% hydrofluoric acid, treated with Optibond eXtra Universal primer and adhesive, and bonded with NX3 Nexus Third Generation cement in a 200 μm layer
+  description: Nine tests gave 21 values of interface toughness, which differed between specimens and cycles far more than the measurement uncertainty, so no single value is recorded. The effect of mode mixity was negligible next to this spread, which the authors attribute to the interface itself (surface roughness and chemical variation) and expect to be larger under clinical conditions.
+  evidence:
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: The beams were bonded with NX3 Nexus™ Third Generation dental cement (Kerr Corporation, USA). This dental cement is composed of dimethacrylate monomers reinforced with ceramic fillers.
+      explanation: The cement and its composition.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: of Vita Enamic® polymer-infiltrated ceramic network (VITA Zahnfabrik, Germany), from here called ceramic.
+      explanation: The bonded substrate.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Optibond™ eXtra Universal primer and adhesive (Kerr Corporation, USA) were applied on the bonded surfaces during, respectively,
+      explanation: The primer and adhesive.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: In addition, the adhesive layer thickness was defined to be at 200 μm, ... First, a chemical etching is performed on the ceramic bonded surface with a 5% hydrofluoric acid for 1 min.
+      explanation: Layer thickness and etching.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Nine tests were carried out for three different mode mixities, from which 21 values of the interface toughness were estimated using the area method.
+      explanation: Number of tests and values.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: These results show that the variation between cycles and samples is larger than the estimated uncertainty for most measured CERR values.
+      explanation: The spread exceeds measurement uncertainty.
+    - reference: PMID:41100909
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: the actual interface has a spread in toughness which is likely due to surface roughness and chemical variations along the adhesion surface, instead of due to mode mixity
+      explanation: The authors' explanation of the spread.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Moreover, it is expected that this variability will be much larger under clinical conditions.
+      explanation: The authors' expectation for clinical use.
 clinical_uses:
 - name: Luting of indirect single-tooth restorations
   use_context: LUTING
@@ -680,4 +734,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T16:26:27+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "JMBBM batch: added the interface fracture toughness of VITA Enamic bonded with NX3 Nexus under mixed-mode bending (DOI:10.1016/j.jmbbm.2025.107227, CC BY full text, signed; PMID:41100909)."
+updated_date: '2026-12-21'

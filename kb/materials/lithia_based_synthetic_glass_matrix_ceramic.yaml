@@ -391,6 +391,76 @@ properties:
         evidence_source: IN_VITRO
         snippet: Vickers microhardness values (HV) of lithium disilicate materials before and after chewing simulation.
         explanation: 'Table 3 caption: the unit.'
+  - name: Biaxial flexural strength and modulus (IPS e.max CAD, against four CAD/CAM materials)
+    property_type: FLEXURAL_STRENGTH
+    value: 312.71 ± 51.89
+    unit: MPa
+    test_method: Biaxial flexural test on discs (n = 20, 12 mm diameter, 1 mm thick); also bonded to a dentin analog (NEMA G10); finite element analysis
+    conditions: In vitro; Emax CAD against Empress CAD, Vita Enamic, Lava Ultimate and the 3D-printed Crown X
+    description: The highest strength and modulus (41.30 ± 0.76 GPa) of the five materials, and still the strongest when bonded to the dentin analog. Its Weibull modulus when bonded was the lowest, so its strength was the least consistent. The abstract writes "Emax CAD", read here as IPS e.max CAD.
+    evidence:
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Disk-shaped specimens (n = 20, d = 12 mm, t = 1 mm) were fabricated. BFS and BFM were measured using biaxial flexural testing. Additional specimens were bonded to dentin analog (NEMA G10) and tested for BFS.
+        explanation: Specimens and test.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Emax CAD exhibited highest mean BFS (312.71 ± 51.89 MPa) and BFM (41.30 ± 0.76 GPa), significantly superior to other materials (P < 0.05).
+        explanation: Strength and modulus of the lithium disilicate.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'When bonded to dentin analog, BFS ranking changed: Emax CAD > Empress CAD > Enamic > Lava Ultimate > Crown X.'
+        explanation: Ranking when bonded.
+      - reference: PMID:40972242
+        reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Weibull analysis showed Vita Enamic had highest Weibull modulus when bonded, indicating lowest variability, while Emax CAD showed lowest despite superior strength.
+        explanation: Reliability when bonded.
+  - name: Fatigue failure load of occlusal veneers under bruxism-simulating loading (IPS e.max CAD)
+    property_type: OTHER
+    value: 250.7 ± 46.1
+    unit: N
+    test_method: Chewing simulation (50 N, 4 Hz, 300,000 cycles), then lateral cyclic loading at 2 Hz rising from 50 N to 500 N over 8 h until failure; Weibull analysis
+    conditions: In vitro; CAD/CAM occlusal veneers on natural lower molars (n = 10 per material), against Vita Enamic and Bruxzir
+    description: All veneers survived the chewing simulation and all failed under the lateral loading. Lithium disilicate had the lowest failure load of the three and a Weibull modulus of 1.21, between the hybrid ceramic (1.77) and zirconia (1.14).
+    evidence:
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'Thirty occlusal veneers were fabricated for natural lower molars using 3 different CAD/CAM materials (n = 10 per material): lithium disilicate (IPS e.max CAD), hybrid ceramic (Vita Enamic) and translucent zirconia (Bruxzir).'
+        explanation: Materials and specimens.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were preconditioned mechanically in a chewing simulator (ART1, University of Minnesota, USA) with a maximum load of 50 N at a frequency of 4 Hz for 300,000 cycles.
+        explanation: Preconditioning.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The specimens were then cyclically fatigued to failure by lateral loading at a frequency of 2 Hz to simulate bruxing using a custom-made device attached to a universal testing machine. A linear increase of the lateral load from 50 N to 500 N over a period of 8 h was applied to accelerate the fatigue.
+        explanation: The fatigue test.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: All samples survived the chewing simulation without any cracking or chipping, but they all failed by fatigue under cyclic lateral loading before the maximum load was reached. The load at failure was 250.7 ± 46.1 N, 274.1 ± 50.3 N and 335.3 ± 55.0 N for lithium disilicate, hybrid ceramic and zirconia, respectively.
+        explanation: Failure loads, in the order lithium disilicate, hybrid ceramic, zirconia.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The hybrid ceramic samples, on the other hand, showed the highest Weibull modulus for fatigue (1.77), followed by IPS e.max CAD (1.21) and Bruxzir (1.14).
+        explanation: Weibull moduli.
 clinical_performance:
   - name: Survival of implant-supported single crowns at 12 months (VITA SUPRINITY)
     measure_type: SURVIVAL_RATE
@@ -1410,7 +1480,13 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #129: the life cycle assessment entry now quotes Results 4.2 and the Table 3 caption for the scenario behind Table 3 (laboratory digital workflow with several appointments, patient travel and laboratory transport included), and the local-transport row's explanation says its bare values are read by the quoted column order."
-updated_date: '2026-12-18'
+  - timestamp: '2026-12-21T16:26:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "JMBBM batch: added biaxial flexural strength and modulus of IPS e.max CAD (PMID:40972242) and the bruxism-simulating fatigue failure load of e.max CAD occlusal veneers (PMID:41151461), from abstracts."
+updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
     reference_title: 'Clinical performance and occlusal wear of polymer-infiltrated ceramic network and zirconia-reinforced ceramic implant-supported single crowns fabricated via a digital workflow on two titanium implant systems: a 12-month prospective randomized trial'

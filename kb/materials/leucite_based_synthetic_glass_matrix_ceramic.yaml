@@ -310,6 +310,24 @@ properties:
     evidence_source: HUMAN_CLINICAL
     snippet: Significant differences in substance loss were found between the follow-up time points, both for mean (-0.536 ± 0.249 mm after 14a) and integrated distance (-18,935 ± 11,711 mm3 after 14a). In addition, significantly higher wear was observed after 14 years with gold as antagonist compared to other materials (p ≤ 0.03).
     explanation: 14-year in vivo occlusal wear and antagonist effect.
+- name: Biaxial flexural strength bonded to a dentin analog (IPS Empress CAD, against four CAD/CAM materials)
+  property_type: FLEXURAL_STRENGTH
+  test_method: Biaxial flexural test on discs (n = 20, 12 mm diameter, 1 mm thick), alone and bonded to a dentin analog (NEMA G10)
+  conditions: In vitro; Empress CAD against Emax CAD, Vita Enamic, Lava Ultimate and the 3D-printed Crown X
+  description: Bonded to the dentin analog, Empress CAD ranked second of the five, after lithium disilicate. The abstract gives no value for it.
+  evidence:
+    - reference: PMID:40972242
+      reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: Disk-shaped specimens (n = 20, d = 12 mm, t = 1 mm) were fabricated. BFS and BFM were measured using biaxial flexural testing. Additional specimens were bonded to dentin analog (NEMA G10) and tested for BFS.
+      explanation: Specimens and test.
+    - reference: PMID:40972242
+      reference_title: Evaluating the biomechanical properties of 3D-milled and 3D-printed restorative dental materials.
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: 'When bonded to dentin analog, BFS ranking changed: Emax CAD > Empress CAD > Enamic > Lava Ultimate > Crown X.'
+      explanation: Ranking when bonded.
 clinical_performance:
 - name: Laminate veneers, pooled survival
   measure_type: SURVIVAL_RATE
@@ -551,4 +569,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: Cited 1 product-code quote as FDA_PRODUCT_CODE:<code>, 1 510(k) quote as FDA_PMN:<K number> instead of web pages, so they are checked by machine (#36).
-updated_date: '2026-12-16'
+- timestamp: '2026-12-21T16:26:27+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "JMBBM batch: added the bonded biaxial flexural strength ranking of IPS Empress CAD (PMID:40972242), from the abstract."
+updated_date: '2026-12-21'

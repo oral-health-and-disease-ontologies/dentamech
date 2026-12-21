@@ -1,0 +1,21 @@
+history_version: 1
+target:
+  kind: record
+  slug: resin_based_composite
+  path: kb/materials/resin_based_composite.yaml
+session:
+  id: 2026-12-21T162828Z-claude-code-fb7921
+  timestamp: '2026-12-21T16:28:28Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Added two property rows on 3D-printed composites from the JMBBM batch.
+  details: 'From PubMed abstracts: Crown X biaxial flexural strength 156.55 MPa and modulus 10.77 GPa,
+    last when bonded (PMID:40972242; maker not named); post-curing raised the hardness and lowered the
+    color change of an unnamed 3D-printed crown composite, with 385 nm giving the most hardness but possible
+    yellowing (PMID:41161193).'

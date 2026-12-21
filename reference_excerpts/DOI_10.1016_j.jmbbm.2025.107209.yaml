@@ -1,0 +1,10 @@
+reference_id: DOI:10.1016/j.jmbbm.2025.107209
+title: 'Vat photopolymerization of Nb2O5-Doped 3Y-TZP ceramics: Correlation between microstructure, mechanical properties, and aging resistance'
+source_char_count: 3793
+excerpts:
+- text: ceramic material is an increasingly important biomaterial for dental restorations and implants
+  verification:
+    method: local_full_text
+    source_sha256: 202ec919e575298e1fa2d18f5d7cb81d5ce82e67c454dc2fece243179c552c0d
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
