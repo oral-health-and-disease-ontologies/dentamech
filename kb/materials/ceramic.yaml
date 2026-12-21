@@ -926,7 +926,7 @@ adverse_effects:
   - name: Chipping of veneered zirconia frameworks
     effect_category: MECHANICAL_FAILURE
     frequency: "78.8% chipping-free at 10 years (Kaplan-Meier), in 20 fixed dental prostheses"
-    description: "The framework survives chipping, so the 10-year survival (95.0%) and chipping-free rate (78.8%) differ."
+    description: "The 10-year survival rate was 95.0% and the 10-year chipping-free rate 78.8%."
     evidence:
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
@@ -934,6 +934,24 @@ adverse_effects:
         evidence_source: HUMAN_CLINICAL
         snippet: The 10-year survival rate and 10-year chipping-free rate were 95.0% (CI 86.0-100%) and 78.8% (CI 62.2-99.7%), respectively.
         explanation: "Source of both rates."
+      - reference: PMID:29520468
+        reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: The Kaplan-Meier estimator was used for the survival and chipping-free rates.
+        explanation: Source of the Kaplan-Meier method in frequency.
+      - reference: PMID:29520468
+        reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: To prospectively evaluate the clinical long-term outcome of 3- to 6-unit fixed dental prostheses (FDPs) made of hot isostatic pressed (HIP) zirconia frameworks, veneered with a synthetic sintering glass-ceramic
+        explanation: Source of the veneering of the frameworks.
+      - reference: PMID:29520468
+        reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: the dataset comprised 15 patients with 20 (mainly posterior) FDPs.
+        explanation: Source of the 20 prostheses in frequency.
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
         supports: SUPPORT
@@ -1381,4 +1399,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description evidence: added the laminate veneer (PMID:39523553), fixed partial denture (PMID:29520468) and implant crown (PMID:30328190) quotes already under clinical_uses, so the notes' claim that every description fact is quoted in description_evidence holds (review of #135)."
+  - timestamp: '2026-12-21T21:36:12+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Chipping of veneered zirconia frameworks: replaced the unquoted causal reading with the two quoted rates, and quoted the Kaplan-Meier method, the veneering and the 20 prostheses from PMID:29520468 (review of #135)."
 updated_date: '2026-12-21'
