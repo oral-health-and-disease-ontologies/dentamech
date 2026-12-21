@@ -1,6 +1,6 @@
 id: OHD:0000146
 name: Noble metal
-description: 'Noble dental casting alloys are alloys of gold, palladium and silver (which is not itself a noble metal), with smaller amounts of iridium, ruthenium and platinum. Most are used as a backing for fired porcelain; the rest are used as inlays, onlays and unveneered crowns. The FDA identifies a noble metal alloy as a device composed primarily of noble metals, for cast or porcelain-fused-to-metal crown and bridge restorations. Adding 25% palladium by weight to a cobalt-chromium or nickel-chromium base metal alloy raises it to the noble class. In vitro, noble and silver-based alloys released more elements than a high-noble alloy, and their cytotoxicity was attributed mainly to silver and copper. Base metal alloys generally cast more completely than noble alloys.'
+description: 'Noble dental casting alloys, in the broad sense that includes high-noble alloys, are alloys of gold, palladium and silver (which is not itself a noble metal), with smaller amounts of iridium, ruthenium and platinum. Most are used as a backing for fired porcelain; the rest are used as inlays, onlays and unveneered crowns. The FDA identifies a noble metal alloy as a device composed primarily of noble metals, for cast or porcelain-fused-to-metal crown and bridge restorations. Adding 25% palladium by weight to a cobalt-chromium or nickel-chromium base metal alloy raises it to the noble class. In vitro, noble and silver-based alloys released more elements than a high-noble alloy, and their cytotoxicity was attributed mainly to silver and copper. Base metal alloys generally cast more completely than noble alloys.'
 description_evidence:
   - reference: PMID:1777669
     reference_title: Noble alloys in dentistry.
@@ -316,7 +316,7 @@ products:
     description: Cobalt-palladium-chromium (CoPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no dental 510(k) under this name.
   - name: Noble Crown
     description: Nickel-palladium-chromium (NiPdCr) casting alloy, compared for corrosion with CoCr and NiCr alloys in PMID:21194586. The abstract does not name the manufacturer. The device is 510(k)-exempt, and openFDA lists no 510(k) under this name.
-notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402, cited on the silver-palladium record, applies its corrosion test to a Pd-Ag alloy.'
+notes: 'A class record. Silver-palladium alloy metal (OHD:0001085) is a subtype with its own record, and its brands (such as the Pd-Ag alloy Aurolite 2B) belong there. OHD defines the class by a noble metal content of 25% or more by weight; no source quoted here states that threshold in general, but PMID:21194586 states that 25% palladium by weight moves a base metal alloy into the noble class. MILLING was dropped from setting_mechanisms because no source here describes milled noble alloys. ISO 22674 covers metallic materials for fixed and removable restorations in general; PMID:32490402, cited on the silver-palladium record, applies its corrosion test to a Pd-Ag alloy. PMID:1777669, PMID:8642521 and CFR:872.3060 use ''noble'' in a broad sense that includes high-noble alloys.'
 parents:
   - OHD:0000048
 creation_date: '2026-09-04'
@@ -406,4 +406,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Moved the ISO 22674 ion release row of the Pd-Ag alloy Aurolite 2B (PMID:32490402) between Noble metal and Silver-palladium alloy metal: it describes one Pd-Ag alloy. On Silver-palladium, added the test-method quote, ISO 22674 to standards, and corrected the Standards note. Review of #135."
+  - timestamp: '2026-12-21T21:37:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description and notes: PMID:1777669, PMID:8642521 and CFR:872.3060 use 'noble' in a broad sense that includes high-noble alloys, and the description now says so. Review of #135."
 updated_date: '2026-12-21'
