@@ -536,7 +536,7 @@ products:
             snippet: '510(k) number: K051867 Device name: GRANDIO Applicant: Voco GmbH Product code: EBF Regulation number: 872.3690 Decision date: 2005-07-27 Decision: Substantially Equivalent'
             explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-21 through openFDA, which serves FDA's 510(k) database.
   - name: Ceram X duo
-    description: Nanohybrid composite whose 5-year class IV success is from PMID:29533716. The closest 510(k) name is CERAM X UNIVERSAL MANO-CERAMIC RESTORATIVE (K052097), not an exact match, so none is attached. Its source does not name the manufacturer, so none is given.
+    description: Nanohybrid composite whose 5-year class IV success is from PMID:29533716. The closest 510(k) name is CERAM X UNIVERSAL MANO-CERAMIC RESTORATIVE (sic, as in the FDA record) (K052097), not an exact match, so none is attached. Its source does not name the manufacturer, so none is given.
   - name: Filtek Z550
     manufacturer: 3M ESPE
     description: Universal nanohybrid introduced in 2012, the representative material of the narrative review DOI:10.3390/jfb17100513. openFDA lists no 510(k) under this name.
@@ -669,4 +669,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Filtek Z250XT 12-month success: value '96' without the percent sign, which the unit carries."
+  - timestamp: '2026-12-21T21:37:30+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ceram X duo product: marked MANO-CERAMIC as FDA's own spelling (K052097)."
 updated_date: '2026-12-21'
