@@ -622,7 +622,7 @@ properties:
         explanation: The authors' conclusion, which is why no single value is recorded here.
   - name: Coefficient of thermal expansion
     property_type: THERMAL_EXPANSION
-    value: "10.80 (zirconia substructure); 7.83, 7.87, 9.86, 9.93, 10.03 and 12.95 (six veneering ceramics)"
+    value: "10.80 (zirconia substructure, Z); 7.83 (VDα); 7.87 (VM7); 9.86 (IeC); 9.93 (VM9); 10.03 (CCK); 12.95 (IdS)"
     unit: 10^-6 /degC
     description: "One study of zirconia veneered with six ceramics. The authors conclude that matching the veneering ceramic's thermal expansion to the zirconia is crucial for bond strength."
     evidence:
@@ -1465,4 +1465,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Loss of retention: the evidence explanation no longer claims to source the veneer-fracture effect, which cites a different quote (review of #135)."
+  - timestamp: '2026-12-21T21:37:41+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Thermal expansion row: each value is tied to its material code as the source gives it (review of #135)."
 updated_date: '2026-12-21'
