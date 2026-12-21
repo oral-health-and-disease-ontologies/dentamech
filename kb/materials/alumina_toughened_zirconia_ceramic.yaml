@@ -1,6 +1,6 @@
 id: OHD:0001046
 name: Alumina toughened zirconia ceramic
-description: A zirconia ceramic toughened with alumina, made by adding alumina particles to a yttria-stabilized tetragonal zirconia (3Y-TZP) matrix, and used for one-piece ceramic dental implants and for implant abutments. In vitro, ATZ implants resist fracture better than yttria-stabilized zirconia implants, and one study found the alumina suppressed the hydrothermal degradation that transforms zirconia, though another found aging transformed ATZ and 3Y-TZP to a similar extent. Clinically, one-piece ATZ implants had a cumulative survival of 94.3% after 10 years in a prospective case series, and ATZ abutments in a prospective cohort had an estimated survival of 97.3% at 5 years and 94.1% at 10 years.
+description: A zirconia ceramic toughened with alumina, made by adding alumina particles to a yttria-stabilized tetragonal zirconia matrix (3Y-TZP in one study), and used for one-piece ceramic dental implants and for implant abutments. In vitro, ATZ implants resist fracture better than yttria-stabilized zirconia implants, and one study found the alumina suppressed the hydrothermal degradation that transforms zirconia, though another found aging transformed ATZ and 3Y-TZP to a similar extent. Clinically, one-piece ATZ implants had a cumulative survival of 94.3% after 10 years in a prospective case series, and ATZ abutments in a prospective cohort had an estimated survival of 97.3% at 5 years and 94.1% at 10 years.
 description_evidence:
   - reference: PMID:33314536
     reference_title: "Alumina-toughened zirconia for dental applications: Physicochemical, mechanical, optical, and residual stress characterization after artificial aging."
@@ -550,4 +550,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Pre-push audit: the secondhand review abutment row and the 2013 five-year row are replaced by one row from the cohort's 2019 report (PMID:30883621), which the review's 97% figure matches; description says the two aging studies disagree; wording no longer goes beyond the abstracts."
+  - timestamp: '2026-12-21T18:46:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #134: description no longer says every ATZ has a 3Y-TZP matrix; that is one study's material."
 updated_date: '2026-12-21'
