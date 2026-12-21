@@ -114,7 +114,7 @@ composition:
       term:
         id: CHEBI:34580
         label: Bisphenol A glycidylmethacrylate
-    description: The nanohybrid of one bleaching study was Bis-GMA based and released Bis-GMA, TEGDMA and UDMA. Shown for that product only, not for the class.
+    description: The nanohybrid of one bleaching study was described as Bis-GMA based; the study measured its release of Bis-GMA, TEGDMA and UDMA. Shown for that product only, not for the class.
     evidence:
       - reference: PMID:28785128
         reference_title: Effect of Laser-assisted and Conventional In-office Bleaching on Monomer Release from Microhybrid and Nanohybrid Composite.
@@ -585,4 +585,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Flexural modulus row: dropped filler weight, a second property, from the description."
+  - timestamp: '2026-12-21T21:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Bis-GMA composition: description now says the study measured monomer release, as its aim states, rather than that the product released them."
 updated_date: '2026-12-21'
