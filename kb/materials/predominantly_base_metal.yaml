@@ -323,6 +323,12 @@ properties:
         reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
         supports: SUPPORT
         evidence_source: IN_VITRO
+        snippet: 'Two different corrosion immersion tests were used: a standardized static test (ISO 22674: 2016) and an experimental dynamic test. Both tests involved immersion of the specimens in a lactic acidic solution (pH = 2.3).'
+        explanation: Test methods.
+      - reference: PMID:32490402
+        reference_title: Ion release from three different dental alloys - effect of dynamic loading and toxicity of released elements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
         snippet: According to the threshold defined in ISO 22674, only low concentrations of released elements were observed for both corrosion tests. No increase in metal ion release from the dynamic test compared with the static test was observed.
         explanation: Results, for all three alloys together.
 adverse_effects:
@@ -505,4 +511,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Co-Cr ISO 22674 ion release row: dropped the Zn(II)/Co(II) cytotoxicity claim and trimmed its quote (PMID:32490402), since cytotoxicity is not a corrosion property. Review of #135."
+  - timestamp: '2026-12-21T21:36:31+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Co-Cr ISO 22674 ion release row: quoted the static and dynamic immersion tests (PMID:32490402) behind test_method. Review of #135."
 updated_date: '2026-12-21'
