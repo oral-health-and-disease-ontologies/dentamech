@@ -109,6 +109,58 @@ clinical_uses:
         evidence_source: HUMAN_CLINICAL
         snippet: This prospective randomized trial evaluated 12-month survival of PICN- and ZLS-ISCs supported by Straumann Bone Level Tapered (BLT) and CAMLOG Promote plus (PP) titanium implants.
         explanation: Study design and the two titanium implant systems.
+  - name: Tooth-supported single crowns (monolithic lithium disilicate)
+    use_context: INDIRECT_RESTORATION
+    description: Monolithic lithium disilicate single crowns on natural teeth, as pooled in a meta-analysis of all-ceramic and metal-ceramic crowns. OHD:0000155 covers ceramic crowns generally. Outcomes are under clinical_performance.
+    procedure:
+      preferred_term: lithium disilicate single crown
+      term:
+        id: OHD:0000155
+        label: ceramic crown restoration procedure
+    evidence:
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs."
+        explanation: "Tooth-supported single crowns, the use reviewed."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+        explanation: "Monolithic lithium disilicate is among the single-crown materials pooled."
+  - name: Laminate veneers (lithium disilicate)
+    use_context: INDIRECT_RESTORATION
+    description: Anterior and premolar ceramic laminate veneers made of lithium disilicate, as pooled in a meta-analysis. OHD:0000046 covers porcelain laminate veneers generally. Outcomes are under clinical_performance.
+    procedure:
+      preferred_term: lithium disilicate laminate veneer
+      term:
+        id: OHD:0000046
+        label: porcelain laminate veneer restoration procedure
+    evidence:
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "To analyze survival and complication rates for anterior and premolar laminate-veneers out of different ceramic materials"
+        explanation: "Anterior and premolar laminate veneers, the use reviewed."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials."
+        explanation: "Lithium disilicate (LDS) is among the veneer materials pooled."
+  - name: Partial coverage restorations (lithium disilicate)
+    use_context: INDIRECT_RESTORATION
+    description: Ceramic partial coverage restorations made of lithium disilicate, as reviewed for a consensus conference. No OHD procedure term is bound; OHD has inlay, onlay and 3/4 crown terms, each narrower than partial coverage restorations as a group. Outcomes are under clinical_performance.
+    evidence:
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC."
+        explanation: "Lithium disilicate (LDS) partial coverage restorations (PCRs)."
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -1829,6 +1881,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Fracture toughness test_method: the abstract of PMID:12901984 names SEPB and SEVNB but not which gave the 2.8 value; said so."
+  - timestamp: '2026-12-21T21:39:02+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added clinical_uses for tooth-supported single crowns (OHD:0000155, PMID:41489982), laminate veneers (OHD:0000046, PMID:39523553) and partial coverage restorations (no procedure term, PMID:40245384), reusing quotes already in the record."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
