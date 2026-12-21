@@ -296,7 +296,7 @@ clinical_uses:
 properties:
   - name: Setting time
     property_type: SETTING_TIME
-    description: Long; named as a drawback. By isothermal calorimetry at 37 °C, MTA mixed 3 to 1 with distilled water showed its two main exothermic peaks at 44 ± 12 and 343 ± 57 minutes.
+    description: Long; named as a drawback. By isothermal calorimetry at 37 °C, MTA mixed 3 to 1 with distilled water showed its two main exothermic peaks at 44 ± 12 and 343 ± 57 minutes; these are exotherm peak times, not an initial or final setting time.
     conditions: Calorimetry values from one in vitro study, MTA powder and distilled water in a 3:1 mixture at 37 °C for 8 hours; the abstract does not name the product
     evidence:
       - reference: PMID:20171353
@@ -905,4 +905,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Added two composition rows: calcium sulfate (CHEBI:31346, verified with just search-term), 1.3% of ProRoot MTA per PMID:19482189 and part of hydration per PMID:20351970; tetracalcium alumino-ferrite, present in grey MTA only per PMID:20351970, left unbound as ChEBI has no term."
+  - timestamp: '2026-12-21T21:39:36+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Setting time description now says the calorimetry values are exotherm peak times, not an initial or final setting time."
 updated_date: '2026-12-21'
