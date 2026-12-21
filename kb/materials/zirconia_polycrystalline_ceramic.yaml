@@ -537,8 +537,8 @@ clinical_performance:
         reference_title: "Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses."
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
-        snippet: "To prospectively evaluate the clinical long-term outcome of 3- to 6-unit fixed dental prostheses (FDPs) made of hot isostatic pressed (HIP) zirconia frameworks"
-        explanation: "Prospective design, 3 to 6 units, HIP zirconia frameworks."
+        snippet: "To prospectively evaluate the clinical long-term outcome of 3- to 6-unit fixed dental prostheses (FDPs) made of hot isostatic pressed (HIP) zirconia frameworks, veneered with a synthetic sintering glass-ceramic."
+        explanation: "Prospective design, 3 to 6 units, HIP zirconia frameworks, veneered."
   - name: Three-year survival of posterior monolithic zirconia single crowns
     measure_type: SURVIVAL_RATE
     value: '89.8'
@@ -1156,4 +1156,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Implant-supported crown survival: population says the 35 included studies covered implant-supported crowns of both zirconia and metal-ceramic."
+  - timestamp: '2026-12-21T21:39:47+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Ten-year FDP survival: objectives snippet extended through 'veneered with a synthetic sintering glass-ceramic' so 'veneered' in the description is quoted."
 updated_date: '2026-12-21'
