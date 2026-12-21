@@ -979,7 +979,7 @@ adverse_effects:
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Densely sintered zirconia SCs were more frequently lost due to veneering ceramic fractures than metal-ceramic SCs (p<0.001), and had significantly more loss of retention (p<0.001).
-        explanation: Source for both this effect and the veneer-fracture effect above.
+        explanation: Source of the loss-of-retention comparison.
   - name: Antagonist enamel wear
     effect_category: ANTAGONIST_WEAR
     effect_term:
@@ -1459,4 +1459,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Translucency stability row: said the source covers monolithic zirconia only (review of #135)."
+  - timestamp: '2026-12-21T21:37:34+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Loss of retention: the evidence explanation no longer claims to source the veneer-fracture effect, which cites a different quote (review of #135)."
 updated_date: '2026-12-21'
