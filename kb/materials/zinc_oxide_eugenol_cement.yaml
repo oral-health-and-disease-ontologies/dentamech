@@ -61,7 +61,7 @@ composition:
       term:
         id: CHEBI:4917
         label: eugenol
-    description: Taken up by dentin from a set ZOE cement. In one study, dentin under a ZOE cement (IRM Caps) for 1, 7 or 28 days held median eugenol of 0.33 to 2.9 nmol per mg, with no effect of exposure time; acid or EDTA conditioning reduced it.
+    description: One of the two components the device is named for.
     evidence:
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
@@ -69,18 +69,6 @@ composition:
         evidence_source: REGULATORY_DOCUMENT
         snippet: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol
         explanation: The device is named for its two components.
-      - reference: PMID:23841789
-        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The quantity of eugenol ranged between 0.33 and 2.9 nmol mg⁻¹ of dentin (median values). No effect of the duration of exposure to ZOE was found. Conditioning with H₃PO₄ or EDTA significantly reduced the quantity of eugenol in dentin.
-        explanation: Eugenol retained in dentin after ZOE exposure.
-      - reference: PMID:23841789
-        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
-        supports: SUPPORT
-        evidence_source: IN_VITRO
-        snippet: The ZOE cement (IRM Caps) was applied onto the dentin of human molars (21 per group) for 1, 7, or 28 d.
-        explanation: Exposure protocol.
 properties:
   - name: Compressive strength, modified temporary cement
     property_type: COMPRESSIVE_STRENGTH
@@ -116,7 +104,7 @@ properties:
     property_type: BOND_STRENGTH
     test_method: Microtensile bond strength; shear bond strength
     conditions: In vitro; dentin exposed to an IRM ZOE cement before bonding resin composite, against unexposed dentin
-    description: The studies disagree. In one, ZOE exposure lowered microtensile bond strength with OptiBond FL at every exposure time, and with Gluma Classic after 7 and 28 days. In another, a ZOE cement (IRM) applied for 7 days did not change gap formation or shear bond strength with Gluma CPS or Scotchbond Multi-Purpose Plus.
+    description: The studies disagree. In one, ZOE exposure lowered microtensile bond strength with OptiBond FL at every exposure time, and with Gluma Classic after 7 and 28 days. In another, a ZOE cement (IRM) applied for 7 days did not change gap formation or shear bond strength with Gluma CPS or Scotchbond Multi-Purpose Plus. In the first study, dentin exposed to the ZOE cement (IRM Caps) for 1, 7 or 28 days held median eugenol of 0.33 to 2.9 nmol per mg, with no effect of exposure time; acid or EDTA conditioning reduced it.
     evidence:
       - reference: PMID:23841789
         reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
@@ -124,6 +112,18 @@ properties:
         evidence_source: IN_VITRO
         snippet: Nevertheless, for OptiBond FL, exposure to ZOE significantly decreased the μTBS, regardless of the duration of exposure. For Gluma Classic, the μTBS decreased after exposure to ZOE for 7 and 28 d.
         explanation: Lower bond strength after ZOE exposure.
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The quantity of eugenol ranged between 0.33 and 2.9 nmol mg⁻¹ of dentin (median values). No effect of the duration of exposure to ZOE was found. Conditioning with H₃PO₄ or EDTA significantly reduced the quantity of eugenol in dentin.
+        explanation: Eugenol retained in dentin after ZOE exposure.
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The ZOE cement (IRM Caps) was applied onto the dentin of human molars (21 per group) for 1, 7, or 28 d.
+        explanation: Exposure protocol.
       - reference: PMID:10102752
         reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
         supports: SUPPORT
@@ -323,4 +323,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Added the PMID:10102752 quote that bond strength was measured in shear, so the shear bond strength in test_method and description rests on a quote."
+  - timestamp: '2026-12-21T21:36:37+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Moved the dentin eugenol uptake values and their two PMID:23841789 quotes from the eugenol composition row, where they are not composition, to the bond-strength property row; the eugenol row now says only that it is one of the device's two named components."
 updated_date: '2026-12-21'
