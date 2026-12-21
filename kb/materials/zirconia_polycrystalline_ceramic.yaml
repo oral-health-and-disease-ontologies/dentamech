@@ -444,6 +444,12 @@ properties:
         reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
         supports: SUPPORT
         evidence_source: IN_VITRO
+        snippet: The specimens were preconditioned mechanically in a chewing simulator (ART1, University of Minnesota, USA) with a maximum load of 50 N at a frequency of 4 Hz for 300,000 cycles.
+        explanation: The chewing-simulation preconditioning.
+      - reference: PMID:41151461
+        reference_title: Accelerated bruxism-simulating fatigue test of occlusal veneers.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
         snippet: The specimens were then cyclically fatigued to failure by lateral loading at a frequency of 2 Hz to simulate bruxing using a custom-made device attached to a universal testing machine. A linear increase of the lateral load from 50 N to 500 N over a period of 8 h was applied to accelerate the fatigue.
         explanation: The fatigue test.
       - reference: PMID:41151461
@@ -1174,4 +1180,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Three-year monolithic crown survival: quoted the retrospective design (PMID:36104182 methods)."
+  - timestamp: '2026-12-21T21:40:06+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Bruxzir fatigue row: quoted the chewing-simulator preconditioning (50 N, 4 Hz, 300,000 cycles) named in test_method."
 updated_date: '2026-12-21'
