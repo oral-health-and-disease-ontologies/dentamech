@@ -690,6 +690,18 @@ products:
   - name: Adhese Universal
     manufacturer: Ivoclar Vivadent AG
     description: Universal adhesive used to bond a self-cured and two light-cured bulk-fill composites in a shrinkage study (DOI:10.1016/j.dental.2026.07.007). No 510(k) record was looked up.
+  - name: OptiBond eXTRa Universal
+    manufacturer: Kerr Corporation
+    description: Primer and adhesive applied to the bonded surfaces of VITA Enamic beams before cementation with NX3 Nexus, in a mixed-mode interface toughness study (DOI:10.1016/j.jmbbm.2025.107227). Cleared under K182162 (2018).
+    submissions:
+      - agency: FDA
+        submission_number: K182162
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2018-11-07'
+        product_code: KLE
+        regulation_number: '872.3200'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K182162
 discussions:
   - discussion_id: ohd-term-universal-adhesive
     kind: CURATION_TODO
@@ -709,7 +721,7 @@ discussions:
     prompt: 'The definition (use in more than one etching mode) rests on a sample-size sentence and a methods sentence of one trial; a source that defines the class must replace them before this record goes beyond DRAFT. The only source is a trial of diode laser pretreatment, in which the adhesive is the same in every arm; it says how this adhesive performed, not how universal adhesives compare with other adhesives. The trial cites clinical studies of universal adhesives in cervical lesions (for example Peumans 2023, Haak 2023, Tepe 2024), which are leads to fetch.'
 notes: 'Evidence is from one split-mouth trial with an in vitro arm (DOI:10.1016/j.jdent.2026.106629). Its control group fell to 33.3% success at 24 months, from loss of surface luster and staining, which reflect the composite surface more than the adhesive; the figure is recorded with that caveat. Classification by purpose is left unset: an adhesive may be AUXILIARY or part of the restoration, which is question 1 for the project''s expert on #50. Later additions are in vitro: composition from the manufacturer lists of two products as quoted in DOI:10.1016/j.dental.2026.05.019 and DOI:10.1016/j.dental.2026.07.007 (which partly answers the composition KNOWLEDGE_GAP; no source on the class''s chemistry was read), etch-and-rinse bond strength and fracture toughness from a comparison of test methods (05.019), and the untreated universal-adhesive control arms of three pretreatment studies (DOI:10.1016/j.dental.2026.06.012, 07.014, 07.003). Quotes from 07.003 reuse those on Remineralizing chitosan film for dentin bonding, to keep that source within the fair-use cap.'
 creation_date: '2026-11-20'
-updated_date: '2026-12-18'
+updated_date: '2026-12-21'
 curation_history:
   - timestamp: '2026-11-20T15:56:55+00:00'
     curator: claude-code
@@ -1293,3 +1305,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Added composition (10-MDP, HEMA, Bis-GMA, ethanol, water, silicon dioxide) from the manufacturer lists of Tetric N-Bond Universal (DOI:10.1016/j.dental.2026.05.019) and Adhese Universal (DOI:10.1016/j.dental.2026.07.007); seven properties: etch-and-rinse bond strength and interfacial fracture toughness at 24 h and 1 year (05.019), bond strength to caries-affected dentin to 2 years (06.012), and the untreated universal-adhesive controls of two pretreatment studies (07.014, 07.003); and three products. Status unchanged; notes extended to name these sources.'
+  - timestamp: '2026-12-21T17:03:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added OptiBond eXTRa Universal (Kerr Corporation, DOI:10.1016/j.jmbbm.2025.107227) with its 510(k) K182162."

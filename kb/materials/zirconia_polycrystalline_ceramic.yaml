@@ -491,6 +491,10 @@ standards:
   - identifier: ISO 13356
     title: Implants for surgery - Ceramic materials based on yttria-stabilized tetragonal zirconia (Y-TZP)
     organization: ISO
+products:
+  - name: BruxZir
+    manufacturer: Prismatik Dentalcraft, Inc.
+    description: Translucent zirconia milled into CAD/CAM occlusal veneers in a bruxism-simulating fatigue study (PMID:41151461). The abstract names neither the BruxZir variant nor its yttria content, so no 510(k) is attached; the manufacturer is the applicant on every BruxZir 510(k) in openFDA (for example K213425, BruxZir Esthetic).
 notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record. The adverse effects from DOI:10.1016/j.dental.2026.07.008 (a scoping review of fractographic studies) and DOI:10.1016/j.dental.2026.05.021 (a modelled life cycle assessment) are recorded here because neither source states the zirconia''s yttria content, except the review''s remark on early 3Y-TZP restorations.'
 parents:
   - OHD:0001033
@@ -809,4 +813,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #133: the steam-aging row gives about 4% monoclinic after 4 h, as the abstract does, not at the start."
+  - timestamp: '2026-12-21T17:03:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added BruxZir (PMID:41151461), manufacturer from openFDA applicant; no 510(k) attached, as the variant is not named."
 updated_date: '2026-12-21'
