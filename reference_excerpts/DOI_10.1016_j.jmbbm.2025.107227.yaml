@@ -44,3 +44,9 @@ excerpts:
     source_sha256: 354187d234934cb6b77daa3d112e1d82e7f87e46236de23098ca6ed43020a531
     validator_version: 0.10.0
     verified_at: '2026-12-21'
+- text: i.e. the Critical Energy Release Rate (CERR). The method consists of measuring the work performed during a cycle as the area under the force-displacement curve.
+  verification:
+    method: local_full_text
+    source_sha256: 354187d234934cb6b77daa3d112e1d82e7f87e46236de23098ca6ed43020a531
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'

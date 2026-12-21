@@ -204,10 +204,10 @@ properties:
     snippet: While the microhardness and surface quality of some resin luting cements hardly changed, others showed significantly reduced values in microhardness and changes in their surface quality (p < 0.001).
     explanation: Variation among products.
 - name: Interface fracture toughness of VITA Enamic bonded with NX3 Nexus, under mixed-mode bending
-  property_type: BOND_STRENGTH
+  property_type: FRACTURE_TOUGHNESS
   test_method: Miniature mixed-mode bending of notched, bonded beams at three mode mixities, with in situ microscopy and digital image correlation; interface toughness by the area method, with a full uncertainty analysis
   conditions: In vitro; VITA Enamic beams etched with 5% hydrofluoric acid, treated with Optibond eXtra Universal primer and adhesive, and bonded with NX3 Nexus Third Generation cement in a 200 μm layer
-  description: Nine tests gave 21 values of interface toughness, which differed between specimens and cycles far more than the measurement uncertainty, so no single value is recorded. The effect of mode mixity was negligible next to this spread, which the authors attribute to the interface itself (surface roughness and chemical variation) and expect to be larger under clinical conditions.
+  description: The paper reports interface toughness as a critical energy release rate, not as a stress intensity in MPa·m½. Nine tests gave 21 values of it, which differed between specimens and cycles far more than the measurement uncertainty, so no single value is recorded. The effect of mode mixity was negligible next to this spread, which the authors attribute to the interface itself (surface roughness and chemical variation) and expect to be larger under clinical conditions.
   evidence:
     - reference: DOI:10.1016/j.jmbbm.2025.107227
       reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
@@ -239,6 +239,12 @@ properties:
       evidence_source: IN_VITRO
       snippet: Nine tests were carried out for three different mode mixities, from which 21 values of the interface toughness were estimated using the area method.
       explanation: Number of tests and values.
+    - reference: DOI:10.1016/j.jmbbm.2025.107227
+      reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
+      supports: SUPPORT
+      evidence_source: IN_VITRO
+      snippet: i.e. the Critical Energy Release Rate (CERR). The method consists of measuring the work performed during a cycle as the area under the force-displacement curve.
+      explanation: The quantity measured is a critical energy release rate, from the work of each cycle.
     - reference: DOI:10.1016/j.jmbbm.2025.107227
       reference_title: Relevance of mode mixity when contrasted with adhesion variability in dental restorations
       supports: SUPPORT
@@ -750,4 +756,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Products: added NX3 Nexus Third Generation (Kerr Corporation, DOI:10.1016/j.jmbbm.2025.107227); K062519 (NEXUS 3) not attached, as nothing ties it to this name."
+- timestamp: '2026-12-21T17:33:47+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Review of #133: interface toughness row retyped from BOND_STRENGTH to FRACTURE_TOUGHNESS, as universal_adhesive records interfacial toughness; description and a new quote say the paper reports a critical energy release rate."
 updated_date: '2026-12-21'
