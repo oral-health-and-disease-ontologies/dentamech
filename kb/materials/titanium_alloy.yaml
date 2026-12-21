@@ -360,14 +360,13 @@ properties:
         snippet: In electrochemical corrosion investigations, no remarkable differences between the two material states were detected by electrochemical impedance spectroscopy or potentiodynamic polarization measurements, but the high corrosion resistance of PBF-LB/M Ti6Al4V was demonstrated.
         explanation: Result.
 clinical_performance:
-  - name: 1-year survival of titanium-zirconium narrow diameter implants against commercially pure titanium
-    measure_type: SURVIVAL_RATE
+  - name: Difference in 1-year survival, titanium-zirconium against commercially pure titanium narrow diameter implants
+    measure_type: OTHER
     value: -0.01 (95% CI, -0.05-0.03)
-    unit: difference in 1-year survival rate, TiZr against cpTi narrow implants
     follow_up_years: 1
     population: Six clinical studies (cohort studies and randomized trials) of narrow diameter implants
     comparator: Commercially pure titanium narrow diameter implants
-    description: The difference in 1-year survival was not statistically significant (P = .5), nor was the difference in marginal bone loss (-0.01 mm, 95% CI -0.14 to 0.12). The review concluded that TiZr narrow implants have similar success and bone resorption to commercially pure titanium ones. The abstract does not state the direction of the difference.
+    description: The value is the pooled difference in 1-year survival rate between titanium-zirconium and commercially pure titanium narrow diameter implants, not a survival rate. The difference was not statistically significant (P = .5), nor was the difference in marginal bone loss (-0.01 mm, 95% CI -0.14 to 0.12). The review concluded that TiZr narrow implants have similar success and bone resorption to commercially pure titanium ones. The abstract does not state the direction of the difference.
     evidence:
       - reference: PMID:28853215
         reference_title: 'Survival rate of titanium-zirconium narrow diameter dental implants versus commercially pure titanium narrow diameter dental implants: A systematic review.'
@@ -614,4 +613,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Narrowed the ISO 5832-3 mechanical property to the one result it names: dropped the residual stress and high cycle fatigue sentences from its description and quote (review of #135)."
+  - timestamp: '2026-12-21T21:36:26+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "TiZr narrow implant entry renamed as a difference in 1-year survival, measure_type SURVIVAL_RATE to OTHER, prose unit removed, and the description states the value is a pooled difference, not a survival rate (review of #135)."
 updated_date: '2026-12-21'
