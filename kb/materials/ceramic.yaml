@@ -735,7 +735,7 @@ clinical_performance:
         explanation: The authors' own correction of the figure this row's lower bound rests on. Checked against the authors' accepted manuscript, because PubMed holds no abstract for the corrigendum (PMID:27726969). The estimate is for densely sintered zirconia crowns; the excluded study tested ZrSiO4 crowns. The 91.2 here and the 92.1 in the abstract carry the same confidence interval and are the same estimate.
       - reference: DOI:10.1016/j.dental.2016.09.032
         reference_title: 'Corrigendum to “All-ceramic or metal-ceramic tooth- supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs)” [Dental Materials 31 (6) (2015) 603–623]'
-        supports: WRONG_STATEMENT
+        supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: '5-year survival rate of metal-ceramic crowns of a 95.7% (95% C.I.: 94.1–96.9%) the difference decreases to 1.9%. This difference does not reach statistical significance (p = 0.174) ... the difference was 4.5% and the p-value was 0.055'
         explanation: The survival gap between zirconia and metal-ceramic crowns, 1.9% without the outlier and 4.5% with it. Neither is significant at 0.05.
@@ -1429,4 +1429,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description: said porcelain powder for clinical use is FDA's material-level device type, rather than that FDA classifies the whole material as porcelain powder (review of #135)."
+  - timestamp: '2026-12-21T21:36:51+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Earlier-round crown survival row: the corrigendum quote on the 1.9% and 4.5% gaps supports the description, so it is SUPPORT; the first corrigendum quote stays WRONG_STATEMENT (review of #135)."
 updated_date: '2026-12-21'
