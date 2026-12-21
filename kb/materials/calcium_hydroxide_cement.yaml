@@ -262,24 +262,14 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: "Product code: EJK Device name: Liner, Cavity, Calcium Hydroxide Device class: 2 Regulation number: 872.3250 Submission type: 1"
         explanation: "Device name, class and regulation of product code EJK. Submission type 1 is 510(k). Read 2026-12-21 through openFDA."
-standards:
-  - identifier: ISO 9917-2
-    title: Dentistry - Water-based cements - Part 2 - Resin-modified cements
-    organization: ISO
-products:
-  - name: Dycal
-    manufacturer: Dentsply
-    description: Two-paste calcium hydroxide liner, studied for its released substances (DOI:10.1016/j.dental.2026.07.021). The paper does not name the maker; Dentsply is the applicant on the Dycal 510(k)s in openFDA (for example K820215, Improved Dycal). No 510(k) is attached, as none is named plain Dycal.
 discussions:
   - discussion_id: calcium-hydroxide-cement-standard
     kind: OPEN_QUESTION
     status: OPEN
-    attaches_to:
-      - standards
-    prompt: The standard listed, ISO 9917-2 (water-based cements, resin-modified cements), came from the converted source and has not been checked against the standard. Check its scope clause, or replace it with the standard that covers calcium hydroxide liners.
+    prompt: The converted source listed ISO 9917-2 (water-based cements, resin-modified cements). It was removed on 2026-12-21, because it was never checked and a two-paste calcium hydroxide liner such as Dycal is neither a water-based acid-base cement nor a resin-modified one. Find the standard, if any, that covers calcium hydroxide liners, and record it with a quote from the standard.
 parents:
   - OHD:0000000
-notes: The clinical performance rows are pooled from meta-analyses whose abstracts say calcium hydroxide or CH; only PMID:30514444 says calcium hydroxide cements, so the pooled figures may include calcium hydroxide preparations other than hard-setting cements. All clinical values are from PubMed abstracts.
+notes: The clinical performance rows are pooled from meta-analyses whose abstracts say calcium hydroxide or CH; only PMID:30514444 says calcium hydroxide cements, so the pooled figures may include calcium hydroxide preparations other than hard-setting cements. All clinical values are from PubMed abstracts. LIGHT_CURED is kept in setting_mechanisms because a light-cured Dycal exists: openFDA lists CAULK DYCAL LIGHT CURED (K850641, Dentsply, 1985), cleared under product code EBD (872.3310), not EJK.
 creation_date: '2026-09-04'
 status: PROPOSED
 curation_history:
@@ -367,4 +357,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Pre-push audit: composition claim without a quote replaced by the Dycal pastes, with evidence, and its POWDER role removed; both clinical uses quoted, pulp capping narrowed to direct; population wording; notes on what the pooled figures cover; Dycal added to products; the standard question no longer guesses the scope."
+  - timestamp: '2026-12-21T18:46:50+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #134: ISO 9917-2 removed from standards, as never checked and unlikely to cover a two-paste calcium hydroxide liner; the open question asks for the right standard. Notes say why LIGHT_CURED stays (K850641, CAULK DYCAL LIGHT CURED, cached)."
 updated_date: '2026-12-21'
