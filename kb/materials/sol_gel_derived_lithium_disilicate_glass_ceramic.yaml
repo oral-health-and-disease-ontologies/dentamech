@@ -77,7 +77,7 @@ properties:
         evidence_source: IN_VITRO
         snippet: 'the mechanical property variations were also linked with the differing aspect ratios of the precipitated LD crystals within the microstructures'
         explanation: What the authors link the differences to.
-notes: 'One study (PMID:41043217, DOI:10.1016/j.jmbbm.2025.107218); only its first page was available, so the values come from the PubMed abstract and the test methods and precursors are not recorded. The parent is lithia based synthetic glass matrix ceramic (OHD:0001054), whose definition names a lithium disilicate system. Scope rests on the introduction quote and on lithium disilicate glass-ceramics being restorative dental materials; the paper itself tests no dental use. No CURATION_TODO is opened, because one laboratory''s synthesis route is not a grain to propose as a term; OHD has no lithium disilicate or sol-gel term (l~disilicate and l~sol-gel find nothing, searched 2026-12-21), and if it adds one for lithium disilicate glass-ceramic, this record would sit under it.'
+notes: 'One study (PMID:41043217, DOI:10.1016/j.jmbbm.2025.107218); only its first page was available, so the values come from the PubMed abstract and the test methods and precursors are not recorded. The parent is lithia based synthetic glass matrix ceramic (OHD:0001054), whose definition names a lithium disilicate system. Scope rests on the introduction quote and on lithium disilicate glass-ceramics being restorative dental materials; the paper itself tests no dental use. No CURATION_TODO is opened, because one laboratory''s synthesis route is not a grain to propose as a term; OHD''s lithium disilicate class is the parent itself, defined by its lithium disilicate system, so there is no class gap to propose; OHD has no term for a processing route such as sol-gel (l~disilicate and l~sol-gel find nothing, since the parent''s label says lithia; searched 2026-12-21).'
 discussions:
   - discussion_id: sol-gel-lithium-disilicate-methods
     kind: KNOWLEDGE_GAP
@@ -113,3 +113,9 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #133: the description names microstructure, phases and density, the effects the quoted abstract states, instead of the powder."
+  - timestamp: '2026-12-21T17:34:28+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Review of #133: notes say OHD:0001054 is the lithium disilicate class, so there is no class gap to propose, rather than that OHD lacks a lithium disilicate term."
