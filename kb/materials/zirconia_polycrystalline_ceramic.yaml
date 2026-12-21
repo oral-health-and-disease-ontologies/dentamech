@@ -136,6 +136,21 @@ composition:
         evidence_source: OTHER
         snippet: "The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties."
         explanation: "The higher-yttria grades and their lower mechanical properties."
+  - name: Magnesium oxide
+    role: STABILIZER
+    chemical:
+      preferred_term: magnesia
+      term:
+        id: CHEBI:31794
+        label: magnesium oxide
+    description: "Stabilizer of the magnesia-stabilized zirconia tested in one implant study; not recorded as a class component."
+    evidence:
+      - reference: PMID:41046619
+        reference_title: "Simulated oral environment affects zirconia aging and mechanical strength."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Partially yttria- or magnesia-stabilized zirconia specimens were polished, acid-etched, or sandblasted."
+        explanation: "Magnesia as an alternative stabilizer, in one study."
 clinical_uses:
   - name: Crowns, CAD/CAM
     use_context: INDIRECT_RESTORATION
@@ -1222,4 +1237,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Processing route: dropped the unquoted pre-sintered and fully sintered details."
+  - timestamp: '2026-12-21T21:54:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Composition: added magnesium oxide (CHEBI:31794) as the stabilizer of one implant study's magnesia-stabilized zirconia (PMID:41046619)."
 updated_date: '2026-12-21'
