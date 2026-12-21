@@ -1,6 +1,73 @@
 id: OHD:0000036
 name: Resin-based composite
-description: A dental restoration material that is primarily composed of highly cross-linked organic polymeric matrix reinforced by filler particles and/or short fibers bound to the matrix by coupling agents and set by light and or chemically activated polymerization reaction.
+description: 'A dental restoration material of a dimethacrylate resin matrix, with Bis-GMA as the archetypal monomer, reinforced by an inorganic filler coupled to the matrix by silane; light-cured dimethacrylate composites conventionally use a camphorquinone-amine photoinitiator. Composites are grouped by filler architecture (microfilled, hybrid, microhybrid, nanofilled, nanohybrid) and by handling (flowable, packable, bulk-fill). They are the principal materials for direct tooth-coloured restorations in anterior and posterior teeth, used for cavity classes I to V, and are also used indirectly for inlays and onlays and, when 3D-printed, for provisional and selected indirect restorations. Polymerization shrinkage and its stress are the main materials problem. In posterior teeth the main reasons for failure are caries and fracture, and against amalgam the risk of failure and of secondary caries is higher.'
+description_evidence:
+  - reference: CFR:872.3690
+    reference_title: '21 CFR 872.3690 Tooth shade resin material'
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: 'Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.'
+    explanation: 'FDA identification: Bis-GMA as the named matrix monomer.'
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'The inorganic phase is coupled to this matrix through silane agents'
+    explanation: 'Introduction (background, so OTHER): the filler is coupled to the dimethacrylate matrix by silane. Open access, CC BY 4.0; quoted from the full text.'
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'a camphorquinone–amine system is conventional for dimethacrylate composites of this type'
+    explanation: 'The conventional photoinitiator. The review assumes it for one product on this basis only.'
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Contemporary materials are commonly grouped by their filler architecture into microfilled, hybrid, microhybrid, nanofilled, and nanohybrid categories, alongside handling-defined variants such as flowable, packable, and bulk-fill composites.'
+    explanation: 'The classification of composites.'
+  - reference: DOI:10.3390/jfb17100513
+    reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Resin-based composites have progressed from esthetically limited, mechanically fragile formulations into the principal materials used for direct tooth-coloured restorations in both anterior and posterior regions.'
+    explanation: 'Principal direct tooth-coloured material.'
+  - reference: PMID:39286910
+    reference_title: 'Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Composite materials are a viable option for the direct restoration of cavity Classes I-V and may also be used for restorations with cusp replacement, and tooth shape corrections.'
+    explanation: 'Guideline: indication classes.'
+  - reference: PMID:27452342
+    reference_title: 'Direct versus indirect inlay/onlay composite restorations in posterior teeth. A systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'To evaluate the long-term clinical performance of direct versus indirect composite inlays/onlays in posterior teeth.'
+    explanation: 'Indirect inlays and onlays.'
+  - reference: DOI:10.1016/j.jdent.2026.106626
+    reference_title: 'How durable are 3D-printed dental resin-based composites? An umbrella review'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: '3D-printed resins are viable options for provisional and selected indirect restorations, showing acceptable short-term performance. However, their long-term durability remains uncertain, and CAD/CAM-milled materials continue to offer superior mechanical and optical stability.'
+    explanation: '3D-printed use.'
+  - reference: PMID:21093034
+    reference_title: 'Resin composite--state of the art.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'The more recent research and development efforts have addressed the issue of polymerization shrinkage and its accompanying stress, which may have a deleterious effect on the composite/tooth interfacial bond.'
+    explanation: 'Shrinkage stress as the main problem.'
+  - reference: PMID:25048250
+    reference_title: 'Longevity of posterior composite restorations: a systematic review and meta-analysis.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'Main reasons for failure were caries and fracture.'
+    explanation: 'Failure reasons in posterior teeth.'
+  - reference: PMID:24683067
+    reference_title: 'Direct composite resin fillings versus amalgam fillings for permanent or adult posterior teeth.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: 'increased risk of secondary caries (RR 2.14, 95% CI 1.67 to 2.74, P value < 0.001 (low-quality evidence))'
+    explanation: 'Secondary caries against amalgam.'
 record_term:
   id: OHD:0000036
   label: resin-based composite dental restoration material
@@ -37,7 +104,20 @@ composition:
       term:
         id: CHEBI:25218
         label: methacrylate
-    description: Lower-viscosity monomers blended with Bis-GMA to control handling.
+    description: Low-viscosity diluents such as TEGDMA improve handling and conversion, at the cost of more polymerization shrinkage and water uptake. Urethane dimethacrylate (UDMA) is also common in the blend.
+    evidence:
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'High-molecular-weight monomers such as Bis-GMA and Bis-EMA increase rigidity but raise viscosity, whereas low-viscosity diluents such as TEGDMA improve handling and conversion at the expense of greater polymerisation shrinkage and water uptake.'
+        explanation: 'Introduction (background, so OTHER): the role of diluents.'
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: PARTIAL
+        evidence_source: OTHER
+        snippet: 'The organic phase of these materials is typically built from a blend of dimethacrylate monomers, most often bisphenol-A glycidyl dimethacrylate (Bis-GMA), urethane dimethacrylate (UDMA), bisphenol-A ethoxylated dimethacrylate (Bis-EMA), triethylene glycol dimethacrylate (TEGDMA), and poly(ethylene glycol) dimethacrylate (PEGDMA).'
+        explanation: 'The monomers named. PARTIAL: said of nanohybrid composites, the review''s subject.'
   - name: Inorganic filler (silica, glass, zirconia-silica)
     role: FILLER
     chemical:
@@ -45,12 +125,34 @@ composition:
       term:
         id: CHEBI:30563
         label: silicon dioxide
-    proportion: typically 60-80 wt% depending on type
+    description: The size, shape and volume fraction of the inorganic phase govern strength, wear resistance and surface behaviour. Filler content differs by type and product and is not given as a class range.
+    evidence:
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'This progress was driven largely by developments in filler technology, since the size, morphology, and volume fraction of the inorganic phase govern the strength, wear resistance, and surface behaviour that clinical service demands.'
+        explanation: 'Introduction (background, so OTHER).'
   - name: Silane coupling agent
     role: COUPLING_AGENT
-    description: Bonds filler particles to the polymer matrix.
+    description: Couples the inorganic filler to the polymer matrix; the filler-matrix interface affects reinforcement and resistance to hydrolytic breakdown.
+    evidence:
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'The inorganic phase is coupled to this matrix through silane agents, and the integrity of that filler–matrix interface influences both the initial reinforcement and the resistance of the material to hydrolytic breakdown over time.'
+        explanation: 'Introduction (background, so OTHER).'
   - name: Photoinitiator system (e.g. camphorquinone with amine co-initiator)
     role: INITIATOR
+    description: Conventional for light-cured dimethacrylate composites; manufacturers do not always state the initiator.
+    evidence:
+      - reference: DOI:10.3390/jfb17100513
+        reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'The photoinitiator is not specified in the manufacturer’s documentation, and no material-specific determination was found in the included studies; a camphorquinone–amine system is conventional for dimethacrylate composites of this type'
+        explanation: 'Results (the review''s own synthesis, OTHER as a narrative review).'
 clinical_uses:
   - name: Direct anterior and posterior restorations
     use_context: DIRECT_RESTORATION
@@ -65,23 +167,55 @@ clinical_uses:
         id: UBERON:0001091
         label: calcareous tooth
     indications:
-      - Restoration of carious lesions or structural defects in teeth
+      - Restoration of cavity classes I to V, cusp replacement and tooth shape corrections
     contraindications:
-      - Inability to achieve adequate moisture control during placement
+      - Class V restorations where adequate contamination control and adhesive technique cannot be ensured
     evidence:
+      - reference: PMID:39286910
+        reference_title: 'Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'Composite materials are a viable option for the direct restoration of cavity Classes I-V and may also be used for restorations with cusp replacement, and tooth shape corrections.'
+        explanation: 'Guideline: indications.'
+      - reference: PMID:39286910
+        reference_title: 'Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'For Class V restorations, composite materials can be used if adequate contamination control and adhesive technique are ensured.'
+        explanation: 'Guideline: the condition for class V, the basis of the contraindication.'
       - reference: PMID:21093034
         reference_title: Resin composite--state of the art.
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: the commercial materials that comprise the current armamentarium are of high quality and when used appropriately, have proven to deliver excellent clinical outcomes of adequate longevity
         explanation: Summarizes the clinical standing of current composites.
-  - name: Indirect inlays, onlays, and veneers
+  - name: Indirect inlays and onlays
     use_context: INDIRECT_RESTORATION
+    description: Indirect composite inlays and onlays in posterior teeth. A meta-analysis of trials found no significant difference in failure from direct inlays after 5 or 11 years, and one onlay trial reported 87% survival at 5 years. A German guideline prefers direct composite restorations to indirect composite inlays in posterior teeth.
     procedure:
       preferred_term: resin inlay
       term:
         id: OHD:0000096
         label: resin inlay restoration procedure
+    evidence:
+      - reference: PMID:27452342
+        reference_title: 'Direct versus indirect inlay/onlay composite restorations in posterior teeth. A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The meta-analysis indicated no statistically significant difference in the risk failure between direct and indirect inlays, after 5 years (RR: 1.54; 95% Cl: 0.42, 5.58; p=0.52) or 11 years of function (RR: 0.95; 95% Cl: 0.34, 2.63; p=0.92).'
+        explanation: 'Indirect against direct inlays.'
+      - reference: PMID:27452342
+        reference_title: 'Direct versus indirect inlay/onlay composite restorations in posterior teeth. A systematic review and meta-analysis.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Only one study dealt with onlays; an overall 5-year survival of 87% (95% CI: 81-93%) was reported.'
+        explanation: 'Onlays.'
+      - reference: PMID:39286910
+        reference_title: 'Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'In the posterior region, direct composite restorations should be preferred over indirect composite inlays.'
+        explanation: 'Guideline recommendation.'
   - name: 3D-printed provisional and selected indirect restorations
     description: Resin-based composites printed by photopolymerization (SLA, DLP, LCD) are used for provisional restorations and for selected indirect restorations such as inlays, onlays, overlays, crowns and veneers. Their long-term durability remains uncertain, and CAD/CAM-milled materials offer better mechanical and optical stability, so evidence does not yet support them for long-term definitive restorations.
     use_context: INDIRECT_RESTORATION
@@ -851,32 +985,86 @@ adverse_effects:
         explanation: Caries is named first among the failure reasons.
   - name: Environmental impact
     effect_category: ENVIRONMENTAL
-    description: A 2026 systematic review of 21 studies of amalgam and its alternatives found resin-based composite, like amalgam and glass ionomer cement, associated with environmental impact; confidence is limited by heterogeneous designs and outcomes and little comparative data. The abstract does not say what the impact is.
+    description: 'A 2026 systematic review of 21 studies, none at low risk of bias, found that all the restorative materials studied, resin-based composite among them, were associated with environmental impact, with confidence limited by heterogeneous designs and little comparative data. For composite it reported: total suspended solids in clinic wastewater above permissible limits, from composite and glass ionomer, in one high-risk-of-bias study whose clinics used amalgam separators; monomers in clinic and laboratory wastewater, TEGDMA most commonly; methacrylate emissions during placement within guidance levels; zebrafish toxicity of leachates below that of amalgam for a commercial composite; and a carbon footprint per procedure similar to amalgam''s and almost twice that of glass ionomer, from data on time and energy, not the material.'
     evidence:
       - reference: DOI:10.1038/s41405-026-00399-z
         reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
         supports: SUPPORT
-        evidence_source: OTHER
-        snippet: Alternative dental restorative materials include resin-based composite (RBC) and glass-ionomer cement (GIC), but both have uncertain environmental impacts.
-        explanation: 'Introduction (background, so OTHER): the alternatives to amalgam, and why the review asked.'
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Twenty-one studies ( n = 22 study reports) were included.'
+        explanation: 'Size of the review.'
       - reference: DOI:10.1038/s41405-026-00399-z
         reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
-        snippet: Twenty-one studies ( n = 22 study reports) were included.
-        explanation: Size of the review.
+        snippet: 'Furthermore, none of the studies had a low risk of bias.'
+        explanation: 'Discussion: quality of the studies.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data'
+        explanation: 'The review''s caveat.'
       - reference: DOI:10.1038/s41405-026-00399-z
         reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Materials included dental amalgam, RBC and GIC. Studies were highly heterogenous which limited the scope for synthesis of findings. All materials were associated with environmental impact.
-        explanation: RBC and GIC among the materials associated with environmental impact.
+        explanation: All the materials studied, composite among them, were associated with environmental impact.
       - reference: DOI:10.1038/s41405-026-00399-z
         reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
-        snippet: confidence in these findings is limited due to the heterogeneity of study designs, outcome measures, and limited comparative data
-        explanation: The review's caveat.
+        snippet: 'This showed that levels of total suspended solids derived from RBC and GIC materials were higher than permissible limits according to the Protection of the Environment Act (2003) and EU Directive 91/271/EEC.'
+        explanation: 'Results: wastewater solids. Open access, CC BY 4.0; quoted from the full text.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'the clinics in this study did use amalgam separators, and the study highlights how toxic discharge from mercury free restoration materials are not filtered effectively by separators'
+        explanation: 'Results: separators do not filter composite discharge.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The study was rated as high risk of bias.'
+        explanation: 'Results: quality of the wastewater-solids study (the sentence follows its description).'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Levels of BPA and Triethylene Glycol Dimethacrylate (TEGDMA) were statistically significant both during tests immediately after placement and after seven days.'
+        explanation: 'Results: monomers in clinic wastewater.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'TEGDMA was the most commonly detected monomer'
+        explanation: 'Results: laboratory leaching.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Levels of MMA were the highest, followed by HEMA, TEGDMA and EGDMA, but all were reported to be within recommended guidance levels.'
+        explanation: 'Results: emissions during composite restorations.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'The highest toxicity to zebrafish was caused by experimental composite, followed by dental amalgam, commercial RBC, GIC and alkasite.'
+        explanation: 'Results: animal toxicity.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'Per procedure, glass-ionomer restorations had just over half the carbon footprint of dental amalgam or RBC (8.58 vs 14.76 vs 14.75 kgCO2e respectively).'
+        explanation: 'Results: carbon footprint.'
+      - reference: DOI:10.1038/s41405-026-00399-z
+        reference_title: 'Environmental impact of dental amalgam and alternative restorative materials: a systematic review'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'most of the data for calculating carbon footprint of procedures was based on time and energy use, and that there were no data available relating to the materials themselves'
+        explanation: 'Results: the carbon footprint does not measure the material.'
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -898,6 +1086,12 @@ regulatory_status:
             label: resin filling restoration procedure
     source_url: https://www.ecfr.gov/current/title-21/section-872.3690
     evidence:
+      - reference: CFR:872.3690
+        reference_title: '21 CFR 872.3690 Tooth shade resin material'
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Tooth shade resin material is a device composed of materials such as bisphenol-A glycidyl methacrylate (Bis-GMA) intended to restore carious lesions or structural defects in teeth.'
+        explanation: 'The identification.'
       - reference: CFR:872.3690
         reference_title: 21 CFR 872.3690 Tooth shade resin material
         supports: SUPPORT
@@ -934,16 +1128,51 @@ discussions:
     posed_date: '2026-11-18'
   - discussion_id: environmental-impact-resin-based-composite
     kind: KNOWLEDGE_GAP
-    status: OPEN
+    status: RESOLVED
     prompt: 'The environmental impact entry quotes only the abstract of a systematic review (DOI:10.1038/s41405-026-00399-z), which does not say what the impact is. The review is CC BY 4.0; its Results should be read and the specific impacts it reports (and the studies behind them) quoted.'
+    resolved_date: '2026-12-21'
+    resolution_note: The review's full text (Results and Discussion) was read and the specific impacts it reports for resin-based composite are now quoted in the environmental impact entry.
 products:
   - name: Crown X
     description: 3D-printed resin-based composite compared with four CAD/CAM materials for biaxial flexural strength and modulus (PMID:40972242). The abstract does not name its manufacturer, and openFDA finds no 510(k) under this name.
+  - name: VarseoSmile Crown plus
+    manufacturer: BEGO
+    description: 3D-printed (DLP) resin composite for definitive crowns, in the bleaching and solvent-storage entries. Cleared under its exact name.
+    submissions:
+      - agency: FDA
+        submission_number: K201668
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2020-06-23'
+        product_code: EBF
+        regulation_number: '872.3690'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K201668
+  - name: Crowntec
+    manufacturer: Saremco Dental AG
+    description: 3D-printed (DLP) resin composite for definitive crowns, in the bleaching and solvent-storage entries. openFDA lists Saremco Print CROWNTEC (K213343, EBF), not an exact name match, so no submission is attached; the manufacturer is that 510(k)'s applicant.
+  - name: Permanent Crown Resin
+    manufacturer: Formlabs
+    description: Stereolithography-printed resin composite for definitive crowns, in the solvent-storage entries. openFDA lists no 510(k) under this name or under Formlabs for EBF.
+  - name: OnX Tough 2
+    manufacturer: SprintRay
+    description: 3D-printed (DLP) composite in the flexural, hardness and fatigue entries. openFDA lists OnX Tough (K230445, product code EBI, a denture resin), not this name, so no submission is attached.
+  - name: Grandio blocs
+    manufacturer: VOCO
+    description: Milled CAD/CAM composite, the comparator in the solvent-storage, flexural, hardness and fatigue entries. Cleared under its exact name.
+    submissions:
+      - agency: FDA
+        submission_number: K171200
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2017-08-10'
+        product_code: EBF
+        regulation_number: '872.3690'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K171200
 notes: OHD has no term for 3D-printed (additively manufactured) resin-based composite, so the 3D-printed entries in clinical_uses, properties and clinical_performance sit on this broader record; each names 3D printing in its name and conditions or population.
 parents:
   - OHD:0000000
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -1635,4 +1864,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Products: added Crown X (PMID:40972242); manufacturer not named, no 510(k) found."
+  - timestamp: '2026-12-21T20:42:45+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten from sources with description_evidence; composition rows quoted (diluents, filler, silane, photoinitiator) from the CC BY review DOI:10.3390/jfb17100513 and the unquoted 60-80 wt% filler range dropped; direct-use indications and the class V contraindication quoted from the guideline PMID:39286910; indirect use renamed to inlays and onlays and quoted (PMID:27452342, PMID:39286910); environmental impact rewritten from the full text of DOI:10.1038/s41405-026-00399-z and its KNOWLEDGE_GAP resolved; regulatory identification quoted; products VarseoSmile Crown plus (K201668), Crowntec, Permanent Crown Resin, OnX Tough 2 and Grandio blocs (K171200) added."
 updated_date: '2026-12-21'

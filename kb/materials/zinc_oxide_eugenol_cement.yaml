@@ -1,6 +1,37 @@
 id: OHD:0001007
 name: Zinc oxide eugenol cement
-description: A zinc-oxide cement dental restoration material containing eugenol as a liquid component to complete the acid-base reaction.
+description: A zinc oxide-eugenol cement, which FDA identifies as a device of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement, to affix crowns or bridges, or to protect the pulp; FDA classes it as class I and exempt from 510(k). Eugenol taken up by dentin from a ZOE cement lowered the later bond strength of resin composite in one study, whose authors advise avoiding ZOE in cavities to be restored with resin-based materials; another study found no effect on two dentin-bonding systems. As the sole agent in pulpotomy of primary teeth, zinc oxide eugenol had low success (65%) in a meta-analysis.
+description_evidence:
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+    explanation: FDA's identification of the device.
+  - reference: CFR:872.3275
+    reference_title: 21 CFR 872.3275 Dental cement
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: Class I (general controls). The device is exempt from the premarket notification procedures in subpart E of part 807 of this chapter subject to § 872.9.
+    explanation: Class and 510(k) exemption of the zinc oxide-eugenol branch.
+  - reference: PMID:23841789
+    reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thus, ZOE should be avoided in cavities later to be restored with resin-based materials.
+    explanation: The authors' conclusion, after finding lower microtensile bond strength on ZOE-exposed dentin.
+  - reference: PMID:10102752
+    reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thus, the ZOE cement did not influence the efficacy of two relatively new dentin-bonding systems.
+    explanation: A study that found no effect.
+  - reference: PMID:38129755
+    reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Zinc oxide eugenol, as a singular pulpotomy, had low success (65 percent).
+    explanation: Pooled success of ZOE alone as a pulpotomy agent in primary teeth.
 record_term:
   id: OHD:0001007
   label: zinc oxide eugenol cement dental restoration material
@@ -12,20 +43,44 @@ setting_mechanisms:
   - ACID_BASE_REACTION
 composition:
   - name: Zinc oxide
-    role: POWDER
     chemical:
       preferred_term: zinc oxide
       term:
         id: CHEBI:36560
         label: zinc oxide
+    evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol
+        explanation: The device is named for its two components.
   - name: Eugenol
-    role: LIQUID
     chemical:
       preferred_term: eugenol
       term:
         id: CHEBI:4917
         label: eugenol
-    description: The acidic phenol that chelates zinc to form the set matrix; also the source of the material's sedative effect on the pulp and its incompatibility with resin polymerization.
+    description: Taken up by dentin from a set ZOE cement. In one study, dentin under a ZOE cement (IRM Caps) for 1, 7 or 28 days held median eugenol of 0.33 to 2.9 nmol per mg, with no effect of exposure time; acid or EDTA conditioning reduced it.
+    evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol
+        explanation: The device is named for its two components.
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The quantity of eugenol ranged between 0.33 and 2.9 nmol mg⁻¹ of dentin (median values). No effect of the duration of exposure to ZOE was found. Conditioning with H₃PO₄ or EDTA significantly reduced the quantity of eugenol in dentin.
+        explanation: Eugenol retained in dentin after ZOE exposure.
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The ZOE cement (IRM Caps) was applied onto the dentin of human molars (21 per group) for 1, 7, or 28 d.
+        explanation: Exposure protocol.
 properties:
   - name: Compressive strength, modified temporary cement
     property_type: COMPRESSIVE_STRENGTH
@@ -39,10 +94,17 @@ properties:
         evidence_source: IN_VITRO
         snippet: All modified forms of the cement had a film thickness less than 25 microns and a compressive strength below 35 MPa.
         explanation: Bench values for a temporary ZOE cement; low strength is expected for this use.
+      - reference: PMID:10666964
+        reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Twelve modifications of a temporary cement were evaluated in terms of retentive strength, compressive strength at 24 h, film thickness and by scanning electron microscopy.
+        explanation: Conditions.
   - name: Film thickness, modified temporary cement
     property_type: FILM_THICKNESS
     value: less than 25
     unit: µm
+    conditions: Twelve modifications of a temporary ZOE cement
     evidence:
       - reference: PMID:10666964
         reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
@@ -50,11 +112,55 @@ properties:
         evidence_source: IN_VITRO
         snippet: All modified forms of the cement had a film thickness less than 25 microns and a compressive strength below 35 MPa.
         explanation: Same source as above.
+  - name: Effect of prior ZOE exposure on resin composite bond strength to dentin
+    property_type: BOND_STRENGTH
+    test_method: Microtensile bond strength; shear bond strength
+    conditions: In vitro; dentin exposed to an IRM ZOE cement before bonding resin composite, against unexposed dentin
+    description: The studies disagree. In one, ZOE exposure lowered microtensile bond strength with OptiBond FL at every exposure time, and with Gluma Classic after 7 and 28 days. In another, a ZOE cement (IRM) applied for 7 days did not change gap formation or shear bond strength with Gluma CPS or Scotchbond Multi-Purpose Plus.
+    evidence:
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Nevertheless, for OptiBond FL, exposure to ZOE significantly decreased the μTBS, regardless of the duration of exposure. For Gluma Classic, the μTBS decreased after exposure to ZOE for 7 and 28 d.
+        explanation: Lower bond strength after ZOE exposure.
+      - reference: PMID:10102752
+        reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The tooth surfaces involved were either freshly cut, or had been exposed to a ZOE cement (IRM) or to a non-ZOE cement (Cavit) for 7 d before application of a dentin-bonding system (Gluma CPS or Scotchbond Multi-Purpose Plus) and a resin composite (Z100).
+        explanation: Protocol of the study that found no effect.
+      - reference: PMID:10102752
+        reference_title: Influence of eugenol-containing temporary cement on efficacy of dentin-bonding systems.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: No differences were found in either wall-to-wall contraction or in bond strength between the three groups for either dentin-bonding system.
+        explanation: No effect found.
 clinical_uses:
   - name: Temporary filling
     use_context: TEMPORARY
-  - name: Temporary luting of provisional restorations
+    evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: Zinc oxide-eugenol is a device composed of zinc oxide-eugenol intended to serve as a temporary tooth filling
+        explanation: FDA identification.
+  - name: Luting of crowns and bridges
     use_context: LUTING
+    evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: to affix dental devices such as crowns or bridges
+        explanation: FDA identification.
+      - reference: PMID:10666964
+        reference_title: Retentive and compressive strengths of modified zinc oxide-eugenol cements.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: This investigation sought to improve the handling and physical properties of a commonly used temporary zinc oxide-eugenol cement
+        explanation: A temporary ZOE luting cement.
   - name: Base under restorations, pulp protection
     use_context: LINER_OR_BASE
     anatomical_site:
@@ -63,7 +169,47 @@ clinical_uses:
         id: UBERON:0001754
         label: dental pulp
     contraindications:
-      - Under or adjacent to resin-based materials, because eugenol inhibits free-radical polymerization
+      - In cavities later to be restored with resin-based materials, as advised by one in vitro study; another found no effect of ZOE on dentin bonding (see properties)
+    evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+        explanation: FDA identification.
+      - reference: PMID:23841789
+        reference_title: 'Temporary zinc oxide-eugenol cement: eugenol quantity in dentin and bond strength of resin composite.'
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Thus, ZOE should be avoided in cavities later to be restored with resin-based materials.
+        explanation: Basis of the contraindication.
+clinical_performance:
+  - name: Success of zinc oxide eugenol as the sole pulpotomy agent in primary teeth
+    measure_type: SUCCESS_RATE
+    value: '65'
+    unit: '%'
+    population: Primary teeth receiving vital pulp therapy, from a systematic review and meta-analyses updating 2016 evidence
+    comparator: Mineral trioxide aggregate pulpotomy (94%) and Biodentine pulpotomy (90%)
+    description: The review calls this low success. It is for ZOE used alone; the review gives no follow-up time for this figure.
+    evidence:
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Zinc oxide eugenol, as a singular pulpotomy, had low success (65 percent).
+        explanation: The pooled figure.
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Two calcium silicate cement (CSC) pulpotomies' success using mineral trioxide aggregate (MTA) and Biodentine® were 94 percent and 90 percent, respectively, greater than for direct pulp capping (DPC; 86 percent) and other pulpotomies (moderate certainty).
+        explanation: Comparators.
+      - reference: PMID:38129755
+        reference_title: 'Primary Tooth Vital Pulp Treatment Interventions: Systematic Review and Meta-Analyses.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: 'to update the 2016 systematic review evidence for vital pulp therapy (VPT) for primary teeth affected by caries or trauma.'
+        explanation: Population.
 regulatory_status:
   - agency: FDA
     status: EXEMPT
@@ -85,7 +231,14 @@ regulatory_status:
       - name: Application to a tooth to protect the pulp
         use_context: LINER_OR_BASE
     source_url: https://www.ecfr.gov/current/title-21/section-872.3275
+    notes: A search of openFDA by regulation number returns EMA, EMB, MZW and NEA; EMB (Zinc Oxide Eugenol) is the zinc oxide-eugenol code.
     evidence:
+      - reference: CFR:872.3275
+        reference_title: 21 CFR 872.3275 Dental cement
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: (1) Identification. Zinc oxide-eugenol is a device composed of zinc oxide-eugenol intended to serve as a temporary tooth filling or as a base cement to affix a temporary tooth filling, to affix dental devices such as crowns or bridges, or to be applied to a tooth to protect the tooth pulp.
+        explanation: Identification paragraph, quoted in full; the text recorded in identification.
       - reference: CFR:872.3275
         reference_title: 21 CFR 872.3275 Dental cement
         supports: SUPPORT
@@ -102,10 +255,19 @@ standards:
   - identifier: ISO 3107
     title: Dentistry - Zinc oxide/eugenol cements and zinc oxide/non-eugenol cements
     organization: ISO
+products:
+  - name: IRM
+    description: Zinc oxide-eugenol cement (IRM Caps in PMID:23841789; IRM in PMID:10102752) used in both bond-strength studies. Neither abstract names the maker. Zinc oxide-eugenol is 510(k)-exempt, and openFDA has no 510(k) under this name.
+discussions:
+  - discussion_id: zinc-oxide-eugenol-cement-standard
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: ISO 3107, carried over from the converted source, names zinc oxide/eugenol cements in its title, so it covers this material, but its edition and year were not checked (the ISO catalogue could not be read on 2026-12-21). Record the current edition, with a quote from the standard or its catalogue entry.
 parents:
   - OHD:0001022
+notes: The chelation chemistry and the sedative effect on the pulp that the converted record gave for eugenol were removed on 2026-12-21, as no checked source was found for them. All clinical and bench values are from PubMed abstracts.
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -131,4 +293,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T20:45:55+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten from CFR:872.3275, PMID:23841789, PMID:10102752 and PMID:38129755, with description_evidence; composition and clinical uses quoted (roles dropped as unquoted); unsourced eugenol chelation, pulp-sedation and polymerization-inhibition claims removed; the resin contraindication now rests on PMID:23841789 and the conflicting PMID:10102752 is recorded in a bond-strength row; clinical performance added (ZOE pulpotomy, 65%); identification quoted in full; product IRM added; ISO 3107 kept with an OPEN_QUESTION on its edition; status PROPOSED."
+updated_date: '2026-12-21'

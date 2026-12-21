@@ -1,0 +1,19 @@
+history_version: 1
+target:
+  kind: record
+  slug: silver_palladium_alloy_metal
+  path: kb/materials/silver_palladium_alloy_metal.yaml
+session:
+  id: 2026-12-21T204828Z-claude-code-a2fbf8
+  timestamp: '2026-12-21T20:48:28Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Added the Aurolite 2B product
+  details: Aurolite 2B is named in PMID:32490402, which a parent record (noble metal) now cites. Its exact-name
+    510(k) K940434 (Argen Precious Metals, EJT, 872.3060) is attached with the openFDA quote.

@@ -1,6 +1,55 @@
 id: OHD:0000136
 name: Titanium
-description: A metal dental restoration material that contains 85% or more titanium.
+description: Titanium, commercially pure or alloyed (typically Ti6Al4V), used for dental implants, implant abutments, cast crowns and fixed partial dentures, and removable partial denture frameworks. A review states that commercially pure titanium and titanium alloys display excellent corrosion resistance and biocompatibility, with Ti6Al4V used predominantly in orthopaedics and commercially pure titanium in dentistry; a corrosion study calls titanium the most common material for dental implants. FDA's endosseous dental implant regulation names titanium or titanium alloy as its example material. Frameworks are cast, milled or made by selective laser melting. A systematic review judged titanium hypersensitivity around implants rare but clinically relevant.
+description_evidence:
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+    explanation: The two families and their corrosion resistance and biocompatibility; a narrative review.
+  - reference: PMID:26952502
+    reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: 'Although the chemical composition and topography are considered important, the mechanical properties of the material and the loading conditions in the host have, conventionally, influenced material selection for different clinical applications: predominantly Ti6Al4V in orthopaedics while cp-Ti in dentistry.'
+    explanation: Which family each field uses.
+  - reference: PMID:22103963
+    reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: Titanium is the most common material chosen for dental implants because it is highly corrosion resistant because it constantly reforms a protective passive film layer.
+    explanation: Background statement in a corrosion study.
+  - reference: CFR:872.3640
+    reference_title: 21 CFR 872.3640 Endosseous dental implant
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+    explanation: The regulation's identification names titanium or titanium alloy.
+  - reference: PMID:27148982
+    reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: This systematic review aimed to evaluate whether the survival rate and predictability of zirconia abutments are similar to those of titanium abutments for single implant crowns in the posterior area.
+    explanation: Titanium implant abutments.
+  - reference: PMID:17211501
+    reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+    explanation: Cast crowns and fixed partial dentures, in both families.
+  - reference: PMID:41850866
+    reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: 'This study compared the shape accuracy, surface roughness, microstructure, and internal pores of CP-Ti RPD frameworks prepared using four CAD-CAM fabrication methods: (1) Ti-resin: casting from a three-dimensional (3D)-printed resin pattern; (2) Ti-wax: casting from a milled wax pattern; (3) Ti-milling: direct milling from a CP-Ti disc; and (4) Ti-SLM: selective laser melting.'
+    explanation: Removable partial denture frameworks, cast, milled or made by selective laser melting.
+  - reference: PMID:41581901
+    reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Despite the limited evidence, current data indicate that titanium hypersensitivity is rare but clinically relevant.
+    explanation: Hypersensitivity.
 record_term:
   id: OHD:0000136
   label: titanium dental restoration material
@@ -19,8 +68,14 @@ composition:
       term:
         id: CHEBI:33341
         label: titanium atom
-    proportion: 85% or more
-    description: Commercially pure grades (1-4) and alloys such as Ti-6Al-4V; see the child entries.
+    description: The base element of both commercially pure titanium and titanium alloys, typically Ti6Al4V; each family has its own record (commercially pure titanium, titanium alloy).
+    evidence:
+      - reference: PMID:26952502
+        reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+        explanation: Names the two families.
 clinical_uses:
   - name: Endosseous dental implant fixtures
     use_context: IMPLANT
@@ -41,6 +96,12 @@ clinical_uses:
         evidence_source: IN_VITRO
         snippet: Commercially pure titanium (cp Ti) and Ti-6Al-4V (Ti G5) alloy have limitations for biomedical application, due to lower mechanical strength and the possibility of ion release, respectively.
         explanation: Names the two titanium families used for implants and their respective trade-offs.
+      - reference: PMID:22103963
+        reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Titanium is the most common material chosen for dental implants because it is highly corrosion resistant because it constantly reforms a protective passive film layer.
+        explanation: Background statement in a corrosion study.
   - name: Implant abutments
     use_context: IMPLANT
     procedure:
@@ -48,13 +109,43 @@ clinical_uses:
       term:
         id: OHD:0000299
         label: dental implant abutment attachement procedure
-  - name: Crowns and frameworks
+    evidence:
+      - reference: PMID:27148982
+        reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: This systematic review aimed to evaluate whether the survival rate and predictability of zirconia abutments are similar to those of titanium abutments for single implant crowns in the posterior area.
+        explanation: Titanium abutments for single implant crowns, the comparator of the review.
+  - name: Cast crowns and fixed partial dentures
     use_context: INDIRECT_RESTORATION
     procedure:
       preferred_term: titanium crown
       term:
         id: OHD:0000140
         label: titanium crown restoration procedure
+    evidence:
+      - reference: PMID:17211501
+        reference_title: Marginal and internal adaptation of commercially pure titanium and titanium-aluminum-vanadium alloy cast restorations.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: The purpose of this in vitro study was to investigate the marginal accuracy and internal fit of complete cast crowns and three-unit fixed partial dentures (FPDs) cast with commercially pure titanium (CPTi) and Titanium-Aluminum-Vanadium alloy (Ti-6Al-4V).
+        explanation: Cast crowns and three-unit fixed partial dentures in both families; in vitro.
+  - name: Removable partial denture frameworks
+    use_context: PROSTHODONTIC
+    description: Shown in the sources for commercially pure titanium, cast, milled or made by selective laser melting.
+    evidence:
+      - reference: PMID:20140045
+        reference_title: '[Clinical evaluation of denture made of pure titanium].'
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: Due to the properties and biocompatibility, pure titanium can be used for denture base and frameworks of removable partial denture.
+        explanation: Pure titanium frameworks.
+      - reference: PMID:41850866
+        reference_title: Evaluation of CAD-CAM methods for fabrication of removable partial denture frameworks from commercially pure titanium.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: 'This study compared the shape accuracy, surface roughness, microstructure, and internal pores of CP-Ti RPD frameworks prepared using four CAD-CAM fabrication methods: (1) Ti-resin: casting from a three-dimensional (3D)-printed resin pattern; (2) Ti-wax: casting from a milled wax pattern; (3) Ti-milling: direct milling from a CP-Ti disc; and (4) Ti-SLM: selective laser melting.'
+        explanation: The four fabrication routes.
   - name: Milled frameworks for resin-veneered, screw-retained implant-supported fixed complete dentures
     use_context: PROSTHODONTIC
     anatomical_site:
@@ -70,6 +161,86 @@ clinical_uses:
         evidence_source: HUMAN_CLINICAL
         snippet: Exclusively screw-retained restorations were delivered. All resin-veneered titanium frameworks in this study were milled and all IFCDs were either screwed directly onto the implant or onto a multi-unit abutment.
         explanation: States that the titanium frameworks of the cohort's resin-veneered full-arch implant dentures were milled and screw-retained; supports the use only, not any outcome.
+properties:
+  - name: Corrosion resistance and passive film
+    property_type: CORROSION_RESISTANCE
+    description: A corrosion study attributes titanium's high corrosion resistance to a protective passive film that it constantly reforms, and a review states that commercially pure titanium and Ti6Al4V both display excellent corrosion resistance. Measured values belong on the child records.
+    evidence:
+      - reference: PMID:22103963
+        reference_title: 'Electrochemical behavior of titanium in artificial saliva: influence of pH.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Titanium is the most common material chosen for dental implants because it is highly corrosion resistant because it constantly reforms a protective passive film layer.
+        explanation: The passive film.
+      - reference: PMID:26952502
+        reference_title: Commercially pure titanium (cp-Ti) versus titanium alloy (Ti6Al4V) materials as bone anchored implants - Is one truly better than the other?
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: Commercially pure titanium (cp-Ti) and titanium alloys (typically Ti6Al4V) display excellent corrosion resistance and biocompatibility.
+        explanation: Both families.
+clinical_performance:
+  - name: Success of titanium abutments under posterior single implant crowns
+    measure_type: SUCCESS_RATE
+    value: '99.57'
+    unit: '%'
+    follow_up_years: 5
+    population: Pooled studies of fixed single implant crowns in posterior regions (11 studies included, 6 in the meta-analysis)
+    comparator: Zirconia abutments (99.3%)
+    description: Pooled 5-year success rate of titanium abutments. Veneer failure did not differ between the two abutment materials, and mean bone loss was 0.2 ± 0.13 mm with titanium against 0.38 ± 0.87 mm with zirconia. The review found the short-term results of zirconia abutments similar to titanium and advised caution with zirconia in posterior regions for lack of long-term data. The titanium grade is not stated.
+    evidence:
+      - reference: PMID:27148982
+        reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The pooled results for fixed implant single crowns in posterior areas showed a 5-year success rate of 99.3% for zirconia abutments and 99.57% for titanium abutments.
+        explanation: The pooled success rates.
+      - reference: PMID:27148982
+        reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Of these, 11 studies were included and only 6 studies were selected for meta-analysis.
+        explanation: Study counts.
+      - reference: PMID:27148982
+        reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: There was no statistical difference regarding veneer failure (P = .26). The pooled results of these studies showed that the mean bone loss was 0.38 ± 0.87 mm for zirconia and 0.2 ± 0.13 mm for titanium abutments.
+        explanation: Veneer failure and bone loss.
+      - reference: PMID:27148982
+        reference_title: Are Zirconia Implant Abutments Safe and Predictable in Posterior Regions? A Systematic Review and Meta-Analysis.
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: The short-term results of zirconia abutments regarding mechanical and biologic responses are similar to titanium abutments. Caution when using zirconia abutments in posterior regions is necessary until further clinical evidence shows favorable long-term results.
+        explanation: The review's conclusion.
+adverse_effects:
+  - name: Titanium hypersensitivity
+    effect_category: ALLERGIC_OR_HYPERSENSITIVITY
+    description: A systematic review found one prospective study and eight case reports, with 20 of 33 titanium implants in 21 patients diagnosed as hypersensitivity; 17 needed implant removal and three abutment replacement. It judged titanium hypersensitivity rare but clinically relevant, possibly with wear particles as co-factors. The review does not separate commercially pure titanium from alloys, so the effect is recorded on this class record.
+    evidence:
+      - reference: PMID:41581901
+        reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: These comprised one prospective study and eight case reports involving 21 patients and 33 titanium implants, 20 of which were diagnosed as titanium hypersensitivity cases based on skin testing, immunological assays, histological or immunohistochemical analysis, or clinical symptoms.
+        explanation: Cases.
+      - reference: PMID:41581901
+        reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: In 17 cases, implant removal was required, whereas three were managed by abutment replacement.
+        explanation: Management.
+      - reference: PMID:41581901
+        reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Despite the limited evidence, current data indicate that titanium hypersensitivity is rare but clinically relevant.
+        explanation: Rare but clinically relevant.
+      - reference: PMID:41581901
+        reference_title: 'Titanium hypersensitivity in dental implants: A systematic review of updated clinical evidence and diagnostic strategies.'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: Titanium micro-particles often originating from early mechanical wear may act as immunological co-factors in susceptible patients, underscoring the need for standardized and sensitive diagnostic protocols to support early and accurate identification.
+        explanation: Particles as co-factors.
 regulatory_status:
   - agency: FDA
     status: CLEARED
@@ -101,8 +272,14 @@ regulatory_status:
     restrictions:
       - Prescription device
     source_url: https://www.ecfr.gov/current/title-21/section-872.3640
-    notes: This regulation governs the implant as a device, of which titanium is the named material. Product codes are DZE (root-form), NRQ (blade-form), and OAT (orthodontic endosseous implant). Titanium crowns and frameworks fall under other regulations not yet recorded.
+    notes: This regulation governs the implant as a device, of which titanium is the named material. Product codes are DZE (root-form), NRQ (blade-form), and OAT (orthodontic endosseous implant). The regulation for titanium crowns and frameworks is not recorded; see discussions.
     evidence:
+      - reference: CFR:872.3640
+        reference_title: 21 CFR 872.3640 Endosseous dental implant
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: An endosseous dental implant is a prescription device made of a material such as titanium or titanium alloy that is intended to be surgically placed in the bone of the upper or lower jaw arches to provide support for prosthetic devices, such as artificial teeth, in order to restore a patient's chewing function.
+        explanation: Identification; names titanium or titanium alloy and the prescription restriction.
       - reference: CFR:872.3640
         reference_title: 21 CFR 872.3640 Endosseous dental implant
         supports: SUPPORT
@@ -127,17 +304,66 @@ regulatory_status:
         evidence_source: REGULATORY_DOCUMENT
         snippet: 'Product code: OAT Device name: Implant, Endosseous, Orthodontic Device class: 2 Regulation number: 872.3640 Submission type: 1'
         explanation: Device name, class and regulation of product code OAT. Submission type 1 is 510(k). A search by regulation number returns DZE, NRQ and OAT only. Read 2026-12-16 through openFDA, which serves FDA's Product Classification Database.
-standards:
-  - identifier: ISO 5832-2
-    title: Implants for surgery - Metallic materials - Part 2 - Unalloyed titanium
-    organization: ISO
-  - identifier: ISO 5832-3
-    title: Implants for surgery - Metallic materials - Part 3 - Wrought titanium 6-aluminium 4-vanadium alloy
-    organization: ISO
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.3630'
+    regulation_title: Endosseous dental implant abutment
+    device_class: CLASS_II
+    product_codes:
+      - NHA
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    special_controls:
+      - 'Class II Special Controls Guidance Document: Root-Form Endosseous Dental Implants and Endosseous Dental Implant Abutments'
+    identification: An endosseous dental implant abutment is a premanufactured prosthetic component directly connected to the endosseous dental implant and is intended for use as an aid in prosthetic rehabilitation.
+    approved_uses:
+      - name: Prosthetic component connected to an endosseous dental implant
+        use_context: IMPLANT
+        procedure:
+          preferred_term: dental implant abutment attachment
+          term:
+            id: OHD:0000299
+            label: dental implant abutment attachement procedure
+    source_url: https://www.ecfr.gov/current/title-21/section-872.3630
+    notes: The regulation names no material; it is recorded here because titanium abutments are this device type. A search by regulation number returns NHA and PNP; PNP is abutment design software, not a material device, and is not listed.
+    evidence:
+      - reference: CFR:872.3630
+        reference_title: 21 CFR 872.3630 Endosseous dental implant abutment
+        supports: PARTIAL
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: An endosseous dental implant abutment is a premanufactured prosthetic component directly connected to the endosseous dental implant and is intended for use as an aid in prosthetic rehabilitation.
+        explanation: Identification. PARTIAL because it names no material.
+      - reference: CFR:872.3630
+        reference_title: 21 CFR 872.3630 Endosseous dental implant abutment
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Class II (special controls). The guidance document entitled “Class II Special Controls Guidance Document: Root-Form Endosseous Dental Implants and Endosseous Dental Implant Abutments” will serve as the special control.'
+        explanation: Class and special control.
+      - reference: FDA_PRODUCT_CODE:NHA
+        reference_title: Abutment, Implant, Dental, Endosseous
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: NHA Device name: Abutment, Implant, Dental, Endosseous Device class: 2 Regulation number: 872.3630 Submission type: 1'
+        explanation: Device name, class and regulation of product code NHA. Submission type 1 is 510(k). A search by regulation number returns NHA and PNP. Read 2026-12-21 through openFDA, which serves FDA's Product Classification Database.
+      - reference: FDA_PRODUCT_CODE:PNP
+        reference_title: Dental Abutment Design Software For Dental Laboratory
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: 'Product code: PNP Device name: Dental Abutment Design Software For Dental Laboratory Device class: 2 Regulation number: 872.3630 Submission type: 1'
+        explanation: Why PNP is not listed; it is design software. Read 2026-12-21 through openFDA.
+discussions:
+  - discussion_id: titanium-standard-unalloyed
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: The converted source listed ISO 5832-2 (implants for surgery, unalloyed titanium) and ISO 5832-3 (wrought Ti-6Al-4V). They were removed from this record on 2026-12-21. ISO 5832-3 moved to the titanium alloy record, where a dental implant study (PMID:40295008) tested Ti6Al4V against it. No dental source read names ISO 5832-2 for commercially pure titanium, and the standard was not read. Find a dental source or the standard itself, and record ISO 5832-2 on the commercially pure titanium record if it applies.
+  - discussion_id: titanium-crown-regulation
+    kind: OPEN_QUESTION
+    status: OPEN
+    prompt: Which FDA regulation and product code cover titanium used for crowns, fixed partial dentures and removable partial denture frameworks? 21 CFR 872.3710 (base metal alloy) names nickel, chromium and cobalt as examples, not titanium, and 872.3640 covers only implants. Look up how titanium casting and milling alloys are cleared and record the regulation here.
 parents:
   - OHD:0000048
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -175,4 +401,16 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: 'Stated which product codes openFDA lists under each regulation, from the review of #123.'
-updated_date: '2026-12-16'
+  - timestamp: '2026-12-21T20:34:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Curated to PROPOSED: description rewritten from sources with description_evidence (PMIDs 26952502, 22103963, 27148982, 17211501, 41850866, 41581901; CFR:872.3640); composition row quoted and its unsourced '85% or more' proportion dropped; evidence added to the abutment and crown uses; new uses for removable partial denture frameworks; corrosion property, pooled abutment success (PMID:27148982) and titanium hypersensitivity (PMID:41581901) added; 872.3640 identification quoted; 872.3630 abutment regulation (NHA) added; ISO 5832-2 and 5832-3 removed (5832-3 moved to titanium alloy) with OPEN_QUESTIONs on the standard and the crown regulation."
+  - timestamp: '2026-12-21T20:34:25+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Status DRAFT to PROPOSED."
+updated_date: '2026-12-21'

@@ -1,6 +1,67 @@
 id: OHD:0001054
 name: Lithia based synthetic glass matrix ceramic
-description: A synthetic glass matrix ceramic that contains a lithium disilicate system (SiO2-Li2O-K2O-ZnO-P2O5 Al2O3-[zirconium dioxide] ZrO2).
+description: "A synthetic glass matrix ceramic that OHD defines by a lithium disilicate system (SiO2-Li2O-K2O-ZnO-P2O5 Al2O3, with zirconium dioxide ZrO2 in brackets). It belongs to the glass-matrix family of ceramic restorative materials, those in which a glass-matrix phase is present. It is made into restorations by pressing ingots with the lost-wax technique or by milling CAD/CAM blocks, which are either crystallized after milling or supplied fully crystallized. In one comparison a lithium disilicate glass-ceramic had a fracture toughness of 2.8 MPa m1/2, between that of glass-infused alumina (3.1) and zirconia (4.9) above it and micaceous glass-ceramics and feldspathic porcelains (under 2) below. Clinically, monolithic lithium disilicate single crowns had the highest five-year survival (98.5%) of the crown types in one meta-analysis, laminate veneers 96.81% at 10.4 years, and partial coverage restorations 93.7% in the short term."
+description_evidence:
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "an all-ceramic material is classified according to whether a glass-matrix phase is present (glass-matrix ceramics) or absent (polycrystalline ceramics) or whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)."
+    explanation: "The glass-matrix family, to which this synthetic glass matrix ceramic belongs (its parent is OHD:0001052)."
+  - reference: DOI:10.1016/j.dental.2026.05.021
+    reference_title: "Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Lithium disilicate is used both in the conventional workflow in form of ingots of lithium disilicate"
+    explanation: "Pressed from ingots; the same quote is under adverse_effects."
+  - reference: DOI:10.1016/j.dental.2026.05.021
+    reference_title: "Environmental impacts from conventional and digital dental crown fabrication workflows: A comparative life cycle assessment"
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "through a combination of lost-wax and molten pressing techniques and in the digital workflow by milling a (pre-) crystallized block finally resulting in a lithium disilicate (LS2) restoration"
+    explanation: "Pressing and milling."
+  - reference: DOI:10.1016/j.dental.2026.06.005
+    reference_title: "Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Amber Mill (AM), Amber Mill Direct (AMD), CEREC Tessera (CT), GC Initial LiSi Block (LiSi), and IPS e.max CAD (EM). AM, CT, and EM specimens were crystallized according to the manufacturer's instructions."
+    explanation: "Blocks crystallized after milling; the same quote is under properties."
+  - reference: DOI:10.1016/j.dental.2026.06.005
+    reference_title: "Comparative wear behavior of lithium disilicate CAD/CAM ceramics under simulated mastication"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Fully crystallized lithium disilicate ceramic"
+    explanation: "Table 1: blocks supplied fully crystallized (Amber Mill Direct and GC Initial LiSi Block)."
+  - reference: PMID:12901984
+    reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "The third group KIc values were 2.8 MPa m(1/2) for a lithium disilicate glass-ceramic, 3.1 MPa m(1/2) for a glass-infused alumina, and 4.9 MPa m(1/2) for zirconia."
+    explanation: "Fracture toughness; the same quote is under properties."
+  - reference: PMID:12901984
+    reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Upper toughness limits for the micaceous glass-ceramics and feldspathic porcelains were significantly raised compared to the base glasses, but remained under 2 MPa m(1/2)."
+    explanation: "The weaker glass-ceramics below it."
+  - reference: PMID:41489982
+    reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+    explanation: "Monolithic lithium disilicate crowns first of the crown types listed."
+  - reference: PMID:39523553
+    reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials."
+    explanation: "Laminate veneers."
+  - reference: PMID:40245384
+    reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC."
+    explanation: "Partial coverage restorations."
 record_term:
   id: OHD:0001054
   label: lithia based synthetic glass matrix ceramic dental restoration material
@@ -47,6 +108,41 @@ clinical_uses:
         evidence_source: HUMAN_CLINICAL
         snippet: This prospective randomized trial evaluated 12-month survival of PICN- and ZLS-ISCs supported by Straumann Bone Level Tapered (BLT) and CAMLOG Promote plus (PP) titanium implants.
         explanation: Study design and the two titanium implant systems.
+regulatory_status:
+  - agency: FDA
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: "The material-level device type for dental ceramics, as on Ceramic and per docs/regulatory.md. No regulation names lithium disilicate, and the identification's wording predates CAD/CAM blocks. Paragraph (b) assigns class II with no 510(k) exemption. Four products here were cleared under EIH: IPS e.max CAD (K051705), VITA SUPRINITY (K132070), Initial LiSi Block (K153130) and IPS Empress 2 (K982616); see products."
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "(a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish."
+        explanation: "Identification paragraph, quoted in full."
+      - reference: CFR:872.6660
+        reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "(b) Classification. Class II."
+        explanation: "Classification paragraph, quoted in full; it contains no exemption sentence."
+      - reference: FDA_PRODUCT_CODE:EIH
+        reference_title: "Powder, Porcelain"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1"
+        explanation: "Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only."
 properties:
   - name: Water contact angle, polished and untreated (IPS e.max CAD)
     property_type: OTHER
@@ -461,6 +557,32 @@ properties:
         evidence_source: IN_VITRO
         snippet: The hybrid ceramic samples, on the other hand, showed the highest Weibull modulus for fatigue (1.77), followed by IPS e.max CAD (1.21) and Bruxzir (1.14).
         explanation: Weibull moduli.
+  - name: Fracture toughness (lithium disilicate glass-ceramic, against other dental ceramics)
+    property_type: FRACTURE_TOUGHNESS
+    value: '2.8'
+    unit: MPa m^1/2
+    test_method: Single Edge Precracked Beam (SEPB) and Single Edge V-Notch Beam (SEVNB)
+    conditions: In vitro; one lithium disilicate glass-ceramic among dental ceramics tested in one study
+    description: Above micaceous glass-ceramics and feldspathic porcelains, which stayed under 2 MPa m1/2, and below a glass-infused alumina (3.1) and zirconia (4.9) in the same study.
+    evidence:
+      - reference: PMID:12901984
+        reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "The third group KIc values were 2.8 MPa m(1/2) for a lithium disilicate glass-ceramic, 3.1 MPa m(1/2) for a glass-infused alumina, and 4.9 MPa m(1/2) for zirconia."
+        explanation: "Source of the value and the comparison above."
+      - reference: PMID:12901984
+        reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Upper toughness limits for the micaceous glass-ceramics and feldspathic porcelains were significantly raised compared to the base glasses, but remained under 2 MPa m(1/2)."
+        explanation: "The comparison below."
+      - reference: PMID:12901984
+        reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Fracture toughness (KIc) values were obtained using Single Edge Precracked Beam (SEPB) and Single Edge V-Notch Beam (SEVNB) methods."
+        explanation: "Test methods."
 clinical_performance:
   - name: Survival of implant-supported single crowns at 12 months (VITA SUPRINITY)
     measure_type: SURVIVAL_RATE
@@ -579,6 +701,92 @@ clinical_performance:
         evidence_source: HUMAN_CLINICAL
         snippet: Antagonist wear was not analyzed.
         explanation: Antagonist wear was not measured.
+  - name: Five-year survival of monolithic lithium disilicate tooth-supported single crowns
+    measure_type: SURVIVAL_RATE
+    value: '98.5'
+    unit: '%'
+    follow_up_years: 5
+    population: 64 studies of 8051 all-ceramic and 3509 metal-ceramic tooth-supported single crowns; the abstract does not give the lithium disilicate count
+    comparator: Metal-ceramic single crowns, 97.1%; veneered leucite or lithium disilicate glass-ceramic, 95.7%
+    description: The highest five-year survival of the crown types listed. Monolithic lithium disilicate and monolithic zirconia crowns had significantly fewer ceramic fractures and chipping than veneered crowns.
+    evidence:
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+        explanation: "Source of the value and comparators."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Monolithic lithium-disilicate and monolithic zirconia crowns showed significantly fewer ceramic fractures and chipping compared to veneered alternatives."
+        explanation: "The fracture and chipping comparison."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs."
+        explanation: "Source of the population counts."
+  - name: Survival of lithium disilicate laminate veneers at 10.4 years
+    measure_type: SURVIVAL_RATE
+    value: '96.81'
+    unit: '%'
+    follow_up_years: 10.4
+    population: 29 studies of anterior and premolar ceramic laminate veneers
+    comparator: Feldspathic veneers 96.13%; leucite-reinforced glass-ceramic veneers 93.70%
+    description: No difference in survival was found between materials; lithium disilicate veneers had lower long-term complication rates.
+    evidence:
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Meta-analysis revealed a pooled survival-rate of 96.13% for feldspathic, 93.70% for LRGC and 96.81% for LDS at 10.4 years. No difference was found between materials."
+        explanation: "Source of the value, comparators and the no-difference finding."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "LDS slightly outperforms feldspathic and LRGC laminate-veneers with lower long-term complication rates."
+        explanation: "Complication rates."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Twenty-nine studies were included."
+        explanation: "Study count."
+      - reference: PMID:39523553
+        reference_title: "Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "To analyze survival and complication rates for anterior and premolar laminate-veneers out of different ceramic materials"
+        explanation: "Anterior and premolar scope."
+  - name: Short-term survival of lithium disilicate partial coverage restorations
+    measure_type: SURVIVAL_RATE
+    value: '93.7'
+    unit: '%'
+    population: 35 publications reviewed for a consensus conference on ceramic partial coverage restorations and laminate veneers
+    comparator: Resin-matrix ceramic partial coverage restorations, 89.3%
+    description: Short-term only, as the source states; the abstract gives no follow-up time. Lithium disilicate performed slightly better for retention and fracture resistance.
+    evidence:
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "PCRs demonstrated high short-term survival rates, with 93.7% for LDS and 89.3% for RMC."
+        explanation: "Source of both figures and of the short-term qualifier."
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "LDS showed slightly better performance in terms of retention and fracture resistance."
+        explanation: "The comparison in the description."
+      - reference: PMID:40245384
+        reference_title: "Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "A systematic screening of the literature identified 35 publications, which were critically reviewed based on PRISMA guidelines, resulting in two systematic reviews."
+        explanation: "Publication count."
 adverse_effects:
   - name: Wear of steatite antagonists (five CAD/CAM lithium disilicates)
     effect_category: ANTAGONIST_WEAR
@@ -799,11 +1007,65 @@ adverse_effects:
 products:
   - name: VITA SUPRINITY
     manufacturer: VITA Zahnfabrik H. Rauter GmbH & Co. KG
-    description: Zirconia-reinforced lithium silicate CAD/CAM block, milled and then fired for crystallization; its 12-month results as implant-supported crowns are from DOI:10.1186/s40729-026-00671-9. No 510(k) record was looked up.
+    description: Zirconia-reinforced lithium silicate CAD/CAM block, milled and then fired for crystallization; its 12-month results as implant-supported crowns are from DOI:10.1186/s40729-026-00671-9. Cleared by 510(k) K132070 (device name VITA SUPRINITY(R)), product code EIH.
+    submissions:
+      - agency: FDA
+        submission_number: K132070
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2014-01-31'
+        product_code: EIH
+        regulation_number: '872.6660'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K132070
   - name: IPS e.max CAD
     manufacturer: Ivoclar Vivadent
-    description: Lithium disilicate CAD/CAM block, crystallized after milling; its untreated water contact angle is from DOI:10.1186/s40729-026-00685-3. No 510(k) record was looked up.
-notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. Those five brands are named in the entries but not added under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
+    description: Lithium disilicate CAD/CAM block, crystallized after milling; its untreated water contact angle is from DOI:10.1186/s40729-026-00685-3. Its wear, hardness, flexural strength and fatigue entries are from DOI:10.1016/j.dental.2026.06.005, PMID:40972242 and PMID:41151461. Cleared together with IPS e.max ZirCAD by 510(k) K051705 (device name IPS E.MAX CAD/IPS E.MAX ZIRCAD), product code EIH.
+    submissions:
+      - agency: FDA
+        submission_number: K051705
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2005-10-14'
+        product_code: EIH
+        regulation_number: '872.6660'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K051705
+  - name: Amber Mill
+    manufacturer: Hass Corp.
+    description: "Lithium disilicate CAD/CAM block, crystallized after milling; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant. No 510(k) is attached: the closest clearance, K160102, is named Amber Mill Series and Amber Press Series, not this block alone."
+  - name: Amber Mill Direct
+    manufacturer: Hass Corp.
+    description: "Lithium disilicate CAD/CAM block supplied fully crystallized; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant. No 510(k) is attached: the closest clearance, K202952, is named Amber Mill Q Series & Amber Mill Direct Series."
+  - name: GC Initial LiSi Block
+    manufacturer: GC America, Inc.
+    description: "Lithium disilicate CAD/CAM block supplied fully crystallized; its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Cleared by 510(k) K153130 under the device name Initial LiSi Block (GC is the manufacturer's brand), product code EIH; manufacturer from that 510(k)'s applicant."
+    submissions:
+      - agency: FDA
+        submission_number: K153130
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '2016-09-13'
+        product_code: EIH
+        regulation_number: '872.6660'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K153130
+  - name: CEREC Tessera
+    manufacturer: Dentsply Sirona
+    description: "CAD/CAM block its source describes as a partially crystallized lithium di/alumino silicate ceramic, crystallized after milling; a broad fit here (see notes). Its wear, hardness and antagonist wear entries are from DOI:10.1016/j.dental.2026.06.005. Manufacturer from the openFDA applicant of the CEREC Tessera abutment block 510(k)s (K221402, K252248), which are for abutments and are not attached."
+  - name: IPS e.max Press
+    manufacturer: Ivoclar AG
+    description: "Pressable lithium disilicate; named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. openFDA lists IPS E.MAX PRESS MULTI (K120134) and abutment solutions, but no clearance under this exact name, so none is attached."
+  - name: Empress 2
+    manufacturer: Ivoclar AG
+    description: "Early lithium disilicate formulation, named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. Cleared by 510(k) K982616 under the device name IPS EMPRESS 2 (IPS is the manufacturer's line name), product code EIH."
+    submissions:
+      - agency: FDA
+        submission_number: K982616
+        pathway: PREMARKET_NOTIFICATION_510K
+        decision: CLEARED
+        decision_date: '1998-09-08'
+        product_code: EIH
+        regulation_number: '872.6660'
+        source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K982616
+notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. All five are listed under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
 discussions:
   - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate
     kind: CURATION_TODO
@@ -812,7 +1074,7 @@ discussions:
 parents:
   - OHD:0001052
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -1498,6 +1760,36 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Review of #133: veneer fatigue quote extended to the sentence that states the significance result."
+  - timestamp: '2026-12-21T20:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description from sources (glass-matrix family PMID:25965634, pressing and milling, fracture toughness PMID:12901984, crown, veneer and partial coverage survival) and added description_evidence."
+  - timestamp: '2026-12-21T20:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added regulatory_status 872.6660 (EIH, class II, 510(k)), quoted from the CFR and the product code, as on Ceramic."
+  - timestamp: '2026-12-21T20:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added fracture toughness (2.8 MPa m1/2, PMID:12901984) and three clinical_performance rows reused from Ceramic's sources: monolithic crowns 98.5% at 5 years (PMID:41489982), laminate veneers 96.81% at 10.4 years (PMID:39523553), partial coverage restorations 93.7% short term (PMID:40245384)."
+  - timestamp: '2026-12-21T20:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added Amber Mill, Amber Mill Direct, GC Initial LiSi Block, CEREC Tessera, IPS e.max Press and Empress 2; attached 510(k)s K132070 (VITA SUPRINITY), K051705 (IPS e.max CAD), K153130 (Initial LiSi Block) and K982616 (IPS EMPRESS 2) from openFDA; notes updated."
+  - timestamp: '2026-12-21T20:33:58+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Status DRAFT to PROPOSED."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9

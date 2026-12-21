@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: lithia_based_synthetic_glass_matrix_ceramic
+  path: kb/materials/lithia_based_synthetic_glass_matrix_ceramic.yaml
+session:
+  id: 2026-12-21T203828Z-claude-code-96e9cb
+  timestamp: '2026-12-21T20:38:28Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: 'Curated to PROPOSED: sourced description, 872.6660 status, reused crown, veneer and PCR survival,
+    six brands, four 510(k)s'
+  details: Description rewritten with description_evidence (PMID:25965634, DOI:10.1016/j.dental.2026.05.021,
+    DOI:10.1016/j.dental.2026.06.005, PMID:12901984, PMID:41489982, PMID:39523553, PMID:40245384). regulatory_status
+    872.6660 (EIH) added, quoted. Fracture toughness 2.8 MPa m1/2 and three clinical_performance rows
+    reused from Ceramic's sources. Products Amber Mill, Amber Mill Direct, GC Initial LiSi Block, CEREC
+    Tessera, IPS e.max Press, Empress 2 added; 510(k)s K132070, K051705, K153130, K982616 attached from
+    openFDA; Amber Mill (K160102, K202952 are series names) and CEREC Tessera (abutment-block 510(k)s
+    only) not attached. Status PROPOSED.

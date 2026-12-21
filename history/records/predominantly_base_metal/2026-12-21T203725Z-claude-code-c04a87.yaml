@@ -1,0 +1,26 @@
+history_version: 1
+target:
+  kind: record
+  slug: predominantly_base_metal
+  path: kb/materials/predominantly_base_metal.yaml
+session:
+  id: 2026-12-21T203725Z-claude-code-c04a87
+  timestamp: '2026-12-21T20:37:25Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated predominantly base metal to PROPOSED
+  details: 'Description rewritten from PMID:26393194 (ADA three-group classification), CFR:872.3710, PMID:1777669,
+    PMID:24843400 (Co-Cr classed as predominantly base metal; uses; replacing Ni-Cr), PMID:37355405 (milling
+    and laser melting), PMID:9516269 (RPD market), PMID:8642521, PMID:10668036 and PMID:21489358, with
+    description_evidence. Composition quoted; beryllium added (CHEBI:30501). Uses quoted; implant frameworks
+    added. Properties added: castability, Ni-Cr-Be porcelain bond, bond by particle size (PMID:26929487),
+    recast tensile strength and roughness (PMID:26393194), Co-Cr ion release under ISO 22674 (PMID:32490402).
+    Adverse-effect quotes extended to cover descriptions; salivary nickel added. CFR identification and
+    special-control quotes added. No products: Co-Cr and Ni-Cr brands belong on their own records. Status
+    PROPOSED.'

@@ -1,0 +1,76 @@
+reference_id: DOI:10.3390/jfb17100513
+title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
+source_char_count: 37990
+excerpts:
+- text: Contemporary materials are commonly grouped by their filler architecture into microfilled, hybrid, microhybrid, nanofilled, and nanohybrid categories, alongside handling-defined variants such as flowable, packable, and bulk-fill composites.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: High-molecular-weight monomers such as Bis-GMA and Bis-EMA increase rigidity but raise viscosity, whereas low-viscosity diluents such as TEGDMA improve handling and conversion at the expense of greater polymerisation shrinkage and water uptake.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Resin-based composites have progressed from esthetically limited, mechanically fragile formulations into the principal materials used for direct tooth-coloured restorations in both anterior and posterior regions.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The inorganic phase is coupled to this matrix through silane agents
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The inorganic phase is coupled to this matrix through silane agents, and the integrity of that filler–matrix interface influences both the initial reinforcement and the resistance of the material to hydrolytic breakdown over time.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The organic phase of these materials is typically built from a blend of dimethacrylate monomers, most often bisphenol-A glycidyl dimethacrylate (Bis-GMA), urethane dimethacrylate (UDMA), bisphenol-A ethoxylated dimethacrylate (Bis-EMA), triethylene glycol dimethacrylate (TEGDMA), and poly(ethylene glycol) dimethacrylate (PEGDMA).
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: The photoinitiator is not specified in the manufacturer’s documentation, and no material-specific determination was found in the included studies; a camphorquinone–amine system is conventional for dimethacrylate composites of this type
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: This progress was driven largely by developments in filler technology, since the size, morphology, and volume fraction of the inorganic phase govern the strength, wear resistance, and surface behaviour that clinical service demands.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: a camphorquinone–amine system is conventional for dimethacrylate composites of this type
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Filtek™ Z550 (3M ESPE, St. Paul, MN, USA) was introduced in 2012 as a universal nanohybrid
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: Nanohybrid composites now represent the dominant category for universal restorative use.
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'
+- text: nanofilled and nanohybrid composites combine discrete nanoparticles with nanoscale clusters or conventional glass fillers to reconcile mechanical reinforcement with a fine, polishable surface
+  verification:
+    method: local_full_text
+    source_sha256: d76820b9cf1c6a12f37db86da3b1552afa0c1536d71feac07ba643e24a46c56c
+    validator_version: 0.10.0
+    verified_at: '2026-12-21'

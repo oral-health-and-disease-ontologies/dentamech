@@ -1,0 +1,25 @@
+history_version: 1
+target:
+  kind: record
+  slug: hydroxyethyl_methacrylate
+  path: kb/materials/hydroxyethyl_methacrylate.yaml
+session:
+  id: 2026-12-21T204509Z-claude-code-d6964f
+  timestamp: '2026-12-21T20:45:09Z'
+  actors:
+  - type: ai_agent
+    name: claude-code
+    model: claude-opus-5-5
+    agent_tool: claude-code
+events:
+- type: EDIT
+  outcome: changed
+  summary: Curated hydroxyethyl methacrylate from DRAFT to PROPOSED
+  details: 'Quoted the HEMA-allergy contraindication from PMID:37752620 and PMID:37778325 (PARTIAL: the
+    contraindication follows from the allergy) and narrowed it to methacrylates that cross-react. Added
+    description_evidence for the host products the description names (PMID:26916063, PMID:26714346, PMID:34013195),
+    all already cited in clinical_uses. Looked up Scotchbond Universal, Gluma Desensitizer and Vitremer
+    in openFDA by name and applicant: no exact-name 510(k), so none attached; manufacturers given from
+    the openFDA applicants. Verified ISO 29022, ISO 7405 and ISO/TS 16506 against their FDA recognition
+    records (product code KLE) and ISO 9917-2 by PMID:29508472, which applied it to resin-modified glass
+    ionomers; kept all five standards.'

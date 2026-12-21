@@ -503,6 +503,12 @@ products:
       explanation: Device name, applicant, product code, regulation, decision and its date. Read 2026-12-16 through openFDA, which serves FDA's 510(k) database.
 - name: IPS Empress CAD
   description: CAD/CAM leucite-reinforced glass-ceramic milling block tested for biaxial flexural strength (PMID:33940666) and SEVNB fracture toughness (PMID:30849010). No separate 510(k) entry under this device name was returned by openFDA.
+- name: Esthetic Empress
+  description: Pressable leucite-based core ceramic tested for biaxial flexural strength and fracture toughness (PMID:25489158). The abstract names no manufacturer, and openFDA has no 510(k) under this name.
+- name: Cergo
+  description: Pressable leucite-based core ceramic tested for biaxial flexural strength and fracture toughness (PMID:25489158). The abstract names no manufacturer, and openFDA has no 510(k) under this name.
+- name: Performance Plus
+  description: Pressable leucite-based core ceramic tested for biaxial flexural strength and fracture toughness (PMID:25489158). The abstract names no manufacturer, and openFDA has no dental 510(k) under this name.
 discussions:
 - discussion_id: chebi-term-leucite
   kind: CURATION_TODO
@@ -575,4 +581,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "JMBBM batch: added the bonded biaxial flexural strength ranking of IPS Empress CAD (PMID:40972242), from the abstract."
+- timestamp: '2026-12-21T20:47:58+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Products: added Esthetic Empress, Cergo and Performance Plus from PMID:25489158."
 updated_date: '2026-12-21'

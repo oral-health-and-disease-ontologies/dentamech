@@ -1,6 +1,6 @@
 id: OHD:0000135
 name: Ceramic
-description: A dental restoration material that has a nonmetallic inorganic structure consisting primarily of compounds containing oxygen combined with one or more metallic or semi-metallic elements that are processed at high temperatures, pressed, and polished or milled.
+description: "A dental restoration material that OHD defines as having a nonmetallic inorganic structure, consisting primarily of compounds of oxygen with one or more metallic or semi-metallic elements, processed at high temperatures, pressed, and polished or milled. Ceramic restorative materials fall into three families by the phases they contain: glass-matrix ceramics, which have a glass phase; polycrystalline ceramics, which have none; and resin-matrix ceramics, with an organic matrix highly filled with ceramic particles. FDA classifies the material as porcelain powder for clinical use (21 CFR 872.6660, class II), a mixture of kaolin, felspar, quartz or other substances heated to a high temperature to produce a hard prosthesis with a glass-like finish, for artificial teeth, jacket crowns, facings and veneers. In one study fracture toughness ran from under 2 MPa m1/2 for micaceous glass-ceramics and feldspathic porcelains to 4.9 MPa m1/2 for zirconia. Ceramics are used for inlays, onlays, crowns, laminate veneers, fixed partial dentures and implant restorations. In one meta-analysis five-year survival of tooth-supported single crowns was 90.4% for feldspathic or silica-based ceramic and 98.5% for monolithic lithium disilicate, against 97.1% for metal-ceramic; in inlays and onlays fracture or chipping was the most frequent cause of failure."
 description_evidence:
   - reference: CFR:872.6660
     reference_title: 21 CFR 872.6660 Porcelain powder for clinical use
@@ -32,6 +32,54 @@ description_evidence:
     evidence_source: OTHER
     snippet: laboratory/chairside milling units to manufacture dental restorations and appliances from multiple materials including wax, metals, composite resins, and ceramics
     explanation: Milling of ceramics with CAD/CAM units.
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "This new classification system categorizes ceramic restorative materials into three families: (1) glass-matrix ceramics, (2) polycrystalline ceramics, and (3) resin-matrix ceramics."
+    explanation: "The three families."
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "an all-ceramic material is classified according to whether a glass-matrix phase is present (glass-matrix ceramics) or absent (polycrystalline ceramics) or whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)."
+    explanation: "What separates the families."
+  - reference: CFR:872.6660
+    reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: "(a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish."
+    explanation: "The FDA identification of the device type."
+  - reference: CFR:872.6660
+    reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+    supports: SUPPORT
+    evidence_source: REGULATORY_DOCUMENT
+    snippet: "(b) Classification. Class II."
+    explanation: "Class II."
+  - reference: PMID:12901984
+    reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Upper toughness limits for the micaceous glass-ceramics and feldspathic porcelains were significantly raised compared to the base glasses, but remained under 2 MPa m(1/2)."
+    explanation: "Low end of the toughness values; the row is under properties."
+  - reference: PMID:12901984
+    reference_title: "Influence of microstructure and chemistry on the fracture toughness of dental ceramics."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "The third group KIc values were 2.8 MPa m(1/2) for a lithium disilicate glass-ceramic, 3.1 MPa m(1/2) for a glass-infused alumina, and 4.9 MPa m(1/2) for zirconia."
+    explanation: "Zirconia at 4.9."
+  - reference: PMID:41489982
+    reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+    explanation: "Crown survival by type; the row is under clinical_performance."
+  - reference: PMID:27287305
+    reference_title: "Survival Rate of Resin and Ceramic Inlays, Onlays, and Overlays: A Systematic Review and Meta-analysis."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Ceramic inlays, onlays, and overlays showed high survival rates at 5 y and 10 y, and fractures were the most frequent cause of failure."
+    explanation: "Inlays and onlays; the same quote is under clinical_uses."
 record_term:
   id: OHD:0000135
   label: ceramic dental restoration material
@@ -73,7 +121,7 @@ setting_mechanisms:
 composition:
   - name: Glass-matrix phase
     role: MATRIX
-    description: An amorphous silicate glass phase. Its presence or absence is the criterion that separates the two inorganic families of the class, and so separates this entry's children Glass matrix ceramic and Polycrystalline ceramic.
+    description: "A glass phase. Its presence or absence separates the glass-matrix and polycrystalline families, this entry's children Glass matrix ceramic and Polycrystalline ceramic."
     evidence:
       - reference: PMID:25965634
         reference_title: A new classification system for all-ceramic and ceramic-like restorative materials.
@@ -178,7 +226,7 @@ composition:
         explanation: Places zirconia at the top of the class's toughness range.
   - name: Yttrium oxide
     role: STABILIZER
-    description: Stabiliser of the zirconia materials, whose yttria content indexes the zirconia grades (3Y, 4Y, 5Y). Raising it buys translucency and costs strength. No ChEBI term exists for yttrium oxide.
+    description: "Stabiliser of the zirconia materials, whose grades are named by yttria content (3Y, 4Y, 5Y). 4Y-PSZ is stronger than 5Y-PSZ, and yttria content changes translucency. No ChEBI term exists for yttrium oxide."
     evidence:
       - reference: PMID:40738693
         reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
@@ -200,7 +248,7 @@ composition:
         explanation: Names yttria as the stabiliser of the zirconia materials, graded by yttria content.
   - name: Organic resin matrix
     role: MATRIX
-    description: Present only in the resin-matrix family, which is why that family is a child of this entry rather than of the resin composite branch.
+    description: "Present only in the resin-matrix family."
     evidence:
       - reference: PMID:25965634
         reference_title: A new classification system for all-ceramic and ceramic-like restorative materials.
@@ -323,7 +371,7 @@ clinical_uses:
         explanation: Source of the statement that no monolithic zirconia implant crown study met the review's criteria.
   - name: Implant abutment
     use_context: IMPLANT
-    description: Evidenced here for zirconia only, and in vitro only. Ceramic abutments reach market under the abutment device type, not under the material's own regulation; see notes.
+    description: "Evidenced here for zirconia only, and in vitro only."
     evidence:
       - reference: PMID:40551320
         reference_title: Surface Properties, Biocompatibility, and Bacterial Adherence of Four Zirconia Variants for Aesthetic Zone Abutments.
@@ -395,18 +443,18 @@ regulatory_status:
 properties:
   - name: Flexural strength, leucite-reinforced glass-ceramic
     property_type: FLEXURAL_STRENGTH
-    value: 124.89-163.95
+    value: "124.89 (Performance Plus); 152.22 (Cergo); 163.95 (Esthetic Empress)"
     unit: MPa
     test_method: Biaxial flexure
     conditions: Three commercial pressable leucite-based core ceramics, as-fired
-    description: The low end of the class's strength range. After 9% hydrofluoric acid etching the same three materials fell to 98.37-143.74 MPa.
+    description: "Three commercial pressable leucite-based core ceramics. After 9% hydrofluoric acid etching their strength fell to 98.37 MPa (Performance Plus), 117.42 MPa (Cergo) and 143.74 MPa (Esthetic Empress)."
     evidence:
       - reference: PMID:25489158
         reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: Core material Performance Plus had the lowest biaxial strength of 124.89 MPa, Cergo had strength of 152.22 MPa and the highest value of 163.95 was reported for Esthetic Empress.
-        explanation: Gives the three values the range is taken from.
+        explanation: "Source of the three values."
       - reference: PMID:25489158
         reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
         supports: SUPPORT
@@ -419,7 +467,7 @@ properties:
     unit: MPa
     test_method: Pooled across laboratory studies; ISO 6872 adherence recommended by the authors
     conditions: 78 in vitro studies of commercially available translucent zirconia
-    description: The upper part of the class's strength range, and the clearest illustration that strength inside the class is set by stabiliser content rather than by the class itself.
+    description: "Pooled from 78 laboratory studies; 4Y-PSZ was significantly stronger than 5Y-PSZ (P = 0.005). The authors caution that differences in processing make the values hard to compare."
     evidence:
       - reference: PMID:40738693
         reference_title: Flexural strength of translucent zirconia for single crowns and fixed dental prostheses-A systematic review.
@@ -439,31 +487,31 @@ properties:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: A total of 78 laboratory studies met the inclusion criteria.
         explanation: Source of the study count.
-  - name: Fracture toughness across the class
+  - name: Fracture toughness by ceramic type (one study)
     property_type: FRACTURE_TOUGHNESS
-    value: <2 (micaceous glass-ceramic, feldspathic porcelain) to 4.9 (zirconia)
+    value: "<2 (micaceous glass-ceramics, feldspathic porcelains); 2.8 (lithium disilicate glass-ceramic); 3.1 (glass-infused alumina); 4.9 (zirconia)"
     unit: MPa m^1/2
     test_method: Single Edge Precracked Beam (SEPB) and Single Edge V-Notch Beam (SEVNB)
-    description: The widest well-measured span of a mechanical property inside the class, measured across its inorganic families.
+    description: "From one study of dental ceramics in three groups. The authors read the chemistry of each material as defining a band of achievable values."
     evidence:
       - reference: PMID:12901984
         reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: Upper toughness limits for the micaceous glass-ceramics and feldspathic porcelains were significantly raised compared to the base glasses, but remained under 2 MPa m(1/2).
-        explanation: Caps the weakest families of the class. This is their ceiling, so the class floor lies below it.
+        explanation: "The micaceous glass-ceramics and feldspathic porcelains stayed under 2 MPa m1/2."
       - reference: PMID:12901984
         reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The third group KIc values were 2.8 MPa m(1/2) for a lithium disilicate glass-ceramic, 3.1 MPa m(1/2) for a glass-infused alumina, and 4.9 MPa m(1/2) for zirconia.
-        explanation: Establishes the upper bound and the two intermediate steps.
+        explanation: "The values for the other three materials."
       - reference: PMID:12901984
         reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: the chemistry apparently defined a band of achievable property values.
-        explanation: Why the span is a property of the family and not of processing.
+        explanation: "The authors' reading that chemistry sets the band of values."
       - reference: PMID:12901984
         reference_title: Influence of microstructure and chemistry on the fracture toughness of dental ceramics.
         supports: SUPPORT
@@ -472,20 +520,20 @@ properties:
         explanation: Source of the test methods.
   - name: Fracture toughness, leucite-reinforced glass-ceramic
     property_type: FRACTURE_TOUGHNESS
-    value: 1.063-1.225
+    value: "1.063 (Performance Plus); 1.112 (Cergo); 1.225 (Esthetic Empress)"
     unit: MPa m^1/2
     conditions: Three commercial pressable leucite-based core ceramics
-    description: Consistent with the sub-2 bound above. The source's abstract gives these values in "MPa"; the quantity is a stress intensity factor, so the unit recorded here is MPa m^1/2 and the discrepancy is the source's, not a transcription error.
+    description: "The source's abstract gives these values in \"MPa\"; the quantity is a stress intensity factor, so the unit recorded here is MPa m^1/2 and the discrepancy is the source's, not a transcription error."
     evidence:
       - reference: PMID:25489158
         reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: Core material Performance Plus had the lowest fracture toughness of 1.063 MPa, Cergo had strength of 1.112 MPa and the highest value of 1.225 was reported for Esthetic Empress.
-        explanation: Source of the range, and of the unit discrepancy noted in the description.
+        explanation: "Source of the three values, and of the unit discrepancy noted in the description."
   - name: Translucency relative to glass-ceramics
     property_type: TRANSLUCENCY
-    description: The optical ceiling of polycrystalline ceramics. Higher-yttria zirconia has closed part of the gap to glass-ceramics but has not closed it, and buying translucency costs mechanical performance.
+    description: "Monolithic zirconias with more yttria and a higher cubic to tetragonal ratio are more translucent than earlier zirconias but still less translucent than glass-ceramics, and some mechanical performance was given up for the gain."
     evidence:
       - reference: PMID:33581910
         reference_title: 'Flexural strength and translucency characterization of aesthetic monolithic zirconia and relevance to clinical indications: A systematic review.'
@@ -501,7 +549,7 @@ properties:
         explanation: States the trade-off.
   - name: Determinants of translucency
     property_type: TRANSLUCENCY
-    description: What actually moves translucency within a subfamily, from a meta-analysis of 53 in vitro studies.
+    description: "For monolithic zirconia, the material factors named are additives, point defects, microstructure, thickness, phase distribution and sintering conditions; from a review of 53 in vitro studies."
     evidence:
       - reference: PMID:38443872
         reference_title: 'Translucency of recent zirconia materials and material-related variables affecting their translucency: a systematic review and meta-analysis.'
@@ -550,25 +598,25 @@ properties:
         explanation: The authors' conclusion, which is why no single value is recorded here.
   - name: Coefficient of thermal expansion
     property_type: THERMAL_EXPANSION
-    value: 10.80 (zirconia); 7.83-12.95 (veneering ceramics)
+    value: "10.80 (zirconia substructure); 7.83, 7.87, 9.86, 9.93, 10.03 and 12.95 (six veneering ceramics)"
     unit: 10^-6 /degC
-    description: Matters as a difference rather than as a level, because bilayered ceramic restorations fail at the interface when the veneering ceramic and the substructure expand differently.
+    description: "One study of zirconia veneered with six ceramics. The authors conclude that matching the veneering ceramic's thermal expansion to the zirconia is crucial for bond strength."
     evidence:
       - reference: PMID:29721230
         reference_title: Role of coefficient of thermal expansion on bond strength of ceramic veneered yttrium-stabilized zirconia.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The CTE (×10-6/°C) were 10.80, 7.83, 7.87, 9.86, 9.93, 10.03, and 12.95 for Z, VDα, VM7, IeC, VM9, CCK, and IdS.
-        explanation: Source of both figures; Z is the zirconia substructure, the rest are veneering ceramics.
+        explanation: "Source of all seven values; Z is the zirconia substructure, the rest are veneering ceramics."
       - reference: PMID:29721230
         reference_title: Role of coefficient of thermal expansion on bond strength of ceramic veneered yttrium-stabilized zirconia.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: CTE's compatibility of veneering ceramic to zirconia is crucial for enhancing the bond strength.
-        explanation: Why the difference rather than the value is the property of interest.
+        explanation: "The authors' conclusion."
   - name: Biocompatibility and biofilm formation
     property_type: BIOCOMPATIBILITY
-    description: In vitro only. Glazing raised surface roughness and worsened both fibroblast viability and Streptococcus mutans adhesion relative to unglazed zirconia, which makes surface finish rather than bulk composition the biological variable.
+    description: "In vitro only. Glazed zirconia was significantly rougher than three unglazed zirconias, and had lower gingival fibroblast viability and higher Streptococcus mutans adhesion."
     evidence:
       - reference: PMID:40551320
         reference_title: Surface Properties, Biocompatibility, and Bacterial Adherence of Four Zirconia Variants for Aesthetic Zone Abutments.
@@ -585,46 +633,46 @@ properties:
 clinical_performance:
   - name: Five-year survival of tooth-supported single crowns, by ceramic family
     measure_type: SURVIVAL_RATE
-    value: 90.4-98.5
+    value: "98.5 (monolithic lithium disilicate); 97.3 (veneered densely sintered zirconia); 96.8 (monolithic densely sintered zirconia); 95.7 (veneered leucite or lithium disilicate glass-ceramic); 94.5 (densely sintered alumina); 94.3 (glass-infiltrated alumina); 90.4 (feldspathic or silica-based ceramic)"
     unit: '%'
     follow_up_years: 5
     population: 8051 all-ceramic and 3509 metal-ceramic tooth-supported single crowns, 64 studies
     comparator: Metal-ceramic single crowns (97.1% at 5 years in the same analysis)
-    description: The most useful single piece of evidence for this entry, because it reports by family and so shows the spread within the class. Monolithic lithium disilicate is at the top and feldspathic/silica-based ceramic at the bottom.
+    description: "Monolithic lithium disilicate and monolithic zirconia crowns had significantly fewer ceramic fractures and chipping than veneered crowns."
     evidence:
       - reference: PMID:41489982
         reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: 'Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic.'
-        explanation: Source of the range and of every family-level figure.
+        explanation: "Source of every value and of the comparator."
       - reference: PMID:41489982
         reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Monolithic lithium-disilicate and monolithic zirconia crowns showed significantly fewer ceramic fractures and chipping compared to veneered alternatives.
-        explanation: Identifies design, not only material, as a determinant of survival.
+        explanation: "The fracture and chipping comparison."
       - reference: PMID:41489982
         reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs.
-        explanation: Source of the population counts, which no other snippet on this row carries. The study count is spelled out in the abstract, so a numeric search of the snippets does not find it; the same is true of the matching row below.
+        explanation: "Source of the population counts. The study count is spelled out in the abstract."
   - name: Five-year survival of single crowns, earlier evidence round
     measure_type: SURVIVAL_RATE
-    value: 92.1-96.6
+    value: "96.6 (leucite or lithium disilicate glass ceramic); 96 (densely sintered alumina); 94.6 (glass-infiltrated alumina); 92.1 (densely sintered zirconia, 93.8 in the corrigendum)"
     unit: '%'
     follow_up_years: 5
     population: 9434 all-ceramic and 4663 metal-ceramic single crowns, 67 studies (search to 2013)
     comparator: Metal-ceramic single crowns, 94.7%
-    description: The range covers only the crown types this review gave figures for. Feldspathic and silica-based crowns are excluded; they were significantly lower (p<0.001) but the abstract gives no figure for them, so the range understates the spread of the class. Retained deliberately alongside the 2026 review to record that the verdict on zirconia has moved. This round advised against zirconia as a primary option on the strength of technical complications; the later round, with monolithic designs in the pool, does not. Every figure in this row is as first published. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below. It revises the lower bound of this row. Excluding one outlier study raises the 5-year zirconia survival estimate to 93.8% (95% CI 90.3-96.1). The gap to metal-ceramic then falls from 4.5% (p=0.055) to 1.9% (p=0.174); neither is significant at 0.05. The recommendation against zirconia quoted below rests on technical problems, which the corrigendum does not revisit. value is left at the figures the review published, because this row exists to record that earlier round as it stood; the corrected lower bound is 93.8, not 92.1. Two of its figures are transposed against the 2015 abstract, with identical confidence intervals on both sides, so they are the same estimates. zirconia 91.2 in the corrigendum against 92.1 in the abstract (both 82.8-95.6), and metal-ceramic 95.7 against 94.7 (both 94.1-96.9). The snippets below quote the abstract, so they keep the abstract's figures.
+    description: "Feldspathic and silica-based crowns were significantly lower (p<0.001), but the abstract gives no figure for them. This earlier round advised against zirconia crowns as a primary option because of technical problems; the 2026 review above finds lithium disilicate and zirconia crowns comparable to metal-ceramic. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below: excluding one outlier study raises the five-year zirconia estimate to 93.8% (95% CI 90.3-96.1), and the gap to metal-ceramic falls from 4.5% (p=0.055) to 1.9% (p=0.174); neither is significant at 0.05. The corrigendum gives zirconia 91.2 and metal-ceramic 95.7 where the abstract gives 92.1 and 94.7, with identical confidence intervals, so they are the same estimates; the snippets quote the abstract's figures."
     evidence:
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: 'This was similar to the estimated 5-year survival rate of leucit or lithium-disilicate reinforced glass ceramic SCs (96.6%; 95% CI: 94.9-96.7%), of glass infiltrated alumina SCs (94.6%; 95% CI: 92.7-96%) and densely sintered alumina and zirconia SCs (96%; 95% CI: 93.8-97.5%; 92.1%; 95% CI: 82.8-95.6%).'
-        explanation: Source of the value range. The lowest figure the review reports for an all-ceramic crown type is zirconia at 92.1 and the highest is leucite or lithium-disilicate glass ceramic at 96.6, which are the bounds recorded in value. The 92.1 lower bound is superseded by the corrigendum quoted below, which puts the corrected estimate at 93.8.
+        explanation: "Source of the four values. The 92.1 for zirconia is superseded by the corrigendum quoted below, which puts the corrected estimate at 93.8."
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
         supports: SUPPORT
@@ -727,11 +775,11 @@ clinical_performance:
         explanation: Source of the study count.
   - name: Long-term survival of ceramic laminate veneers
     measure_type: SURVIVAL_RATE
-    value: 93.70-96.81
+    value: "96.81 (lithium disilicate); 96.13 (feldspathic); 93.70 (leucite-reinforced glass-ceramic)"
     unit: '%'
     follow_up_years: 10.4
     population: 29 studies of anterior and premolar ceramic laminate veneers
-    description: Feldspathic 96.13%, leucite-reinforced 93.70%, lithium disilicate 96.81%, with no significant difference in survival between materials. Lithium disilicate slightly outperformed the other two with lower long-term complication rates.
+    description: "No significant difference in survival was found between materials. Lithium disilicate slightly outperformed the other two with lower long-term complication rates. Zirconia veneers had 100% survival at 2.6 years, with no long-term data."
     evidence:
       - reference: PMID:39523553
         reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
@@ -768,7 +816,7 @@ clinical_performance:
     value: 93.7 (lithium disilicate); 89.3 (resin-matrix ceramic)
     unit: '%'
     population: 35 publications reviewed for a consensus conference
-    description: Short-term only, and the one place in this entry where the resin-matrix family has its own class-level clinical figure.
+    description: "Short-term only, as the source states; the abstract gives no follow-up time."
     evidence:
       - reference: PMID:40245384
         reference_title: Survival and Complication Rates of Ceramic Partial Coverage Restorations (PCRs) and Ceramic Laminate Veneers Made of Different Types of Ceramics. Consensus Statement From SSRD, SEPES, and PROSEC Conference on Minimally Invasive Restorations.
@@ -788,7 +836,7 @@ clinical_performance:
     unit: '%'
     follow_up_years: 10
     population: 20 mainly posterior 3- to 6-unit FDPs in 15 patients, prospective
-    description: Paired with a 78.8% chipping-free rate at the same 10 years, which is the more informative number, because the frameworks survive where the veneers do not.
+    description: "Veneered zirconia frameworks. The 10-year chipping-free rate was 78.8%."
     evidence:
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
@@ -814,7 +862,7 @@ clinical_performance:
     unit: '%'
     follow_up_years: 3
     population: 177 posterior single monolithic zirconia crowns, retrospective
-    description: Lower than the pooled 96.8% five-year figure for monolithic zirconia above, in a single retrospective posterior cohort. Non-vital abutments were the risk factor.
+    description: "A non-vital pulp was a potential risk factor for failures in the abutment and antagonist teeth."
     evidence:
       - reference: PMID:36104182
         reference_title: The 3-year cumulative survival rates of posterior monolithic zirconia crowns and their antagonist teeth, and their influencing factors.
@@ -831,14 +879,14 @@ clinical_performance:
 adverse_effects:
   - name: Ceramic fracture and chipping
     effect_category: MECHANICAL_FAILURE
-    description: The most frequently reported failure mode in the indications evidenced here. Bilayered designs fail by veneer chipping, monolithic designs less so.
+    description: "In ceramic inlays, onlays and overlays, fracture or chipping was the most frequent cause of failure (4%). In single crowns, monolithic designs reduce the risk of fracture and chipping, and all-ceramic crowns had higher five-year rates of framework fracture than metal-ceramic crowns."
     evidence:
       - reference: PMID:27287305
         reference_title: 'Survival Rate of Resin and Ceramic Inlays, Onlays, and Overlays: A Systematic Review and Meta-analysis.'
         supports: SUPPORT
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Failures were related to fractures/chipping (4%), followed by endodontic complications (3%), secondary caries (1%), debonding (1%), and severe marginal staining (0%).
-        explanation: Ranks fracture first among failure causes, with the other modes for context.
+        explanation: "Inlays, onlays and overlays: fracture or chipping first among failure causes."
       - reference: PMID:41489982
         reference_title: A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1.
         supports: SUPPORT
@@ -853,15 +901,15 @@ adverse_effects:
         explanation: Frames the risk against the metal-ceramic comparator.
   - name: Chipping of veneered zirconia frameworks
     effect_category: MECHANICAL_FAILURE
-    frequency: 21.2% within 10 years, derived as the complement of the 78.8% Kaplan-Meier chipping-free estimate rather than observed in the 20-restoration cohort
-    description: Recorded separately from fracture because the framework survives it; the restoration is damaged rather than lost, which is why survival and chipping rates diverge.
+    frequency: "78.8% chipping-free at 10 years (Kaplan-Meier), in 20 fixed dental prostheses"
+    description: "The framework survives chipping, so the 10-year survival (95.0%) and chipping-free rate (78.8%) differ."
     evidence:
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
         supports: SUPPORT
         evidence_source: HUMAN_CLINICAL
         snippet: The 10-year survival rate and 10-year chipping-free rate were 95.0% (CI 86.0-100%) and 78.8% (CI 62.2-99.7%), respectively.
-        explanation: The 78.8% chipping-free rate is the complement of the frequency recorded here.
+        explanation: "Source of both rates."
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
         supports: SUPPORT
@@ -870,7 +918,7 @@ adverse_effects:
         explanation: The authors' own caution about how this accumulates with time.
   - name: Loss of retention
     effect_category: MECHANICAL_FAILURE
-    description: Loss of retention, reported at higher rates for zirconia crowns than for metal-ceramic. Read here as a failure at the cementation interface rather than of the bulk material; the source reports the outcome, not its mechanism.
+    description: "Densely sintered zirconia single crowns had significantly more loss of retention than metal-ceramic crowns (p<0.001)."
     evidence:
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
@@ -885,7 +933,7 @@ adverse_effects:
       term:
         id: HP:4000181
         label: Excessive dental attrition
-    description: Real, but not specific to ceramic. The network meta-analysis found enamel wears against natural enamel too, and metal-ceramic antagonists produced the most wear of the restorative materials compared. The bound HP term is broader than the effect recorded here. It covers excessive tooth-to-tooth wear from any cause, and the evidence concerns measured enamel loss against ceramic antagonists, not a clinical threshold of excess.
+    description: "Enamel wore more against the ceramic crown antagonists studied (metal-ceramic, glazed zirconia and polished zirconia), but enamel wear occurs against natural teeth as well, and metal-ceramic antagonists produced the most. The bound HP term is broader than the effect recorded here. It covers excessive tooth-to-tooth wear from any cause, and the evidence concerns measured enamel loss against ceramic antagonists, not a clinical threshold of excess."
     evidence:
       - reference: PMID:38925985
         reference_title: 'Dental human enamel wear caused by ceramic antagonists: A systematic review and network meta-analysis.'
@@ -907,7 +955,7 @@ adverse_effects:
         explanation: Identifies which antagonist was worst; the certainty of this evidence was rated moderate.
   - name: Low-temperature degradation of zirconia
     effect_category: OTHER
-    description: An ageing mechanism of the polycrystalline family only, not of the class. Phase transformation roughens the surface and lowers fatigue strength, and resistance rises with yttria content. The cited study induced it by accelerated autoclave ageing at 134 degC, not at mouth temperature, so the rate under clinical conditions is not evidenced here.
+    description: "Of zirconia only. After accelerated autoclave aging at 134 °C, phase transformation, surface roughness, depth of the transformed zone and residual stress all increased, inversely with yttria content; aging lowered the absolute fatigue strength of multilayered zirconia but reduced the effect of cyclic fatigue itself. The rate at mouth temperature is not evidenced here."
     evidence:
       - reference: PMID:38281620
         reference_title: Effect of low-temperature degradation on the fatigue performance of dental strength-gradient multilayered zirconia restorations.
@@ -929,7 +977,7 @@ adverse_effects:
         explanation: Source of the ageing conditions.
   - name: Periodontal response at abutment teeth
     effect_category: PERIODONTAL_RESPONSE
-    description: Clinically acceptable but measurably worse than contralateral control teeth after ten years, in the one long-term prospective cohort in this entry.
+    description: "At the abutment teeth of zirconia-framework fixed dental prostheses after ten years, periodontal health was clinically acceptable but inferior to that of control teeth."
     evidence:
       - reference: PMID:29520468
         reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
@@ -1056,9 +1104,18 @@ products:
         product_code: EIH
         regulation_number: '872.6660'
         source_url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K211916
+  - name: Cerestore
+    manufacturer: Coors Biomedical
+    description: "Alumina-based crown system named among the alumina-based products of the fractography scoping review DOI:10.1016/j.dental.2026.07.008 (Table 2, with its manufacturer); recorded on this class because the review groups them only as alumina-based. openFDA lists CERESTORE CORE MATERIAL (K832286) and CERESTORE DENTIN PORCELAIN (K850821), from Johnson & Johnson Professionals, but no clearance under this exact name, so none is attached."
+  - name: Procera Alumina
+    manufacturer: Nobel Biocare
+    description: "Alumina-based crown system named among the alumina-based products of the fractography scoping review DOI:10.1016/j.dental.2026.07.008 (Table 2, with its manufacturer). openFDA lists PROCERA BRIDGE ALUMINA (K053050) and other Procera devices, but no clearance under this exact name, so none is attached."
+  - name: In-Ceram ALUMINA
+    manufacturer: Vita Zahnfabrik
+    description: "Glass-infiltrated alumina named among the alumina-based products of the fractography scoping review DOI:10.1016/j.dental.2026.07.008 (Table 2, with its manufacturer). openFDA lists VITA IN-CERAM (K913644) and VITA IN-CERAM 2000 AL CUBES FOR INLAB (K052130), from Vident, but no clearance under this exact name, so none is attached."
 notes: |-
-  The record description is the OHD definition of OHD:0000135, verbatim. Its processing facts are also quoted in description_evidence.
-  Scope. OHD:0000135 is a class with 20 descendants, so every claim here is pitched at the level of ceramic as a restorative device type. Where the only measured values are subtype-specific they are recorded as bounds on the class with the subtype named in the property name or value, and the family-specific numbers are left to the children.
+  The record description opens with the OHD definition of OHD:0000135, attributed to OHD; its processing facts are quoted in description_evidence (PARTIAL, each for one subtype), and every other fact in it is quoted there in full.
+  Scope. OHD:0000135 is a class with 20 descendants, so every claim here is pitched at the level of ceramic as a restorative device type. Where the only measured values are subtype-specific they are recorded value by value with the subtype named beside each, never as a span across subtypes; the full family-specific entries are left to the children. The leucite strength and toughness brands (Performance Plus, Cergo, Esthetic Empress) are recorded on Leucite based synthetic glass matrix ceramic, where the same study is cited.
 
   Regulatory. The material-level FDA device type is 872.6660 "Porcelain powder for clinical use" (product code EIH, Class II, 510(k)), and 872.3920 "Porcelain tooth" (ELL) is the downstream prefabricated-component device type that the regulation itself defines as being made of the 872.6660 material. 872.6660 has exactly one product code. The regulation's wording predates CAD/CAM and names only kaolin, felspar and quartz, but EIH is empirically the code modern ceramic blanks carry, which is why the products below, three verified 510(k) clearances, are all EIH. Two neighbouring device types are deliberately not recorded as this material's own status: the implant abutment device type, under which ceramic abutments clear but whose identification names no material, and the CAD/CAM system device type, which classifies the system rather than the ceramic. Their regulation numbers and product codes are not recorded because they have not been verified here.
 
@@ -1072,11 +1129,11 @@ notes: |-
 
   Gaps. No EU MDR, Health Canada, TGA or other non-FDA status is recorded, because none was verified. No hypersensitivity or allergy adverse effect is recorded: no source in this entry's reference set documents one for ceramic, and the absence of evidence is not evidence of absence. Hardness, elastic modulus, radiopacity and wear resistance are not populated, since no cached source gave class-level values for them. NCIT has no dental-ceramic material concept, so its mapping is the broad NCIT:C42634 Dental Material. The MeSH mapping is CLOSE_MATCH, not EXACT_MATCH, because MeSH indexes dental ceramics under "Dental Porcelain", whose name is narrower than this class; the descriptor id was confirmed from the NLM MeSH lookup service.
 
-  Status. The record stays DRAFT: no full texts were read beyond the cached abstracts, and no non-US regulator was verified.
+  Status. PROPOSED. Only abstracts and the FDA, eCFR and standards pages were read, apart from the fractography review's full text; no non-US regulator was verified.
 parents:
   - OHD:0000000
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -1252,4 +1309,34 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: Hand-wrote adverse_effects[6] (cervical margin fracture of bilayered alumina-based crowns) from DOI:10.1016/j.dental.2026.07.008. Evidence was added item by item with add-evidence.
-updated_date: '2026-12-18'
+  - timestamp: '2026-12-21T20:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description: the OHD definition, attributed, then the three families (PMID:25965634), the FDA identification and class (CFR:872.6660), toughness (PMID:12901984), crown survival (PMID:41489982) and inlay failures (PMID:27287305), all quoted in description_evidence."
+  - timestamp: '2026-12-21T20:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Replaced value spans across materials or families with value-by-value entries naming each material: leucite flexural strength and toughness, fracture toughness by ceramic type (renamed from across the class), thermal expansion, crown survival in both review rounds, and laminate veneer survival."
+  - timestamp: '2026-12-21T20:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Trimmed unquoted interpretation from row descriptions (strength range, translucency, biofilm, survival, fracture, retention, enamel wear, low-temperature degradation, periodontal response, composition and abutment rows) so each states only what its quotes say; the chipping frequency is now the quoted 78.8% chipping-free rate, not a derived 21.2%."
+  - timestamp: '2026-12-21T20:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Products: added Cerestore, Procera Alumina and In-Ceram ALUMINA from the fractography review's Table 2 (DOI:10.1016/j.dental.2026.07.008); openFDA has no clearance under those exact names, so none is attached."
+  - timestamp: '2026-12-21T20:38:07+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Notes: description, scope and status paragraphs updated. Status DRAFT to PROPOSED."
+updated_date: '2026-12-21'

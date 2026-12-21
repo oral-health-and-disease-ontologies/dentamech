@@ -1,6 +1,79 @@
 id: OHD:0001034
 name: Zirconia polycrystalline ceramic
-description: A polycrystalline ceramic dental restoration material that contains Zirconia which is partially stabilized zirconium oxide usually in the tetragonal phase.
+description: "A polycrystalline ceramic dental restoration material of zirconium dioxide, partially stabilized and usually in the tetragonal phase; as a polycrystalline ceramic it has no glass-matrix phase. Yttria is the usual stabilizer. 3Y-TZP, with 3 mol% yttria, is almost completely tetragonal; the more translucent 4Y-, 5Y- and higher partially stabilized grades, made by raising the yttria and lowering the alumina content, may be more than half cubic phase and have lower mechanical properties. It is used with CAD/CAM techniques for crowns and fixed partial dentures, machined either soft or hard, and also for implant abutments; one study ink-jet printed orthodontic brackets from a zirconia slurry. In one meta-analysis, five-year survival of tooth-supported single crowns was 96.8% for monolithic and 97.3% for veneered zirconia; in another, zirconia implant-supported single crowns survived at 97.6% against 98.3% for metal-ceramic, with more failures from material fracture."
+description_evidence:
+  - reference: PMID:25965634
+    reference_title: "A new classification system for all-ceramic and ceramic-like restorative materials."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "an all-ceramic material is classified according to whether a glass-matrix phase is present (glass-matrix ceramics) or absent (polycrystalline ceramics) or whether the material contains an organic matrix highly filled with ceramic particles (resin-matrix ceramics)."
+    explanation: "Polycrystalline ceramics have no glass-matrix phase."
+  - reference: PMID:33581865
+    reference_title: "Edge chipping of translucent zirconia."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic."
+    explanation: "3Y-TZP almost completely tetragonal; translucent grades predominantly cubic."
+  - reference: PMID:39884951
+    reference_title: "Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic."
+    explanation: "3 mol% yttria in 3Y-TZP."
+  - reference: PMID:38521694
+    reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "The current approach to improving the translucency of zirconia is to decrease the alumina content while increasing the yttria content."
+    explanation: "Raising yttria and lowering alumina for translucency."
+  - reference: PMID:38521694
+    reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties."
+    explanation: "Cubic phase and lower mechanical properties of the higher-yttria grades."
+  - reference: PMID:17659331
+    reference_title: "State of the art of zirconia for dental applications."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "Zirconia has been recently introduced in prosthetic dentistry for the fabrication of crowns and fixed partial dentures, in combination with CAD/CAM techniques."
+    explanation: "Crowns and fixed partial dentures with CAD/CAM."
+  - reference: PMID:17659331
+    reference_title: "State of the art of zirconia for dental applications."
+    supports: SUPPORT
+    evidence_source: OTHER
+    snippet: "The two main processing techniques, soft and hard machining, are assessed in the light of their possible clinical implications and consequences on the long-term performance of zirconia."
+    explanation: "Soft and hard machining."
+  - reference: PMID:40551320
+    reference_title: "Surface Properties, Biocompatibility, and Bacterial Adherence of Four Zirconia Variants for Aesthetic Zone Abutments."
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "Within the limitations of this in vitro study, ultra-translucent zirconia appears to be a suitable alternative to conventional zirconia for aesthetic zone implant abutments."
+    explanation: "Implant abutments; the same quote is under clinical_uses."
+  - reference: DOI:10.1016/j.ajodo.2026.01.029
+    reference_title: "Mechanical and surface properties of 3-dimensional–printed zirconia orthodontic brackets: An evaluation of ink-jet printing combined with vibratory polishing"
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: "The printing ink was composed of zirconia slurry"
+    explanation: "Ink-jet printing; the bracket entries are under clinical_uses and properties."
+  - reference: PMID:41489982
+    reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+    explanation: "Monolithic and veneered zirconia crowns; the same quote is under clinical_performance."
+  - reference: PMID:30328190
+    reference_title: "A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Meta-analysis revealed an estimated 5-year survival rate of 98.3% (95% CI: 96.8-99.1) for metal-ceramic implant supported SCs (n = 4,363) compared to 97.6% (95% CI: 94.3-99.0) for zirconia implant supported SCs (n = 912)."
+    explanation: "Implant-supported single crowns."
+  - reference: PMID:30328190
+    reference_title: "A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns."
+    supports: SUPPORT
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: "Significantly (p = 0.001), more zirconia-ceramic implant SCs failed due to material fractures (2.1% vs. 0.2% metal-ceramic implant SCs)."
+    explanation: "More material fractures."
 record_term:
   id: OHD:0001034
   label: zirconia polycrystalline ceramic dental restoration material
@@ -21,11 +94,42 @@ composition:
       term:
         id: CHEBI:747200
         label: zirconium dioxide
-    description: Partially stabilized in the tetragonal phase at room temperature.
+    description: Partially stabilized. In 3Y-TZP it is almost completely tetragonal; the 4Y-, 5Y- and higher-yttria partially stabilized grades may contain more than 50% cubic phase.
+    evidence:
+      - reference: PMID:33581865
+        reference_title: "Edge chipping of translucent zirconia."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "The XRD showed the 3Y-TZP to be almost completely tetragonal phase compared with the 2 translucent zirconia products that were predominantly cubic."
+        explanation: "Phase of 3Y-TZP and of two translucent zirconias."
+      - reference: PMID:38521694
+        reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties."
+        explanation: "Cubic phase in the higher-yttria grades."
   - name: Yttrium oxide
     role: STABILIZER
-    proportion: 3-5 mol% depending on generation
-    description: Stabilizes the tetragonal (3Y) or increasingly cubic (4Y, 5Y) phase; higher yttria trades toughness for translucency.
+    description: The usual stabilizer, named in the grade designations. 3 mol% in 3Y-TZP; raised in the 4Y-, 5Y- and above 5 mol% partially stabilized grades, which gain translucency and lose mechanical properties. No range is given for the class.
+    evidence:
+      - reference: PMID:39884951
+        reference_title: "Comparing four different methods of measuring fracture toughness and its relationship with fractal dimension in a polycrystalline (3Y-TZP) dental ceramic."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Bar-shaped specimens were prepared from 3 mol% yttria-stabilized tetragonal polycrystalline (3Y-TZP) ceramic."
+        explanation: "3 mol% in 3Y-TZP."
+      - reference: PMID:38521694
+        reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The current approach to improving the translucency of zirconia is to decrease the alumina content while increasing the yttria content."
+        explanation: "Yttria raised for translucency."
+      - reference: PMID:38521694
+        reference_title: "Recent advances in dental zirconia: 15 years of material and processing evolution."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "The resulting materials (4Y-, 5Y-, and above 5 mol% PSZs) may contain more than 50% of cubic phase, with a decrease in mechanical properties."
+        explanation: "The higher-yttria grades and their lower mechanical properties."
 clinical_uses:
   - name: Crowns and fixed partial dentures, CAD/CAM
     use_context: INDIRECT_RESTORATION
@@ -53,8 +157,35 @@ clinical_uses:
       term:
         id: OHD:0000313
         label: fixed partial denture restoration procedure
+    evidence:
+      - reference: PMID:17659331
+        reference_title: "State of the art of zirconia for dental applications."
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: "Zirconia has been recently introduced in prosthetic dentistry for the fabrication of crowns and fixed partial dentures, in combination with CAD/CAM techniques."
+        explanation: "Fixed partial dentures."
+      - reference: PMID:29520468
+        reference_title: "Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "To prospectively evaluate the clinical long-term outcome of 3- to 6-unit fixed dental prostheses (FDPs) made of hot isostatic pressed (HIP) zirconia frameworks"
+        explanation: "Zirconia frameworks of 3- to 6-unit fixed dental prostheses, followed for 10 years."
   - name: Implant abutments
     use_context: IMPLANT
+    description: Evidenced here in vitro, for abutments in the aesthetic zone.
+    evidence:
+      - reference: PMID:40551320
+        reference_title: "Surface Properties, Biocompatibility, and Bacterial Adherence of Four Zirconia Variants for Aesthetic Zone Abutments."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "Within the limitations of this in vitro study, ultra-translucent zirconia appears to be a suitable alternative to conventional zirconia for aesthetic zone implant abutments."
+        explanation: "The authors' conclusion on zirconia abutments."
+      - reference: PMID:40551320
+        reference_title: "Surface Properties, Biocompatibility, and Bacterial Adherence of Four Zirconia Variants for Aesthetic Zone Abutments."
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: "To evaluate the viability of human gingival fibroblasts (HGFs) and the oral biofilm formation on high-translucent (HT) and ultra-translucent (UT) zirconia, compared to traditional Y-TZP (Tra) zirconia and glazed (GL) zirconia."
+        explanation: "The zirconias compared."
   - name: Orthodontic brackets, ink-jet printed
     use_context: ORTHODONTIC
     description: Customized orthodontic brackets have been ink-jet printed from a zirconia slurry, sintered and vibratory polished, in one in vitro study. This use falls outside the restorative scope of the bound OHD term, which names a dental restoration material; it is kept because the material is the same, as the polycrystalline ceramic record keeps alumina brackets. The study does not name the stabilizer, so the entry sits on this class record.
@@ -321,6 +452,107 @@ properties:
         evidence_source: IN_VITRO
         snippet: The hybrid ceramic samples, on the other hand, showed the highest Weibull modulus for fatigue (1.77), followed by IPS e.max CAD (1.21) and Bruxzir (1.14). For the zirconia samples, those fractured had a significantly higher mean load at failure than those debonded.
         explanation: Weibull moduli and failure modes.
+clinical_performance:
+  - name: Five-year survival of zirconia tooth-supported single crowns, monolithic and veneered
+    measure_type: SURVIVAL_RATE
+    value: 96.8 (monolithic); 97.3 (veneered)
+    unit: '%'
+    follow_up_years: 5
+    population: 64 studies of 8051 all-ceramic and 3509 metal-ceramic tooth-supported single crowns; the abstract does not give the zirconia counts
+    comparator: Metal-ceramic single crowns, 97.1%
+    description: Densely sintered zirconia. Monolithic zirconia crowns had significantly fewer ceramic fractures and chipping than veneered crowns.
+    evidence:
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Five-year survival rates were: 98.5% for monolithic lithium-disilicate reinforced glass-ceramic, 97.3% for veneered densely-sintered zirconia, 97.1% for metal-ceramic, 96.8% for monolithic densely-sintered zirconia, 95.7% for veneered leucite/lithium-disilicate reinforced glass-ceramic, 94.5% for densely-sintered alumina, 94.3% for glass-infiltrated alumina, 90.4% for feldspathic/silica-based ceramic."
+        explanation: "Source of both values and the comparator."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Monolithic lithium-disilicate and monolithic zirconia crowns showed significantly fewer ceramic fractures and chipping compared to veneered alternatives."
+        explanation: "Fracture and chipping."
+      - reference: PMID:41489982
+        reference_title: "A Systematic Review and Meta-analysis Evaluating the Survival, Failure, and Complication Rates of Metal-Ceramic, Veneered, and Monolithic All-Ceramic Tooth-Supported Single Crowns-Part 1."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Sixty-four studies met inclusion, reporting on 3,509 metal-ceramic and 8,051 all-ceramic SCs."
+        explanation: "Population counts."
+  - name: Five-year survival of zirconia implant-supported single crowns
+    measure_type: SURVIVAL_RATE
+    value: '97.6'
+    unit: '%'
+    follow_up_years: 5
+    population: 912 zirconia implant-supported single crowns, 35 studies
+    comparator: Metal-ceramic implant-supported single crowns, 98.3%
+    description: Significantly more zirconia crowns failed from material fracture (2.1% against 0.2%).
+    evidence:
+      - reference: PMID:30328190
+        reference_title: "A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Meta-analysis revealed an estimated 5-year survival rate of 98.3% (95% CI: 96.8-99.1) for metal-ceramic implant supported SCs (n = 4,363) compared to 97.6% (95% CI: 94.3-99.0) for zirconia implant supported SCs (n = 912)."
+        explanation: "Source of both figures."
+      - reference: PMID:30328190
+        reference_title: "A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "Significantly (p = 0.001), more zirconia-ceramic implant SCs failed due to material fractures (2.1% vs. 0.2% metal-ceramic implant SCs)."
+        explanation: "Material fractures."
+      - reference: PMID:30328190
+        reference_title: "A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns."
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: "resulting in 35 included studies on implant-supported crowns."
+        explanation: "Study count."
+  - name: Ten-year survival of zirconia-framework fixed dental prostheses
+    measure_type: SURVIVAL_RATE
+    value: '95.0'
+    unit: '%'
+    follow_up_years: 10
+    population: 20 mainly posterior 3- to 6-unit FDPs in 15 patients, prospective
+    description: Hot isostatic pressed zirconia frameworks, veneered. The 10-year chipping-free rate was 78.8%.
+    evidence:
+      - reference: PMID:29520468
+        reference_title: "Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "The 10-year survival rate and 10-year chipping-free rate were 95.0% (CI 86.0-100%) and 78.8% (CI 62.2-99.7%), respectively."
+        explanation: "Survival and chipping-free rates."
+      - reference: PMID:29520468
+        reference_title: "Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "the dataset comprised 15 patients with 20 (mainly posterior) FDPs."
+        explanation: "Population."
+      - reference: PMID:29520468
+        reference_title: "Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "To prospectively evaluate the clinical long-term outcome of 3- to 6-unit fixed dental prostheses (FDPs) made of hot isostatic pressed (HIP) zirconia frameworks"
+        explanation: "Prospective design, 3 to 6 units, HIP zirconia frameworks."
+  - name: Three-year survival of posterior monolithic zirconia single crowns
+    measure_type: SURVIVAL_RATE
+    value: '89.8'
+    unit: '%'
+    follow_up_years: 3
+    population: 177 posterior single monolithic zirconia crowns, retrospective
+    description: A non-vital pulp was a potential risk factor for failures in the abutment and antagonist teeth.
+    evidence:
+      - reference: PMID:36104182
+        reference_title: "The 3-year cumulative survival rates of posterior monolithic zirconia crowns and their antagonist teeth, and their influencing factors."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "The 3-year cumulative survival rate of single MZCs was 89.8% (9 of 177 MZCs, 95% confidence interval (CI): 80.0-95.1%)."
+        explanation: "Source of the value and count."
+      - reference: PMID:36104182
+        reference_title: "The 3-year cumulative survival rates of posterior monolithic zirconia crowns and their antagonist teeth, and their influencing factors."
+        supports: SUPPORT
+        evidence_source: HUMAN_CLINICAL
+        snippet: "Although posterior single MZCs were clinically acceptable, non-vital pulpal condition could be a potential risk factor for failures in the abutment and antagonist teeth of MZCs."
+        explanation: "Risk factor."
 adverse_effects:
   - name: Fracture origins in clinically failed zirconia-based prostheses
     effect_category: MECHANICAL_FAILURE
@@ -482,24 +714,57 @@ adverse_effects:
         explanation: 'Results 4.2: chairside workflow, patient travel excluded.'
 regulatory_status:
   - agency: FDA
-    status: UNKNOWN
-    notes: Zirconia blocks and discs for CAD/CAM are typically cleared by 510(k) under 872.3690 (tooth shade resin material, product code EBF) or as porcelain/ceramic for clinical use; representative product records have not yet been verified, so no class is recorded here.
+    status: CLEARED
+    regulation_number: '872.6660'
+    regulation_title: Porcelain powder for clinical use
+    device_class: CLASS_II
+    product_codes:
+      - EIH
+    pathways:
+      - PREMARKET_NOTIFICATION_510K
+    identification: Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish.
+    approved_uses:
+      - name: Production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers
+        use_context: INDIRECT_RESTORATION
+    source_url: https://www.ecfr.gov/current/title-21/section-872.6660
+    notes: "The material-level device type for dental ceramics, as on Ceramic, Polycrystalline ceramic and 3Y-TZP zirconia ceramic, per docs/regulatory.md. No regulation names zirconia, and the identification's wording predates CAD/CAM blanks. Paragraph (b) assigns class II with no 510(k) exemption. Zirconia blanks clear under EIH: IPS e.max ZirCAD (K051705) and KATANA Zirconia (K131534) on Ceramic, and the BruxZir 510(k)s in openFDA (for example K213425). The earlier note here suggested 872.3690 (tooth shade resin material, EBF), the device type for resins; issue #35 records that this is wrong for zirconia. The device type of zirconia implants and abutments was not checked."
+    evidence:
+      - reference: CFR:872.6660
+        reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "(a) Identification. Porcelain powder for clinical use is a device consisting of a mixture of kaolin, felspar, quartz, or other substances intended for use in the production of artificial teeth in fixed or removable dentures, of jacket crowns, facings, and veneers. The device is used in prosthetic dentistry by heating the powder mixture to a high temperature in an oven to produce a hard prosthesis with a glass-like finish."
+        explanation: "Identification paragraph, quoted in full."
+      - reference: CFR:872.6660
+        reference_title: "21 CFR 872.6660 Porcelain powder for clinical use"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "(b) Classification. Class II."
+        explanation: "Classification paragraph, quoted in full; it contains no exemption sentence."
+      - reference: FDA_PRODUCT_CODE:EIH
+        reference_title: "Powder, Porcelain"
+        supports: SUPPORT
+        evidence_source: REGULATORY_DOCUMENT
+        snippet: "Product code: EIH Device name: Powder, Porcelain Device class: 2 Regulation number: 872.6660 Submission type: 1"
+        explanation: "Device name, class and regulation of product code EIH. Submission type 1 is 510(k). A search by regulation number returns EIH only."
 standards:
   - identifier: ISO 6872
     title: Dentistry - Ceramic materials
     organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=45644
   - identifier: ISO 13356
     title: Implants for surgery - Ceramic materials based on yttria-stabilized tetragonal zirconia (Y-TZP)
     organization: ISO
+    url: https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfStandards/detail.cfm?standard__identification_no=34064
 products:
   - name: BruxZir
     manufacturer: Prismatik Dentalcraft, Inc.
     description: Translucent zirconia milled into CAD/CAM occlusal veneers in a bruxism-simulating fatigue study (PMID:41151461). The abstract names neither the BruxZir variant nor its yttria content, so no 510(k) is attached; the manufacturer is the applicant on every BruxZir 510(k) in openFDA (for example K213425, BruxZir Esthetic).
-notes: 'Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record. The adverse effects from DOI:10.1016/j.dental.2026.07.008 (a scoping review of fractographic studies) and DOI:10.1016/j.dental.2026.05.021 (a modelled life cycle assessment) are recorded here because neither source states the zirconia''s yttria content, except the review''s remark on early 3Y-TZP restorations.'
+notes: "Orthodontic use. The ink-jet printed bracket entries, in clinical_uses and properties, come from one in vitro study (DOI:10.1016/j.ajodo.2026.01.029), quoted from its local full text with the math markup of the quoted paragraphs normalised to the PDF. The study names no stabilizer or yttria content, so its values are recorded here rather than on a 3Y, 4Y or 5Y record. The adverse effects from DOI:10.1016/j.dental.2026.07.008 (a scoping review of fractographic studies) and DOI:10.1016/j.dental.2026.05.021 (a modelled life cycle assessment) are recorded here because neither source states the zirconia's yttria content, except the review's remark on early 3Y-TZP restorations. Standards. ISO 6872 is the dental ceramics standard, as on Ceramic. ISO 13356 was read from its FDA recognition page (third edition 2015-09-15, recognition number 8-430); its scope is a Y-TZP ceramic bone-substitute material for surgical implants, so it bears on the zirconia implant entries here, not on restorations. The clinical_performance entries reuse sources quoted on Ceramic that report zirconia without stating its yttria content."
 parents:
   - OHD:0001033
 creation_date: '2026-09-04'
-status: DRAFT
+status: PROPOSED
 curation_history:
   - timestamp: '2026-11-07T19:51:25+00:00'
     curator: claude-code
@@ -819,4 +1084,46 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Products: added BruxZir (PMID:41151461), manufacturer from openFDA applicant; no 510(k) attached, as the variant is not named."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Rewrote the description from sources (polycrystalline family, yttria grades and phases, CAD/CAM uses, abutments, crown and implant-crown survival) and added description_evidence."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Composition: quoted zirconium dioxide's phases and yttria's role (PMID:33581865, PMID:39884951, PMID:38521694); dropped the unquoted yttria span 3-5 mol%."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Quoted the fixed partial denture framework use (PMID:17659331, PMID:29520468) and the implant abutment use (PMID:40551320, in vitro)."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Added four clinical_performance rows reused from Ceramic's sources: tooth-supported crowns 96.8% monolithic and 97.3% veneered at 5 years (PMID:41489982), implant-supported crowns 97.6% (PMID:30328190), FDP frameworks 95.0% at 10 years (PMID:29520468), posterior monolithic crowns 89.8% at 3 years (PMID:36104182)."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Regulatory: replaced the unverified UNKNOWN entry, which suggested 872.3690, with 872.6660 (EIH, class II, 510(k)), quoted, as on 3Y-TZP zirconia ceramic (issue #35)."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Standards: checked ISO 6872 and ISO 13356 against their FDA recognition pages and added the URLs; notes give ISO 13356's surgical-implant scope."
+  - timestamp: '2026-12-21T20:36:03+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Status DRAFT to PROPOSED."
 updated_date: '2026-12-21'
