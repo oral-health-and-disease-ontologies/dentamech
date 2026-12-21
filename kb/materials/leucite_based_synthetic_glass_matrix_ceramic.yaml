@@ -284,13 +284,13 @@ properties:
     evidence_source: IN_VITRO
     snippet: For each surface treatment, Celtra Duo showed significantly lower flexural strength than IPS e.max CAD. However, it displayed higher flexural strength than IPS Empress CAD, although the difference was only significant for glazing and the combination of polishing and glazing.
     explanation: Significant difference between Celtra Duo and IPS Empress CAD only for glazing and polishing plus glazing.
-- name: Fracture toughness
+- name: Fracture toughness, pressable core ceramics (Performance Plus, Cergo, Esthetic Empress)
   property_type: FRACTURE_TOUGHNESS
-  value: 1.063 to 1.225 (three pressable brands; see note on abstract unit)
+  value: 1.063 (Performance Plus); 1.112 (Cergo); 1.225 (Esthetic Empress)
   unit: MPa·m^0.5
-  test_method: Fracture toughness testing of pressable discs (n = 10/group, PMID:25489158) and SEVNB in 4-point bending before and after 30,000 thermocycles at 5/55 °C (n = 20/material, PMID:30849010)
-  conditions: In vitro; Performance Plus, Cergo and Esthetic Empress pressable discs; IPS Empress CAD against eight other CAD/CAM materials
-  description: Pressable leucite-based ceramics gave 1.063 (Performance Plus), 1.112 (Cergo) and 1.225 (Esthetic Empress); note that the abstract of PMID:25489158 misprints the unit as MPa instead of MPa·m^0.5. Among nine CAD/CAM materials tested by SEVNB, IPS Empress CAD had significantly the lowest initial KIc (p < 0.001), but its fracture toughness remained stable after 30,000 thermocycles, unlike most resin-containing CAD/CAM materials.
+  test_method: Fracture toughness testing of pressable discs; the abstract does not name the method
+  conditions: In vitro; 10 discs per material
+  description: The abstract of PMID:25489158 misprints the unit as MPa instead of MPa·m^0.5.
   evidence:
   - reference: PMID:25489158
     reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
@@ -304,6 +304,30 @@ properties:
     evidence_source: IN_VITRO
     snippet: Core material Performance Plus had the lowest fracture toughness of 1.063 MPa, Cergo had strength of 1.112 MPa and the highest value of 1.225 was reported for Esthetic Empress.
     explanation: Fracture toughness of three pressable leucite-based ceramics (abstract omits m^0.5 from the unit).
+  - reference: PMID:25489158
+    reference_title: 'Evaluating the fracture toughness and flexural strength of pressable dental ceramics: an in vitro study.'
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Thirty discs of each material were divided into three groups of 10 discs each.
+    explanation: 10 discs per group.
+- name: Fracture toughness, CAD/CAM block by SEVNB (IPS Empress CAD, against eight other CAD/CAM materials)
+  property_type: FRACTURE_TOUGHNESS
+  test_method: Single Edge V-Notch Beam (SEVNB) in four-point bending, before and after 30,000 thermocycles (5/55 °C) in distilled water
+  conditions: In vitro; 20 bending bars per material cut from CAD/CAM blocks, half tested initially and half after thermocycling; IPS Empress CAD against Ambarino High-Class, Brilliant Crios, Cerasmart, an experimental CAD/CAM composite, Katana Avencia, Lava Ultimate, VITA Enamic and IPS e.max CAD
+  description: IPS Empress CAD had significantly the lowest initial KIc of the nine materials (p < 0.001), but its fracture toughness remained stable after thermocycling, unlike most resin-containing materials. The abstract gives no value for it.
+  evidence:
+  - reference: PMID:30849010
+    reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: The fracture toughness (critical intensity factor, KIc) values of 9 CAD/CAM restorative materials (Ambarino High-Class, Brilliant Crios, Cerasmart, exp. CAD/CAM composite, Katana Avencia, Lava Ultimate, VITA Enamic, IPS Empress CAD, and IPS e.max CAD) were determined using the SEVNB method in a four-point bending setup. Twenty bending bars of each material
+    explanation: Materials, method and specimens.
+  - reference: PMID:30849010
+    reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
+    supports: SUPPORT
+    evidence_source: IN_VITRO
+    snippet: Half of the specimens were selected for initial fracture toughness measurements. The others were thermocycled in distilled water for 30,000× (5/55°C; 30-second dwell time) before testing.
+    explanation: Initial and thermocycled groups.
   - reference: PMID:30849010
     reference_title: Fracture Toughness Analysis of Ceramic and Resin Composite CAD/CAM Material.
     supports: SUPPORT
@@ -613,4 +637,10 @@ curation_history:
   model: claude-opus-5-5
   action: EDIT
   description: "Split the pressable biaxial flexural strength row, which spanned two studies and seven products, into one row per study (PMID:10079624; PMID:25489158) with per-product values, each with its own quotes, test method and conditions."
+- timestamp: '2026-12-21T21:40:15+00:00'
+  curator: claude-code
+  llm_assisted: true
+  model: claude-opus-5-5
+  action: EDIT
+  description: "Fracture toughness: the pressable row now gives per-brand values (1.063 Performance Plus; 1.112 Cergo; 1.225 Esthetic Empress, PMID:25489158), and the SEVNB result for IPS Empress CAD (PMID:30849010) has its own row with no value, since the abstract gives none."
 updated_date: '2026-12-21'
