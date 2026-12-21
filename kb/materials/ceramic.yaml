@@ -80,6 +80,24 @@ description_evidence:
     evidence_source: SYSTEMATIC_REVIEW
     snippet: "Ceramic inlays, onlays, and overlays showed high survival rates at 5 y and 10 y, and fractures were the most frequent cause of failure."
     explanation: "Inlays and onlays; the same quote is under clinical_uses."
+  - reference: PMID:39523553
+    reference_title: 'Survival and Complication Rates of Feldspathic, Leucite-Reinforced, Lithium Disilicate and Zirconia Ceramic Laminate Veneers: A Systematic Review and Meta-Analysis.'
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Feldspathic, LRGC and LDS laminate-veneers showed high survival-rates at long-term observation.
+    explanation: "Laminate veneers, for three glass-matrix subfamilies; the same quote is under clinical_uses."
+  - reference: PMID:29520468
+    reference_title: Ten-year survival and chipping rates and clinical quality grading of zirconia-based fixed dental prostheses.
+    supports: PARTIAL
+    evidence_source: HUMAN_CLINICAL
+    snippet: FDPs made from CAD/CAM-fabricated HIP zirconia ceramic frameworks have a favorable survival rate.
+    explanation: "Fixed partial dentures, for zirconia frameworks; the same quote is under clinical_uses."
+  - reference: PMID:30328190
+    reference_title: A systematic review of the survival and complication rates of zirconia-ceramic and metal-ceramic single crowns.
+    supports: PARTIAL
+    evidence_source: SYSTEMATIC_REVIEW
+    snippet: Zirconia-ceramic implant-supported SCs are a valid treatment alternative to metal-ceramic SCs, with similar incidence of biological complications and less aesthetic problems.
+    explanation: "Implant restorations, for zirconia; the same quote is under clinical_uses."
 record_term:
   id: OHD:0000135
   label: ceramic dental restoration material
@@ -1357,4 +1375,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Earlier-round crown survival row: quoted PMID:25842099 for the lower survival of feldspathic and silica-based crowns, and dropped the unquoted 'significantly' (review of #135)."
+  - timestamp: '2026-12-21T21:35:59+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Description evidence: added the laminate veneer (PMID:39523553), fixed partial denture (PMID:29520468) and implant crown (PMID:30328190) quotes already under clinical_uses, so the notes' claim that every description fact is quoted in description_evidence holds (review of #135)."
 updated_date: '2026-12-21'
