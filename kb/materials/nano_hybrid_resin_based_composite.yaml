@@ -180,14 +180,14 @@ properties:
     property_type: ELASTIC_MODULUS
     test_method: Flexural modulus after 24 h in water at 37 °C
     conditions: In vitro; 15 nanohybrid and 9 microhybrid composites compared as categories
-    description: Nanohybrids as a category had a lower flexural modulus, and lower filler weight, than microhybrids. Several individual nanohybrids still exceeded the microhybrid mean.
+    description: Nanohybrids as a category had a lower flexural modulus than microhybrids. Several individual nanohybrids still exceeded the microhybrid mean.
     evidence:
       - reference: PMID:22392162
         reference_title: Investigations towards nano-hybrid resin-based composites.
         supports: SUPPORT
         evidence_source: IN_VITRO
         snippet: The former two categories differ significantly only with regard to three parameters, with nano-hybrid RBCs showing higher HV respectively lower E(flexural) and filler weight.
-        explanation: Lower flexural modulus and filler weight.
+        explanation: Lower flexural modulus.
       - reference: PMID:22392162
         reference_title: Investigations towards nano-hybrid resin-based composites.
         supports: SUPPORT
@@ -579,4 +579,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description no longer says every listed product is light-cured; only Spectra ST-HV is stated photo-polymerized (PMID:37232686). Notes say what LIGHT_CURED rests on."
+  - timestamp: '2026-12-21T21:35:53+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Flexural modulus row: dropped filler weight, a second property, from the description."
 updated_date: '2026-12-21'
