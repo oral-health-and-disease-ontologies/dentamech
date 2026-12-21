@@ -16,7 +16,7 @@ description_evidence:
     explanation: 'Introduction (background, so OTHER): the filler is coupled to the dimethacrylate matrix by silane. Open access, CC BY 4.0; quoted from the full text.'
   - reference: DOI:10.3390/jfb17100513
     reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
-    supports: SUPPORT
+    supports: PARTIAL
     evidence_source: OTHER
     snippet: 'a camphorquinone–amine system is conventional for dimethacrylate composites of this type'
     explanation: 'The conventional photoinitiator. The review assumes it for one product on this basis only.'
@@ -151,11 +151,11 @@ composition:
         explanation: 'Introduction (background, so OTHER).'
   - name: Photoinitiator system (e.g. camphorquinone with amine co-initiator)
     role: INITIATOR
-    description: Conventional for light-cured dimethacrylate composites; manufacturers do not always state the initiator.
+    description: Conventional for light-cured dimethacrylate composites, as a narrative review assumes for one nanohybrid product whose initiator is not disclosed.
     evidence:
       - reference: DOI:10.3390/jfb17100513
         reference_title: 'Composition, Physicomechanical, and Clinical Behaviour of Nanohybrid Resin Composites: A Narrative Review'
-        supports: SUPPORT
+        supports: PARTIAL
         evidence_source: OTHER
         snippet: 'The photoinitiator is not specified in the manufacturer’s documentation, and no material-specific determination was found in the included studies; a camphorquinone–amine system is conventional for dimethacrylate composites of this type'
         explanation: 'Results (the review''s own synthesis, OTHER as a narrative review).'
@@ -1902,4 +1902,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "description_evidence: added the PMID:24683067 quote on risk of failure against amalgam, so the description's last sentence is quoted in full."
+  - timestamp: '2026-12-21T21:38:18+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Photoinitiator: composition description now says the review assumes camphorquinone-amine for one nanohybrid product whose initiator is undisclosed; that quote set to PARTIAL here and in description_evidence."
 updated_date: '2026-12-21'
