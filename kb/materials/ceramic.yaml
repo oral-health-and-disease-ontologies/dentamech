@@ -665,7 +665,7 @@ clinical_performance:
     follow_up_years: 5
     population: 9434 all-ceramic and 4663 metal-ceramic single crowns, 67 studies (search to 2013)
     comparator: Metal-ceramic single crowns, 94.7%
-    description: "Feldspathic and silica-based crowns were significantly lower (p<0.001), but the abstract gives no figure for them. This earlier round advised against zirconia crowns as a primary option because of technical problems; the 2026 review above finds lithium disilicate and zirconia crowns comparable to metal-ceramic. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below: excluding one outlier study raises the five-year zirconia estimate to 93.8% (95% CI 90.3-96.1), and the gap to metal-ceramic falls from 4.5% (p=0.055) to 1.9% (p=0.174); neither is significant at 0.05. The corrigendum gives zirconia 91.2 and metal-ceramic 95.7 where the abstract gives 92.1 and 94.7, with identical confidence intervals, so they are the same estimates; the snippets quote the abstract's figures."
+    description: "Feldspathic and silica-based crowns were lower (p<0.001), but the abstract gives no figure for them. This earlier round advised against zirconia crowns as a primary option because of technical problems; the 2026 review above finds lithium disilicate and zirconia crowns comparable to metal-ceramic. The review carries a corrigendum (PMID:27726969, doi:10.1016/j.dental.2016.09.032), quoted below: excluding one outlier study raises the five-year zirconia estimate to 93.8% (95% CI 90.3-96.1), and the gap to metal-ceramic falls from 4.5% (p=0.055) to 1.9% (p=0.174); neither is significant at 0.05. The corrigendum gives zirconia 91.2 and metal-ceramic 95.7 where the abstract gives 92.1 and 94.7, with identical confidence intervals, so they are the same estimates; the snippets quote the abstract's figures."
     evidence:
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
@@ -691,6 +691,12 @@ clinical_performance:
         evidence_source: SYSTEMATIC_REVIEW
         snippet: Survival rates of most types of all-ceramic SCs were similar to those reported for metal-ceramic SCs, both in anterior and posterior regions.
         explanation: The headline conclusion at class level.
+      - reference: PMID:25842099
+        reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
+        supports: SUPPORT
+        evidence_source: SYSTEMATIC_REVIEW
+        snippet: In contrast, the 5-year survival rates of feldspathic/silica-based ceramic crowns were lower (p<0.001).
+        explanation: Source of the statement that feldspathic and silica-based crowns were lower; the abstract gives no figure for them.
       - reference: PMID:25842099
         reference_title: 'All-ceramic or metal-ceramic tooth-supported fixed dental prostheses (FDPs)? A systematic review of the survival and complication rates. Part I: Single crowns (SCs).'
         supports: PARTIAL
@@ -1345,4 +1351,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Description: gave the fracture toughness value by value for each ceramic instead of a span from glass-ceramics to zirconia (review of #135)."
+  - timestamp: '2026-12-21T21:35:44+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Earlier-round crown survival row: quoted PMID:25842099 for the lower survival of feldspathic and silica-based crowns, and dropped the unquoted 'significantly' (review of #135)."
 updated_date: '2026-12-21'
