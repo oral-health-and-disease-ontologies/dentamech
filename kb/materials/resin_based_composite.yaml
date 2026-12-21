@@ -222,6 +222,12 @@ clinical_uses:
         evidence_source: OTHER
         snippet: 'In the posterior region, direct composite restorations should be preferred over indirect composite inlays.'
         explanation: 'Guideline recommendation.'
+      - reference: PMID:39286910
+        reference_title: 'Direct Composite Restorations on Permanent Teeth in the Anterior and Posterior Region - An Evidence-Based Clinical Practice Guideline - Part 1: Indications for Composite Restorations.'
+        supports: SUPPORT
+        evidence_source: OTHER
+        snippet: 'This German S3 clinical practice guideline offers evidence-based recommendations for the use of composite materials in direct restorations of permanent teeth.'
+        explanation: 'The guideline is German.'
   - name: 3D-printed provisional and selected indirect restorations
     description: Resin-based composites printed by photopolymerization (SLA, DLP, LCD) are used for provisional restorations and for selected indirect restorations such as inlays, onlays, overlays, crowns and veneers. Their long-term durability remains uncertain, and CAD/CAM-milled materials offer better mechanical and optical stability, so evidence does not yet support them for long-term definitive restorations.
     use_context: INDIRECT_RESTORATION
@@ -1932,4 +1938,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "clinical_uses[0]: contraindication explanation now says the guideline permits class V only under its conditions and the contraindication is their absence."
+  - timestamp: '2026-12-21T21:39:08+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "clinical_uses[1]: quoted the guideline's purpose statement (PMID:39286910) so 'A German guideline' is supported."
 updated_date: '2026-12-21'
