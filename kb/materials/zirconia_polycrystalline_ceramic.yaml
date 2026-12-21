@@ -402,6 +402,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Acid-etching and/or exposure to acidic environment increase zirconia susceptibility to surface degradation, impacting its surface and mechanical properties.
         explanation: The authors' conclusion.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Zirconia is an emerging alternative to titanium for dental implant systems.
+        explanation: The implant use.
   - name: Four-point flexural strength by surface treatment and after steam aging (implant zirconia)
     property_type: FLEXURAL_STRENGTH
     test_method: Four-point bending of bars to failure, before and after autoclave steam aging
@@ -426,6 +432,12 @@ properties:
         evidence_source: IN_VITRO
         snippet: Acid-etching treatment significantly reduced the flexural strength of zirconia (585 ± 34 MPa) while sandblasting variants were statistically similar (922 ± 52 MPa) to machined control (921 ± 74 MPa). Aging reduced the flexural strength of machined or sandblasted zirconia, which was significant (p < 0.05) for machined zirconia (782 ± 178 MPa).
         explanation: Strength by treatment and after aging.
+      - reference: PMID:41046619
+        reference_title: Simulated oral environment affects zirconia aging and mechanical strength.
+        supports: SUPPORT
+        evidence_source: IN_VITRO
+        snippet: Zirconia is an emerging alternative to titanium for dental implant systems.
+        explanation: The implant use.
   - name: Fatigue failure load of occlusal veneers under bruxism-simulating loading (Bruxzir translucent zirconia)
     property_type: OTHER
     value: 335.3 ± 55.0
@@ -1186,4 +1198,10 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Bruxzir fatigue row: quoted the chewing-simulator preconditioning (50 N, 4 Hz, 300,000 cycles) named in test_method."
+  - timestamp: '2026-12-21T21:40:11+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "Implant zirconia rows (surface transformation, four-point flexural strength): quoted the implant context from PMID:41046619."
 updated_date: '2026-12-21'
