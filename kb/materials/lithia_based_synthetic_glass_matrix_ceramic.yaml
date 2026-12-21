@@ -1061,7 +1061,7 @@ products:
   - name: Empress 2
     manufacturer: Ivoclar AG
     description: "Early lithium disilicate formulation, named in the connector-fracture entry from DOI:10.1016/j.dental.2026.07.008, whose Table 2 gives the manufacturer. openFDA lists it as IPS EMPRESS 2 (K982616), not an exact name match, so none is attached."
-notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for either product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. All five are listed under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
+notes: OHD:0001054 is defined by a lithium disilicate system that may include zirconium dioxide, and it is the most specific OHD term for every product here. IPS e.max CAD, called lithium disilicate by its source, fits the definition directly. VITA SUPRINITY is called zirconia-reinforced lithium silicate, not lithium disilicate, by its source, which describes it as lithium silicate combined with zirconia and crystallized by firing; it is placed here as the closest lithia-based glass-matrix ceramic, a broad fit. OHD has no term for zirconia-reinforced lithium silicate; if one is added, VITA SUPRINITY's evidence moves there. The wear and hardness entries from DOI:10.1016/j.dental.2026.06.005 compare five CAD/CAM blocks its source calls lithium disilicate; it describes CEREC Tessera as a partially crystallized lithium di/alumino silicate ceramic, with a second crystal phase, so CEREC Tessera sits here as a broad fit, like VITA SUPRINITY. All five are listed under products. The failure entry from DOI:10.1016/j.dental.2026.07.008 is from a scoping review that groups lithium disilicate restorations without separating pressed from milled. The environmental entry from DOI:10.1016/j.dental.2026.05.021 is a modelled life cycle assessment whose totals are dominated by patient travel, not the material.
 discussions:
   - discussion_id: ohd-term-zirconia-reinforced-lithium-silicate
     kind: CURATION_TODO
@@ -1810,6 +1810,12 @@ curation_history:
     model: claude-opus-5-5
     action: EDIT
     description: "Dropped the unsourced clause that the 872.6660 identification's wording predates CAD/CAM blocks from regulatory_status notes."
+  - timestamp: '2026-12-21T21:38:27+00:00'
+    curator: claude-code
+    llm_assisted: true
+    model: claude-opus-5-5
+    action: EDIT
+    description: "notes: 'for either product here' corrected to 'for every product here' (the record lists seven products)."
 updated_date: '2026-12-21'
 evidence:
   - reference: DOI:10.1186/s40729-026-00671-9
